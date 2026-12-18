@@ -13,3 +13,6 @@ The Azure icons are for architectural diagrams, training materials and documenta
 
 The Azure icons are unchanged. ArchTect does not own them and is not endorsed by Microsoft. They will be
 removed if Microsoft asks: https://github.com/nicobit/Archtect/issues
+
+The icons under `assets/icons/lucide` are from Lucide 1.94.0 (https://lucide.dev), with the stroke color
+changed. Their licence is in `assets/icons/lucide/1.94.0/LICENSE`.

@@ -31,6 +31,10 @@ Files: `assets/themes/aws/theme.json` and `assets/themes/azure/theme.json`, from
 
 `assets/themes/azure/2026.12/theme.json` is based on the Azure theme, with icon addresses and names changed.
 
+## Lucide icons
+
+Files: `assets/icons/lucide/`, from https://lucide.dev. ISC licence, with parts from Feather under the MIT licence. The stroke colour was changed. Full text: `assets/icons/lucide/1.94.0/LICENSE`.
+
 ---
 
 ## Apache License, Version 2.0
