@@ -318,23 +318,6 @@ html[data-has-hero] body {
 	margin: 0 auto;
 }
 
-.frame-short img {
-	width: 315px;
-	max-width: 100%;
-	height: auto;
-	margin: 0 auto;
-	border-radius: 0.75rem;
-	box-shadow: 0 20px 40px hsla(0, 0%, 0%, 0.35);
-	border: none;
-}
-
-.frame-short {
-	border: none;
-	box-shadow: none;
-	display: flex;
-	justify-content: center;
-}
-
 .section {
 	max-width: 78rem;
 	margin: 0 auto;
@@ -664,14 +647,12 @@ h2.center {
 }
 
 /* Home page: cropped portrait screenshots, limited in height so they do not stretch their section. */
-.frame-tall,
 .mockup-preview {
 	display: flex;
 	justify-content: center;
 	background: #0e1016;
 }
 
-.frame-tall img,
 .mockup-preview img {
 	width: auto;
 	max-width: 100%;
@@ -734,4 +715,116 @@ h2.center {
 	mask-image: linear-gradient(to bottom, black 70%, transparent);
 	filter: none;
 	opacity: 1;
+}
+
+/* Home page: the same diagram in two styles, exported from ArchTect. */
+.theme-compare {
+	display: grid;
+	gap: 1.5rem;
+	justify-content: center;
+	margin: 2rem 0 1rem;
+}
+
+@media (min-width: 40rem) {
+	.theme-compare { grid-template-columns: repeat(3, minmax(0, 18rem)); }
+}
+
+.theme-compare figure {
+	margin: 0;
+	overflow: hidden;
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 0.875rem;
+	background: #0d1117;
+}
+
+:root[data-theme='light'] .theme-compare figure { background: #ffffff; }
+
+.theme-compare img { display: block; width: 100%; max-width: 18rem; height: auto; margin: 0 auto; }
+
+:root[data-theme='light'] .theme-compare img.on-dark,
+:root:not([data-theme='light']) .theme-compare img.on-light { display: none; }
+
+.theme-compare figcaption {
+	padding: 0.6rem;
+	border-top: 1px solid var(--sl-color-gray-5);
+	text-align: center;
+	font-weight: 600;
+}
+
+/* Home page: practical facts under the hero, and example cards. */
+.facts {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 1rem;
+	max-width: 72rem;
+	margin: 1.5rem auto 0;
+	text-align: center;
+}
+
+@media (min-width: 50rem) {
+	.facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+.facts dt {
+	color: var(--sl-color-gray-3);
+	font-size: 0.75rem;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+
+.facts dd { margin: 0; color: var(--sl-color-white); font-weight: 600; }
+
+.examples {
+	display: grid;
+	gap: 1rem;
+	margin: 2rem 0 1rem;
+}
+
+@media (min-width: 50rem) {
+	.examples { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.examples a {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	padding: 1.25rem;
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 0.875rem;
+	background: var(--sl-color-gray-6);
+	color: var(--sl-color-gray-2);
+	text-decoration: none;
+}
+
+.examples a:hover,
+.examples a:focus-visible { border-color: var(--sl-color-accent); }
+
+.examples strong { color: var(--sl-color-white); }
+
+/* Code and diagram demo: kept compact */
+.dsl-demo { max-width: 56rem; margin-inline: auto; }
+.dsl-demo .mockup-preview { padding-block: 0.75rem; }
+.dsl-demo .mockup-preview img { max-height: 18rem; }
+.dsl-demo .mockup-code pre, .dsl-demo .mockup-code code { font-size: 0.72rem; line-height: 1.4; }
+
+/* View tabs: one real export per view */
+.view-tabs starlight-tabs ul[role='tablist'] { justify-content: center; margin: 0; padding: 0; list-style: none; }
+.view-tabs [role='tabpanel'] { text-align: center; }
+.view-shot { border: 1px solid var(--sl-color-gray-5); border-radius: 0.75rem; overflow: hidden; background: #0d1117; }
+.view-shot img { display: block; width: 100%; height: 30rem; object-fit: contain; }
+:root[data-theme='light'] .view-shot { background: #ffffff; }
+.view-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.5rem; }
+:root[data-theme='light'] .view-tabs .on-dark,
+:root:not([data-theme='light']) .view-tabs .on-light { display: none; }
+@media (max-width: 40rem) {
+	.view-tabs starlight-tabs ul[role='tablist'] { justify-content: safe center; }
+	.view-tabs [role='tab'] { white-space: nowrap; font-size: var(--sl-text-sm); padding-inline: 0.6rem; }
+	.view-shot { overflow-x: auto; }
+	.view-shot img { width: 48rem; max-width: none; height: auto; }
+}
+
+/* The zoomed replay follows each step, so it fits a phone without swiping */
+@media (max-width: 40rem) and (prefers-reduced-motion: no-preference) {
+	.view-shot img[src*='-steps-'] { width: 100%; }
 }

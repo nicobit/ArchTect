@@ -3,6 +3,11 @@ title: Checking and comparing CALM architectures
 description: Compliance checks, reference files, and comparing versions of a CALM architecture.
 ---
 
+:::note[Not an official CALM tool]
+ArchTect is an independent project. It is not an official FINOS or CALM tool, and FINOS does not
+endorse it. For the specification and the official tools, see [calm.finos.org](https://calm.finos.org/).
+:::
+
 ## Compliance
 
 The **Compliance** panel checks the open architecture and lists what it found.

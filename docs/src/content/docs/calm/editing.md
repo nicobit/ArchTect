@@ -3,6 +3,11 @@ title: Editing a CALM architecture
 description: What you can create, change and remove in a CALM architecture, and what stays untouched.
 ---
 
+:::note[Not an official CALM tool]
+ArchTect is an independent project. It is not an official FINOS or CALM tool, and FINOS does not
+endorse it. For the specification and the official tools, see [calm.finos.org](https://calm.finos.org/).
+:::
+
 Everything is one undo step, and every edit keeps references consistent: ids used in
 relationships, flows, options and interface lists are updated together.
 

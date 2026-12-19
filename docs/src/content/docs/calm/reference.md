@@ -3,6 +3,11 @@ title: CALM reference
 description: Supported CALM versions, file names, and known limits.
 ---
 
+:::note[Not an official CALM tool]
+ArchTect is an independent project. It is not an official FINOS or CALM tool, and FINOS does not
+endorse it. For the specification and the official tools, see [calm.finos.org](https://calm.finos.org/).
+:::
+
 ## Files
 
 | File | Meaning |

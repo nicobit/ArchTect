@@ -3,6 +3,11 @@ title: Your first CALM architecture
 description: Open a CALM example in the browser app, explore it, edit it and check it.
 ---
 
+:::note[Not an official CALM tool]
+ArchTect is an independent project. It is not an official FINOS or CALM tool, and FINOS does not
+endorse it. For the specification and the official tools, see [calm.finos.org](https://calm.finos.org/).
+:::
+
 This tutorial uses the **Simple Online Banking** example in the browser app. A customer uses a
 web app, which calls an API that keeps accounts in a database.
 

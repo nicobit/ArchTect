@@ -29,7 +29,17 @@ import HeroDiagram from '../../components/HeroDiagram.astro';
 
 <HeroDiagram />
 
+<dl class="facts not-content">
+  <div><dt>Formats</dt><dd>Structurizr DSL and FINOS CALM</dd></div>
+  <div><dt>Your work</dt><dd>In your browser or in your files</dd></div>
+  <div><dt>Account</dt><dd>None needed to start</dd></div>
+  <div><dt>Licence</dt><dd>Apache 2.0</dd></div>
+</dl>
+
 <div class="section">
+  <div class="eyebrow center">01 · Bidirectional by design</div>
+  <h2 class="center">Edit the canvas. Or edit the DSL.</h2>
+  <p class="center lead">Drag a node on the canvas and the DSL updates underneath it. Type in the DSL and the canvas re-renders instantly. Nothing is generated once and abandoned.</p>
   <div class="frame dsl-demo">
     <div class="mockup-titlebar">
       <div class="dots">
@@ -68,30 +78,27 @@ workspace "My First Architecture" {
     </div>
   </div>
   <p class="caption">Every diagram is a faithful, deterministic projection of the DSL — stable, repeatable, and governance-ready.</p>
+  <p class="center"><a href="/portal-guide/canvas-and-dsl/" class="link-arrow">Explore the canvas and DSL editor →</a></p>
 </div>
 
-<div class="section split section-alt">
-  <div>
-    <div class="eyebrow">01 · Bidirectional by design</div>
-    <h2>Edit the canvas.<br />Or edit the DSL.</h2>
-    <p>Drag a node on the canvas and the DSL updates underneath it. Type in the DSL and the canvas re-renders instantly. Edit from whichever surface is most productive — nothing is generated once and abandoned.</p>
-    <a href="/portal-guide/canvas-and-dsl/" class="link-arrow">Explore the canvas and DSL editor →</a>
+<div class="section section-alt">
+  <div class="eyebrow center">Start here</div>
+  <h2 class="center">Start from a real architecture.</h2>
+  <p class="center lead">Open an example, change it and export it, or start with your own model.</p>
+  <div class="examples not-content">
+    <a href="https://archstudio.dev"><strong>Basic Web App</strong><span>The Azure Architecture Center basic App Service web application.</span></a>
+    <a href="https://archstudio.dev"><strong>AKS Microservices</strong><span>A microservices application deployed to Azure Kubernetes Service.</span></a>
+    <a href="https://archstudio.dev"><strong>Azure RAG</strong><span>Retrieval-augmented generation with Azure OpenAI and Azure AI Search.</span></a>
   </div>
-  <div class="frame frame-short">
-    ![Inspector showing the System Context view's properties, including "Defined in DSL" origin](/images/screenshots/home/inspector.png)
-  </div>
+  <p class="center"><a href="https://archstudio.dev" class="link-arrow">Open ArchTect and choose Examples →</a></p>
+  <p class="center">Already have a Structurizr file? Choose <strong>New project</strong>, then <strong>Open a file instead</strong>, and keep working on your <code>.dsl</code>.</p>
 </div>
 
-<div class="section split">
-  <div class="frame frame-short order-first-mobile">
-    ![AI Chat panel](/images/screenshots/home/ai-chat.png)
-  </div>
-  <div>
-    <div class="eyebrow">02 · Agent-ready</div>
-    <h2>AI that sees your<br />whole model.</h2>
-    <p>An in-app AI chat and a VS Code Copilot chat participant understand your workspace — the model, the active view, the DSL — through an embedded MCP server. AI chat, Copilot and MCP work with Structurizr DSL. Ask for a new container, a deployment topology, or an arc42 write-up, and review the change before it lands.</p>
-    <a href="/vscode-extension/mcp/" class="link-arrow">Set up the MCP server →</a>
-  </div>
+<div class="section center">
+  <div class="eyebrow center">02 · Agent-ready</div>
+  <h2 class="center">AI that sees your whole model.</h2>
+  <p class="lead">An in-app AI chat and a VS Code Copilot chat participant understand your workspace — the model, the active view, the DSL — through an embedded MCP server. AI chat, Copilot and MCP work with Structurizr DSL. Ask for a new container, a deployment topology, or an arc42 write-up, and review the change before it lands.</p>
+  <a href="/vscode-extension/mcp/" class="link-arrow">Set up the MCP server →</a>
 </div>
 
 <div class="section section-alt">
@@ -99,40 +106,50 @@ workspace "My First Architecture" {
   <h2 class="center">Every view type has its own rules.</h2>
   <p class="center lead">System Context, Container, Component, Dynamic, Deployment, and Filtered views aren't interchangeable boxes-and-arrows — each has its own semantics, and stable view keys keep reviews and diffs meaningful over time.</p>
 
-  <div class="checklist">
-    <div class="checklist-item">
-      <span class="checklist-num">01</span>
-      <div>
-        <h3>System Context &amp; Container</h3>
-        <p>See the system boundary, external actors, and the services inside it.</p>
-        <a href="/modeling/views/" class="link-arrow">Explore views →</a>
+  <div class="view-tabs not-content">
+  <Tabs>
+    <TabItem label="Dynamic">
+      <p>One flow, replayed step by step: a customer signs in and loads data.</p>
+      <div class="view-shot">
+        <picture class="on-dark">
+          <source media="(prefers-reduced-motion: reduce)" srcset="/assets/home/view-dynamic-dark.svg" />
+          <img src="/assets/home/view-dynamic-steps-dark.svg" alt="Dynamic view showing the numbered steps of a customer signing in and loading application data" width="1989" height="795" loading="lazy" />
+        </picture>
+        <picture class="on-light">
+          <source media="(prefers-reduced-motion: reduce)" srcset="/assets/home/view-dynamic-light.svg" />
+          <img src="/assets/home/view-dynamic-steps-light.svg" alt="Dynamic view showing the numbered steps of a customer signing in and loading application data" width="1989" height="795" loading="lazy" />
+        </picture>
       </div>
-    </div>
-    <div class="checklist-item">
-      <span class="checklist-num">02</span>
-      <div>
-        <h3>Dynamic views</h3>
-        <p>Model runtime interaction flows as ordered steps between elements.</p>
-        <a href="/modeling/dynamic-views/" class="link-arrow">Learn about dynamic views →</a>
+      <p class="view-links"><a class="on-dark" href="/assets/home/view-dynamic-steps-dark.svg">Open full size</a><a class="on-light" href="/assets/home/view-dynamic-steps-light.svg">Open full size</a><a href="/modeling/dynamic-views/">Learn about dynamic views →</a></p>
+    </TabItem>
+    <TabItem label="Context">
+      <p>Who uses the system and what it depends on.</p>
+      <div class="view-shot">
+        <img class="on-dark" src="/assets/home/view-context-dark.svg" alt="System context view of the Customer Web Application: customers, operations engineers, Microsoft Entra ID and Azure Monitor" width="1360" height="673" loading="lazy" />
+        <img class="on-light" src="/assets/home/view-context-light.svg" alt="System context view of the Customer Web Application: customers, operations engineers, Microsoft Entra ID and Azure Monitor" width="1360" height="673" loading="lazy" />
       </div>
-    </div>
-    <div class="checklist-item">
-      <span class="checklist-num">03</span>
-      <div>
-        <h3>Deployment views</h3>
-        <p>Map containers onto infrastructure nodes and environments.</p>
-        <a href="/modeling/deployment-views/" class="link-arrow">Explore deployment views →</a>
+      <p class="view-links"><a class="on-dark" href="/assets/home/view-context-dark.svg">Open full size</a><a class="on-light" href="/assets/home/view-context-light.svg">Open full size</a><a href="/modeling/views/">Explore views →</a></p>
+    </TabItem>
+    <TabItem label="Container">
+      <p>The applications and data stores inside the system.</p>
+      <div class="view-shot">
+        <img class="on-dark" src="/assets/home/view-container-dark.svg" alt="Container view of the Customer Web Application with its web application, database, secrets store and telemetry" width="2462" height="1005" loading="lazy" />
+        <img class="on-light" src="/assets/home/view-container-light.svg" alt="Container view of the Customer Web Application with its web application, database, secrets store and telemetry" width="2462" height="1005" loading="lazy" />
       </div>
-    </div>
-    <div class="checklist-item">
-      <span class="checklist-num">04</span>
-      <div>
-        <h3>Filtered views</h3>
-        <p>Scope any view down by tag or rule without duplicating the model.</p>
-        <a href="/modeling/filtered-views/" class="link-arrow">Explore filtered views →</a>
+      <p class="view-links"><a class="on-dark" href="/assets/home/view-container-dark.svg">Open full size</a><a class="on-light" href="/assets/home/view-container-light.svg">Open full size</a><a href="/modeling/views/">Explore views →</a></p>
+    </TabItem>
+    <TabItem label="Deployment">
+      <p>Where each container runs: a single Azure region.</p>
+      <div class="view-shot">
+        <img class="on-dark" src="/assets/home/view-deployment-dark.svg" alt="Deployment view placing the containers on App Service, Azure SQL, Key Vault and Application Insights in one region" width="2080" height="1332" loading="lazy" />
+        <img class="on-light" src="/assets/home/view-deployment-light.svg" alt="Deployment view placing the containers on App Service, Azure SQL, Key Vault and Application Insights in one region" width="2080" height="1332" loading="lazy" />
       </div>
-    </div>
+      <p class="view-links"><a class="on-dark" href="/assets/home/view-deployment-dark.svg">Open full size</a><a class="on-light" href="/assets/home/view-deployment-light.svg">Open full size</a><a href="/modeling/deployment-views/">Explore deployment views →</a></p>
+    </TabItem>
+  </Tabs>
   </div>
+
+  <p class="center">You can also scope any view by tag or rule with <a href="/modeling/filtered-views/">filtered views</a>.</p>
 </div>
 
 <div class="section center">
@@ -164,16 +181,28 @@ workspace "My First Architecture" {
   </div>
 </div>
 
-<div class="section split">
-  <div>
-    <div class="eyebrow">05 · Themes included</div>
-    <h2>Look like AWS, Azure,<br />or plain C4.</h2>
-    <p>Apply a cloud provider's icon set or stick to classic C4 shapes — per view, without touching the underlying model.</p>
-    <a href="/editing/themes/" class="link-arrow">Explore themes →</a>
+<div class="section">
+  <div class="eyebrow center">05 · Themes included</div>
+  <h2 class="center">Look like AWS, Azure, or plain C4.</h2>
+  <p class="center lead">Apply a cloud provider's icon set or stick to classic C4 shapes. The model stays the same.</p>
+  <div class="theme-compare not-content">
+    <figure>
+      <img class="on-dark" src="/assets/home/compare-c4-dark.svg" alt="Customer, web application and database drawn as classic C4 boxes" />
+      <img class="on-light" src="/assets/home/compare-c4-light.svg" alt="Customer, web application and database drawn as classic C4 boxes" />
+      <figcaption>Classic C4</figcaption>
+    </figure>
+    <figure>
+      <img class="on-dark" src="/assets/home/compare-azure-dark.svg" alt="The same three elements drawn with Azure icons" />
+      <img class="on-light" src="/assets/home/compare-azure-light.svg" alt="The same three elements drawn with Azure icons" />
+      <figcaption>Azure icons</figcaption>
+    </figure>
+    <figure>
+      <img class="on-dark" src="/assets/home/compare-aws-dark.svg" alt="The same three elements drawn with AWS icons" />
+      <img class="on-light" src="/assets/home/compare-aws-light.svg" alt="The same three elements drawn with AWS icons" />
+      <figcaption>AWS icons</figcaption>
+    </figure>
   </div>
-  <div class="frame frame-tall">
-    ![Container view of an Azure web application, styled with Azure icons](/images/screenshots/home/azure-containers.png)
-  </div>
+  <p class="center"><a href="/editing/themes/" class="link-arrow">Explore themes →</a></p>
 </div>
 
 <div class="section section-alt">
@@ -193,29 +222,7 @@ workspace "My First Architecture" {
   </CardGrid>
 </div>
 
-<div class="section">
-  <div class="eyebrow center">07 · Why ArchTect</div>
-  <h2 class="center">Precision and clarity,<br />without the trade-off.</h2>
-
-  <div class="compare-grid">
-    <div class="compare-card">
-      <div class="quote-mark">"</div>
-      <p class="compare-title">Compared to freeform diagramming</p>
-      <p>Hand-drawn diagrams look great but drift from reality — there's no shared model behind them, so nothing keeps them honest. ArchTect is always drawing a live view of one underlying model, not a picture someone has to remember to update.</p>
-    </div>
-    <div class="compare-card">
-      <div class="quote-mark">"</div>
-      <p class="compare-title">Compared to code-only DSL tools</p>
-      <p>Structurizr and C4-DSL already solve drift by generating views from a single model — but authoring is text-only. ArchTect adds a visual, bidirectional editor on top, so you can draw or write, and the model stays just as deterministic.</p>
-    </div>
-  </div>
-
-  <p class="center" style="margin-top: 2rem;">
-    <a href="/why-archtect/" class="link-arrow">Learn more about why ArchTect →</a>
-  </p>
-</div>
-
-<div class="section center closing-cta section-alt">
+<div class="section center closing-cta">
   <h2>Start building without friction.</h2>
   <p class="lead">Install the VS Code extension, open the browser app, or bring an existing Structurizr DSL workspace or CALM file.</p>
   <div class="hero-actions">
@@ -248,5 +255,6 @@ workspace "My First Architecture" {
       </ul>
     </div>
   </div>
+  <div class="footer-copyright">ArchTect is an independent project, not affiliated with or endorsed by FINOS or Structurizr. Official CALM site: <a href="https://calm.finos.org/">calm.finos.org</a></div>
   <div class="footer-copyright">© 2026 ArchTect</div>
 </footer>

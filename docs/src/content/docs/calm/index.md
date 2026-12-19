@@ -3,6 +3,11 @@ title: FINOS CALM in ArchTect
 description: Open, draw, edit and check FINOS CALM architectures in ArchTect.
 ---
 
+:::note[Not an official CALM tool]
+ArchTect is an independent project. It is not an official FINOS or CALM tool, and FINOS does not
+endorse it. For the specification and the official tools, see [calm.finos.org](https://calm.finos.org/).
+:::
+
 [FINOS CALM](https://calm.finos.org/) (Common Architecture Language Model) describes an
 architecture as JSON: nodes, the relationships between them, interfaces, controls and
 business flows. ArchTect opens a CALM file, draws it, lets you edit it on the diagram, and
