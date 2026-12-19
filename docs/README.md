@@ -1,49 +1,39 @@
-# Starlight Starter Kit: Basics
+# ArchTect documentation site
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+The source of [archstudio.io](https://archstudio.io), built with [Astro Starlight](https://starlight.astro.build).
 
-```
-npm create astro@latest -- --template starlight
-```
+## Run it locally
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+You need Node.js 22.12 or later. From this folder:
 
-## 🚀 Project Structure
+| Command | What it does |
+|---|---|
+| `npm install` | Installs the dependencies |
+| `npm run dev` | Starts the site at `localhost:4321` |
+| `npm run build` | Builds the site into `dist/` |
+| `npm run preview` | Serves the built site |
 
-Inside of your Astro + Starlight project, you'll see the following folders and files:
+## Publish
 
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
-```
+Pushing to `main` publishes the site to GitHub Pages when the push changes `docs/`. The workflow is [deploy.yml](../.github/workflows/deploy.yml).
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+## Where things are
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+| Path | Content |
+|---|---|
+| `src/content/docs/` | The pages; each file becomes a route |
+| `src/components/HeroDiagram.astro` | The diagram on the home page |
+| `src/styles/custom.css` | Colours and home page styles |
+| `astro.config.mjs` | Sidebar and site settings |
+| `public/images/screenshots/` | Screenshots used in the pages |
+| `public/assets/themes/`, `public/assets/icons/` | Published themes and icons |
 
-Static assets, like favicons, can be placed in the `public/` directory.
+## Update the home page diagram
 
-## 🧞 Commands
+It shows SVG exports of the **Basic Web App** example, Landscape view, from [archstudio.dev](https://archstudio.dev). Export it as animated and static SVG, with the canvas both dark and light, and replace the four files in `public/assets/hero/`.
 
-All commands are run from the root of the project, from a terminal:
+## Published themes and icons
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+Diagrams load these files by address, so do not change or remove a published version. Add a new version folder instead.
 
-## 👀 Want to learn more?
-
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+The icons belong to their owners. When you add third-party material, update `../THIRD-PARTY-NOTICES.md` and its copy in `public/`.

@@ -1,38 +1,63 @@
 # ArchTect
 
-**ArchTect** is a visual editor for Structurizr DSL inside VS Code. Edit architecture as code and as diagrams — with a bidirectional canvas ↔ DSL workflow that keeps both in sync — and generate architecture documentation directly from your model.
+**ArchTect** is a visual architecture IDE for **Structurizr DSL**, the **C4 model** and **FINOS CALM**, in the browser and in VS Code. Edit on the diagram or in the code: both stay in sync.
 
-![ArchTect demo](docs/public/assets/demo2.gif)
+[**Try it in the browser**](https://archstudio.dev) · [**Documentation**](https://archstudio.io) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=nicobit.c4archtect) · [Open VSX](https://open-vsx.org/extension/nicobit/c4archtect)
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="docs/public/assets/hero/basic-web-app-light.svg">
+  <img alt="Landscape view of an Azure web application, exported from ArchTect" src="docs/public/assets/hero/basic-web-app-dark.svg">
+</picture>
 
-## 🎥 2-Minute Overview
+## What you can do
 
+- **Model visually or as code.** Changes on the canvas update the DSL, and changes to the DSL update the canvas.
+- **Work with C4 views:** system landscape, system context, container, component, dynamic, deployment and filtered views.
+- **Edit FINOS CALM architectures** as diagrams and check them against the CALM schemas. The JSON file stays the source of truth.
+- **Use icon themes** for Azure, AWS and general architecture elements.
+- **Export** to PNG, SVG, PowerPoint, standalone HTML, Mermaid, PlantUML, draw.io and Ilograph.
 
+With **Structurizr DSL** you can also:
 
-[![ArchTect Demo](docs/public/assets/deployment_environment.png)](https://archstudio.io/assets/demo5.mp4)
+- ask the built-in AI chat to model or change your architecture
+- generate arc42 documentation from your model
+- in VS Code, use the Copilot chat participant and the MCP server for AI agents
 
+![ArchTect with an Azure container view open](docs/public/images/screenshots/editing/azure-theme-icons.png)
 
+## Get started
 
----
+| Where | How |
+|---|---|
+| Browser | Open [archstudio.dev](https://archstudio.dev), then create a project or open an example. No install or account. Projects are stored in your browser, so export a copy of anything you want to keep. |
+| VS Code | Install the extension, then open a `.dsl` file. For CALM, open a `*.calm.json`, `*.architecture.json` or `architecture.json` file with **ArchTect Diagram (CALM)**. |
 
-## Documentation
+The [documentation](https://archstudio.io/getting-started/) covers both, and helps you [choose between Structurizr DSL and CALM](https://archstudio.io/choose-a-format/).
 
-Full documentation is at **https://archstudio.io/**
+## Icon themes
 
-Covers:
-- Getting started with the VS Code extension
-- UI reference (canvas, toolbar, inspector)
-- All view types with DSL examples
-- Generating architecture documentation
-- DSL support matrix and command reference
+Add a published theme to a Structurizr DSL workspace:
 
----
+```dsl
+views {
+  themes https://archstudio.io/assets/themes/azure/2026.12/theme.json
+}
+```
+
+| Theme | Address |
+|---|---|
+| Azure | `https://archstudio.io/assets/themes/azure/2026.12/theme.json` |
+| AWS | `https://archstudio.io/assets/themes/aws/2026.12/theme.json` |
+| General elements | `https://archstudio.io/assets/themes/icons-base/2026.12/theme.json` |
+
+A published version never changes, so existing diagrams keep their icons.
 
 ## Report an issue or request a feature
 
-Use [GitHub Issues](https://github.com/nicobit/ArchTect/issues) to:
-- Report a bug
-- Request a feature
-- Ask a question
+Use [GitHub Issues](https://github.com/nicobit/ArchTect/issues) to report a bug, request a feature or ask a question. The templates ask for the information needed to act on a report quickly.
 
-Please use the provided templates so reports include the information needed to act on them quickly.
+## License
+
+Apache License 2.0: see [LICENSE](LICENSE).
+
+The licence does not cover third-party material in this repository, including the Microsoft Azure and Amazon Web Services icons. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
