@@ -1,23 +1,72 @@
 ---
 title: Projects & Workspaces
-description: Create, open, and manage ArchTect projects.
+description: Create, open, and manage ArchTect projects in the browser app and in VS Code.
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 
-This page explains how to create and open ArchTect projects.
+How you work with projects depends on where you run ArchTect:
 
-## Quick start
+- In the [browser app](#browser-app), projects are listed on the home page and saved in your browser.
+- In [VS Code](#vs-code-extension), a project is a set of files in your folder.
 
-1. Create a `.dsl` file (e.g., `workspace.dsl`) with your architecture model.
-2. Open it in VS Code.
-3. Click the **ArchTect icon** in the editor title bar to open the visual editor.
+## Browser app
 
-That's it — no project setup wizard required.
+The browser app opens on the home page, where you create, open and manage your projects.
 
-## Opening a DSL file
+<Aside type="caution" title="Your projects are stored only in this browser">
+Projects are saved in the browser's local storage, not on a server. **Clearing browser data deletes them**, and they don't appear in another browser or on another computer.
 
-### VS Code extension
+[Download](#manage-your-projects) a copy of anything you want to keep.
+</Aside>
+
+### Create a project
+
+1. Select **New project**.
+2. Enter a name. If you leave it empty, the project is called *Untitled*.
+3. Choose a format:
+
+   | Format | Description |
+   |---|---|
+   | **Structurizr DSL** | Text model and views in the Structurizr language |
+   | **CALM** | JSON architecture in the [FINOS CALM](https://calm.finos.org/) format |
+
+4. Select **Create project**.
+
+### Open a file
+
+To start from a file you already have, select **New project**, then **Open a file instead…**, and pick a `.dsl` or `.json` file. ArchTect creates a project from a copy of it. Later changes are saved in the browser, not back to your file.
+
+### Start from an example
+
+Open the **Examples** tab and select **Use this example**. You get your own project to change as you like.
+
+### Manage your projects
+
+The **My projects** tab lists your projects. You can search by name, filter by format, sort by last change or name, and switch between cards and a list. Each project has these actions:
+
+| Action | What it does |
+|---|---|
+| **Rename** | Changes the project name |
+| **Duplicate** | Creates a copy of the project |
+| **Download** | Saves the model to a file on your computer |
+| **Delete** | Removes the project after you confirm. This can't be undone |
+
+### Saving and backups
+
+Changes are saved in the browser automatically as you work. To return to the list, select **All projects** in the left rail.
+
+To back up a project, or move it to another browser or to VS Code, **Download** it. To bring it back into the browser app, use **Open a file instead…**.
+
+<Aside type="caution" title="A download contains the model only">
+Diagram positions you arranged by hand and appearance settings are stored separately in the browser, and may not be included in the downloaded file.
+</Aside>
+
+If ArchTect reports that a change couldn't be saved, browser storage may be full, or the project may have been changed or deleted in another tab. Copy your model from the DSL Editor before you leave the page.
+
+## VS Code extension
+
+### Open a DSL file
 
 | Method | Steps |
 |---|---|
@@ -25,12 +74,9 @@ That's it — no project setup wizard required.
 | **Explorer context menu** | Right-click a `.dsl` file → **ArchTect: Open with ArchTect** |
 | **Explorer context menu (folder)** | Right-click a project folder → **ArchTect: Open Project** |
 
-### Browser app
+No setup is required: create a `.dsl` file such as `workspace.dsl`, then open it with ArchTect.
 
-1. Open the ArchTect web app.
-2. Open or upload your `.dsl` file.
-
-## Creating a new project
+### Create a project
 
 Use the Command Palette (`Ctrl+Shift+P`) → `ArchTect: New Project` to create a new workspace with a wizard. This generates a `.dsl` file with a basic structure.
 
@@ -40,14 +86,9 @@ Use the Command Palette (`Ctrl+Shift+P`) → `ArchTect: New Project` to create a
 If your workspace includes project templates, the wizard offers them. Choose a template to pre-populate views and elements.
 </Aside>
 
-## Save behavior
+### Save behavior
 
-Changes you make on the canvas or in the DSL editor are synced bidirectionally — the underlying DSL is updated as you edit, and `Ctrl+S` applies the change and flushes it to disk.
-
-| Environment | Save behavior |
-|---|---|
-| **VS Code** | The DSL content updates in real time as you edit on the canvas. The file tab shows as modified until you save; use `Ctrl+S` to flush to disk. |
-| **Browser app** | `Ctrl+S` or the Save action writes changes to the project store. |
+Changes you make on the canvas or in the DSL editor are synced bidirectionally — the underlying DSL is updated as you edit. The file tab shows as modified until you save with `Ctrl+S`.
 
 <Aside type="note">
 **Conflicts**
@@ -55,7 +96,7 @@ Changes you make on the canvas or in the DSL editor are synced bidirectionally �
 When multiple editors modify the same `.dsl` file, the extension prompts to merge or accept one version.
 </Aside>
 
-## Recommended folder conventions
+### Recommended folder conventions
 
 Use a straightforward structure so other tools (CI, exporters) can locate DSL files:
 
@@ -66,7 +107,7 @@ Use a straightforward structure so other tools (CI, exporters) can locate DSL fi
 └── docs/                 # generated documentation and exports
 ```
 
-## Troubleshooting
+### Troubleshooting
 
 <details>
 <summary>File won't open / wrong editor</summary>

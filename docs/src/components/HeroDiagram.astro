@@ -1,0 +1,92 @@
+---
+// Home page diagram: the unmodified SVG exports of the "Basic Web App" example, Landscape view,
+// from https://archstudio.dev (Export as SVG, animated and static, with the canvas dark and light).
+// To update it, export again and replace the four files in public/assets/hero/.
+// Azure icons are Microsoft's; their terms are in /THIRD-PARTY-NOTICES.md.
+const base = '/assets/hero/basic-web-app';
+const alt =
+	'ArchTect Landscape view of an Azure basic web application: a customer and an operations engineer, the customer web application, Microsoft Entra ID and Azure Monitor, with the connections between them.';
+---
+
+<div class="hero-diagram not-content">
+	<div class="hero-diagram-bar">
+		<i></i><i></i><i></i>
+		<span>Azure Basic Web Application · Landscape view</span>
+	</div>
+	<div class="hero-diagram-scroll" tabindex="0" role="region" aria-label="Example diagram">
+		{['dark', 'light'].map((theme) => (
+			<picture class={`hero-diagram-${theme}`}>
+				<source media="(prefers-reduced-motion: reduce)" srcset={`${base}-${theme}-static.svg`} />
+				<img src={`${base}-${theme}.svg`} alt={alt} width="1616" height="683" />
+			</picture>
+		))}
+	</div>
+	<p class="hero-diagram-hint">Swipe to see the whole diagram.</p>
+</div>
+
+<style is:global>
+	.hero-diagram {
+		--hd-bg: #0d1117;
+		--hd-bar: #171a23;
+		--hd-border: #343949;
+		--hd-muted: #98a0b3;
+		max-width: 72rem;
+		margin: 0 auto;
+		overflow: hidden;
+		border: 1px solid var(--hd-border);
+		border-radius: 0.875rem;
+		background: var(--hd-bg);
+		box-shadow: var(--sl-shadow-lg);
+	}
+
+	:root[data-theme='light'] .hero-diagram {
+		--hd-bg: #ffffff;
+		--hd-bar: #f2f4f9;
+		--hd-border: #d5dae6;
+		--hd-muted: #5d667a;
+	}
+
+	.hero-diagram-bar {
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		padding: 0.7rem 1rem;
+		border-bottom: 1px solid var(--hd-border);
+		background: var(--hd-bar);
+		color: var(--hd-muted);
+		font-size: 0.8125rem;
+		line-height: 1.3;
+	}
+
+	.hero-diagram-bar i {
+		flex: none;
+		width: 0.7rem;
+		height: 0.7rem;
+		border-radius: 999px;
+		background: #ff5f57;
+	}
+	.hero-diagram-bar i:nth-child(2) { background: #febc2e; }
+	.hero-diagram-bar i:nth-child(3) { background: #28c840; }
+	.hero-diagram-bar span { margin-left: 0.5rem; }
+
+	.hero-diagram-scroll { overflow-x: auto; }
+	.hero-diagram picture { display: block; }
+	.hero-diagram img { display: block; width: 100%; max-width: none; height: auto; }
+	:root[data-theme='light'] .hero-diagram picture.hero-diagram-dark,
+	:root:not([data-theme='light']) .hero-diagram picture.hero-diagram-light { display: none; }
+
+	.hero-diagram-hint { display: none; }
+
+	/* On a phone the diagram keeps a readable size and scrolls sideways. */
+	@media (max-width: 40rem) {
+		.hero-diagram img { width: 48rem; }
+		.hero-diagram-hint {
+			display: block;
+			margin: 0;
+			padding: 0.4rem 1rem 0.6rem;
+			color: var(--hd-muted);
+			font-size: 0.75rem;
+			text-align: center;
+		}
+	}
+</style>

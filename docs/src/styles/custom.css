@@ -1,4 +1,4 @@
-/* ArchTect brand theme: gold/amber accent, dark-first background */
+/* ArchTect brand theme: indigo on near-black, matching the ArchTect app */
 
 /* Registering --sl-sidebar-width as a typed <length> makes it animatable —
    without this, browsers treat custom properties as opaque strings and any
@@ -11,31 +11,40 @@
 }
 
 :root {
-	--sl-color-accent-low: hsl(38, 60%, 20%);
-	--sl-color-accent: hsl(38, 76%, 40%);
-	--sl-color-accent-high: hsl(45, 76%, 55%);
-	--sl-color-bg: #0b0b0c;
-	--sl-color-bg-nav: #0b0b0c;
-	--sl-color-bg-sidebar: #0b0b0c;
-	--landing-bg-base: #05030a;
-	--landing-bg-glow: hsla(272, 78%, 30%, 0.4);
-	--landing-dot: hsla(277, 92%, 72%, 0.24);
-	--landing-plus: hsla(275, 100%, 76%, 0.64);
-	--landing-plus-glow: hsla(277, 100%, 67%, 0.28);
+	--sl-font: 'Inter';
+	--sl-color-accent-low: #262a4a;
+	--sl-color-accent: #6366f1;
+	--sl-color-accent-high: #b4bcff;
+	--sl-color-gray-5: #2a2f3d;
+	--sl-color-gray-6: #171a23;
+	--sl-color-black: #171a23;
+	--sl-color-bg: #0e1016;
+	--sl-color-bg-nav: #171a23;
+	--sl-color-bg-sidebar: #0e1016;
+	--landing-bg-base: #0e1016;
+	--landing-bg-glow: transparent;
+	--landing-dot: rgba(129, 140, 248, 0.22);
+	--landing-plus: rgba(148, 163, 184, 0.45);
+	--landing-plus-glow: transparent;
 }
 
 :root[data-theme='light'] {
-	--sl-color-accent-low: hsl(45, 76%, 88%);
-	--sl-color-accent: hsl(38, 76%, 38%);
-	--sl-color-accent-high: hsl(38, 70%, 25%);
-	--sl-color-bg: #ffffff;
+	--sl-color-white: #101828;
+	--sl-color-black: #ffffff;
+	--sl-color-accent-low: #eef0ff;
+	--sl-color-accent: #4f46e5;
+	--sl-color-accent-high: #4338ca;
+	--sl-color-gray-5: #e3e6ef;
+	--sl-color-gray-6: #eef0f6;
+	--sl-color-gray-7: #f6f7fb;
+	--sl-color-bg: #f6f7fb;
 	--sl-color-bg-nav: #ffffff;
-	--sl-color-bg-sidebar: #ffffff;
-	--landing-bg-base: #fbfaff;
-	--landing-bg-glow: hsla(275, 84%, 83%, 0.42);
-	--landing-dot: hsla(274, 63%, 57%, 0.2);
-	--landing-plus: hsla(273, 72%, 48%, 0.42);
-	--landing-plus-glow: hsla(275, 82%, 68%, 0.18);
+	--sl-color-bg-sidebar: #f6f7fb;
+	--landing-bg-base: #f6f7fb;
+	--landing-bg-glow: transparent;
+	--landing-dot: rgba(79, 70, 229, 0.2);
+	--landing-plus: rgba(100, 116, 139, 0.35);
+	--landing-plus-glow: transparent;
 }
 
 /* Animate the collapse/expand of the left sidebar: the elements whose size or
@@ -59,7 +68,7 @@
 }
 
 /* Branded scrollbar (Firefox + WebKit): left nav and right TOC panels, plus
-   the main page scroll — same gold color throughout. scrollbar-width: thin
+   the main page scroll — same accent color throughout. scrollbar-width: thin
    (what aspire.dev itself uses) narrows the Firefox scrollbar; the matching
    ::-webkit-scrollbar width covers Chrome/Edge/Safari, which don't support
    the thin keyword. Page scrollbar stays a touch narrower than the sidebar. */
@@ -144,7 +153,7 @@ html::-webkit-scrollbar-thumb {
 	position: relative;
 	isolation: isolate;
 	background:
-		radial-gradient(ellipse 70% 48% at 50% 12%, var(--landing-bg-glow), transparent 72%),
+		radial-gradient(ellipse 52% 30% at 50% 10%, var(--landing-bg-glow), transparent 72%),
 		var(--landing-bg-base);
 	overflow-x: clip;
 	overflow-y: auto;
@@ -251,7 +260,7 @@ html[data-has-hero] body {
 	height: 0.375rem;
 	width: 0.375rem;
 	border-radius: 999px;
-	background: #10b981;
+	background: var(--sl-color-accent);
 }
 
 .hero-actions {
@@ -310,12 +319,10 @@ html[data-has-hero] body {
 }
 
 .frame-short img {
-	max-height: 20rem;
-	width: auto;
+	width: 315px;
 	max-width: 100%;
-	object-fit: contain;
+	height: auto;
 	margin: 0 auto;
-	background: #ffffff;
 	border-radius: 0.75rem;
 	box-shadow: 0 20px 40px hsla(0, 0%, 0%, 0.35);
 	border: none;
@@ -654,4 +661,77 @@ h2.center {
 .footer-copyright {
 	font-size: 0.75rem;
 	color: var(--sl-color-gray-4);
+}
+
+/* Home page: cropped portrait screenshots, limited in height so they do not stretch their section. */
+.frame-tall,
+.mockup-preview {
+	display: flex;
+	justify-content: center;
+	background: #0e1016;
+}
+
+.frame-tall img,
+.mockup-preview img {
+	width: auto;
+	max-width: 100%;
+	max-height: 32rem;
+	object-fit: contain;
+}
+
+/* Keep the home headline to one line per sentence on wide screens. */
+@media (min-width: 50rem) {
+	.hero-imageless .hero h1 {
+		font-size: clamp(2rem, 4.2vw, 3.25rem);
+		text-wrap: balance;
+	}
+}
+
+/* Home page colours: one indigo for primary buttons and export icons, and
+   alternating bands so the sections do not blur together. */
+:root {
+	--landing-band: rgba(129, 140, 248, 0.06);
+}
+
+:root[data-theme='light'] {
+	--landing-band: rgba(79, 70, 229, 0.045);
+}
+
+.hero-imageless .hero .sl-link-button.primary {
+	background: var(--sl-color-accent);
+	border-color: var(--sl-color-accent);
+	color: #ffffff;
+}
+
+.section .card-grid > article.card.card {
+	--sl-card-border: var(--sl-color-accent);
+	--sl-card-bg: var(--sl-color-accent-low);
+}
+
+.section.section-alt {
+	background: var(--landing-band);
+	box-shadow: 0 0 0 100vmax var(--landing-band);
+	clip-path: inset(0 -100vmax);
+}
+
+:root[data-theme="light"] .mockup-preview {
+	background: var(--sl-color-gray-6);
+}
+
+/* Home page background: one faint square grid, without the dots or glow. */
+:root { --landing-grid: rgba(148, 163, 184, 0.075); }
+:root[data-theme='light'] { --landing-grid: rgba(71, 85, 105, 0.09); }
+
+[data-has-hero]::before {
+	display: none;
+}
+
+[data-has-hero]::after {
+	background-image:
+		linear-gradient(var(--landing-grid) 1px, transparent 1px),
+		linear-gradient(90deg, var(--landing-grid) 1px, transparent 1px);
+	background-size: 3rem 3rem;
+	mask-image: linear-gradient(to bottom, black 70%, transparent);
+	filter: none;
+	opacity: 1;
 }

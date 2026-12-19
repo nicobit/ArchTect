@@ -1,16 +1,23 @@
 ---
 title: Draw it. Write it. Ask AI.
-description: Documentation for ArchTect — a visual, AI-assisted editor for Structurizr DSL.
+description: ArchTect is a visual architecture IDE for Structurizr DSL, the C4 model and FINOS CALM, in the browser and in VS Code.
+head:
+  - tag: title
+    content: "ArchTect — Visual Architecture IDE for Structurizr DSL, C4 & FINOS CALM"
+  - tag: meta
+    attrs:
+      property: og:title
+      content: "ArchTect — Visual Architecture IDE for Structurizr DSL, C4 & FINOS CALM"
 template: splash
 editUrl: false
 tableOfContents: false
 pagefind: false
 hero:
   title: Draw it. Write it. Ask AI.<br />One architecture, always in sync.
-  tagline: ArchTect is a visual, AI-assisted IDE for Structurizr DSL. Design on the canvas, write the DSL by hand, or prompt an AI to model it — every change stays in sync across all three.
+  tagline: ArchTect is a visual, AI-assisted IDE for Structurizr DSL and FINOS CALM. Design on the canvas or write the code by hand, and both stay in sync. With Structurizr DSL, you can also prompt an AI to model it.
   actions:
     - text: Try ArchTect →
-      link: /getting-started/
+      link: https://archstudio.dev
       variant: primary
     - text: Explore the docs
       link: /overview/
@@ -18,10 +25,9 @@ hero:
 ---
 
 import { Tabs, TabItem, CardGrid, Card } from '@astrojs/starlight/components';
+import HeroDiagram from '../../components/HeroDiagram.astro';
 
-<div class="frame frame-hero">
-  ![Animated architecture diagram showing the BigBank system landscape with live data flow between systems](/assets/vscode/bigbank-animated.svg)
-</div>
+<HeroDiagram />
 
 <div class="section">
   <div class="frame dsl-demo">
@@ -57,14 +63,14 @@ workspace "My First Architecture" {
 
   </div>
       <div class="mockup-preview">
-        ![System Context view after adding a Database element and a "Reads from and writes to" relationship](/images/screenshots/getting-started/first-project-with-database.png)
+        ![System Context view after adding a Database element and a "Reads from and writes to" relationship](/images/screenshots/home/context-view.png)
       </div>
     </div>
   </div>
   <p class="caption">Every diagram is a faithful, deterministic projection of the DSL — stable, repeatable, and governance-ready.</p>
 </div>
 
-<div class="section split">
+<div class="section split section-alt">
   <div>
     <div class="eyebrow">01 · Bidirectional by design</div>
     <h2>Edit the canvas.<br />Or edit the DSL.</h2>
@@ -72,23 +78,23 @@ workspace "My First Architecture" {
     <a href="/portal-guide/canvas-and-dsl/" class="link-arrow">Explore the canvas and DSL editor →</a>
   </div>
   <div class="frame frame-short">
-    ![Inspector showing the System Context view's properties, including "Defined in DSL" origin](/images/screenshots/getting-started/first-project-inspector.png)
+    ![Inspector showing the System Context view's properties, including "Defined in DSL" origin](/images/screenshots/home/inspector.png)
   </div>
 </div>
 
 <div class="section split">
   <div class="frame frame-short order-first-mobile">
-    ![AI Chat panel](/images/screenshots/portal-guide/ai-chat-panel.png)
+    ![AI Chat panel](/images/screenshots/home/ai-chat.png)
   </div>
   <div>
     <div class="eyebrow">02 · Agent-ready</div>
     <h2>AI that sees your<br />whole model.</h2>
-    <p>An in-app AI chat and a VS Code Copilot chat participant understand your workspace — the model, the active view, the DSL — through an embedded MCP server. Ask for a new container, a deployment topology, or an arc42 write-up, and review the change before it lands.</p>
+    <p>An in-app AI chat and a VS Code Copilot chat participant understand your workspace — the model, the active view, the DSL — through an embedded MCP server. AI chat, Copilot and MCP work with Structurizr DSL. Ask for a new container, a deployment topology, or an arc42 write-up, and review the change before it lands.</p>
     <a href="/vscode-extension/mcp/" class="link-arrow">Set up the MCP server →</a>
   </div>
 </div>
 
-<div class="section">
+<div class="section section-alt">
   <div class="eyebrow center">03 · One application model</div>
   <h2 class="center">Every view type has its own rules.</h2>
   <p class="center lead">System Context, Container, Component, Dynamic, Deployment, and Filtered views aren't interchangeable boxes-and-arrows — each has its own semantics, and stable view keys keep reviews and diffs meaningful over time.</p>
@@ -132,20 +138,30 @@ workspace "My First Architecture" {
 <div class="section center">
   <div class="eyebrow center">04 · Local first, wherever you work</div>
   <h2>One workspace. Same fidelity.</h2>
-  <p class="lead">Use the same <code>.dsl</code> workspace as a VS Code extension or straight in the browser — no server, no account.</p>
+  <p class="lead">Use the same <code>.dsl</code> workspace or CALM file as a VS Code extension or straight in the browser — no server, no account.</p>
 
   <Tabs>
     <TabItem label="VS Code extension">
-      Open a `.dsl` file and the ArchTect icon appears in the editor toolbar. The canvas opens alongside your DSL, backed by the same MCP server your AI agents use.
+      Open a `.dsl` file and the ArchTect icon appears in the editor toolbar. The canvas opens alongside your DSL, backed by the same MCP server your AI agents use. Open a CALM file with **Open With → ArchTect Diagram (CALM)**.
 
       [Getting started: VS Code extension →](/getting-started/vscode-extension/)
     </TabItem>
     <TabItem label="Browser app">
-      No install. Open the web app, load or paste a `.dsl` file, and get the same editor, views, and export pipeline.
+      No install. Open the web app and start a Structurizr DSL or CALM project, or open a `.dsl` or `.json` file.
 
       [Getting started: Browser app →](/getting-started/browser-app/)
     </TabItem>
   </Tabs>
+</div>
+
+<div class="section center section-alt">
+  <div class="eyebrow center">Also for FINOS CALM</div>
+  <h2 class="center">Draw, edit and check CALM architectures.</h2>
+  <p class="lead">Edit nodes, connections, flows and controls on the diagram, check them against the CALM schemas, and compare versions. The CALM JSON file stays the source of truth.</p>
+  <div class="hero-actions">
+    <a href="/calm/" class="btn btn-primary">Explore CALM →</a>
+    <a href="/choose-a-format/" class="btn btn-secondary">Structurizr DSL or CALM?</a>
+  </div>
 </div>
 
 <div class="section split">
@@ -155,20 +171,22 @@ workspace "My First Architecture" {
     <p>Apply a cloud provider's icon set or stick to classic C4 shapes — per view, without touching the underlying model.</p>
     <a href="/editing/themes/" class="link-arrow">Explore themes →</a>
   </div>
-  <div class="frame">
-    ![Container view styled with AWS theme icons](/images/screenshots/editing/aws-theme-icons.png)
+  <div class="frame frame-tall">
+    ![Container view of an Azure web application, styled with Azure icons](/images/screenshots/home/azure-containers.png)
   </div>
 </div>
 
-<div class="section">
+<div class="section section-alt">
   <div class="eyebrow center">06 · Export everywhere</div>
   <h2 class="center">Ship the diagram, not just the model.</h2>
-  <p class="center lead">Every format your team already uses, generated directly from the DSL — plus full arc42 documentation.</p>
+  <p class="center lead">Every format your team already uses, generated directly from your model — plus full arc42 documentation for Structurizr DSL.</p>
 
   <CardGrid>
     <Card title="Images" icon="seti:image">PNG and SVG for docs and presentations.</Card>
-    <Card title="Mermaid" icon="seti:mdx">GitHub-native and Notion-native diagrams.</Card>
-    <Card title="PlantUML" icon="seti:plain">Confluence, GitLab, and wiki integration.</Card>
+    <Card title="PowerPoint" icon="laptop">Editable boxes and labels in your slides.</Card>
+    <Card title="Standalone HTML" icon="document">The diagram as an HTML file.</Card>
+    <Card title="Mermaid" icon="random">GitHub-native and Notion-native diagrams.</Card>
+    <Card title="PlantUML" icon="seti:java">Confluence, GitLab, and wiki integration.</Card>
     <Card title="draw.io" icon="pencil">Editable diagrams.net files.</Card>
     <Card title="Ilograph" icon="puzzle">Interactive, explorable architecture.</Card>
     <Card title="arc42 docs" icon="open-book">Full documentation generated from your model.</Card>
@@ -197,9 +215,9 @@ workspace "My First Architecture" {
   </p>
 </div>
 
-<div class="section center closing-cta">
+<div class="section center closing-cta section-alt">
   <h2>Start building without friction.</h2>
-  <p class="lead">Install the VS Code extension, open the browser app, or bring an existing Structurizr DSL workspace — same fidelity everywhere.</p>
+  <p class="lead">Install the VS Code extension, open the browser app, or bring an existing Structurizr DSL workspace or CALM file.</p>
   <div class="hero-actions">
     <a href="/getting-started/" class="btn btn-primary">Getting Started →</a>
     <a href="/overview/" class="btn btn-secondary">Explore the docs</a>
@@ -211,7 +229,7 @@ workspace "My First Architecture" {
   <div class="footer-grid">
     <div>
       <div class="footer-title">ArchTect</div>
-      <p>A visual, AI-assisted way to model, edit, and document software architecture as Structurizr DSL.</p>
+      <p>A visual, AI-assisted way to model, edit, and document software architecture as Structurizr DSL or FINOS CALM.</p>
     </div>
     <div>
       <div class="footer-heading">Resources</div>

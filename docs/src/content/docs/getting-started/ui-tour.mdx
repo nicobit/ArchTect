@@ -5,6 +5,10 @@ description: A guided walkthrough of the ArchTect interface — canvas, panels, 
 
 import { Aside } from '@astrojs/starlight/components';
 
+:::note[CALM projects]
+This tour shows a Structurizr DSL project. In a CALM project, the DSL Editor is called **CALM JSON** and there are more panels. See [FINOS CALM](/calm/).
+:::
+
 ArchTect's interface is organized around a few key areas. This page gives you a quick orientation so you know where everything is.
 
 ![ArchTect full-window view: left rail and panel, canvas, and Inspector](/images/screenshots/portal-guide/full-window-three-panel.png)
@@ -61,13 +65,13 @@ The **toolbar** at the top of the canvas provides quick access to common actions
 
 ## DSL Editor
 
-The **DSL Editor** tab gives you direct access to the Structurizr DSL source. It uses Monaco (the same editor engine as VS Code) with syntax highlighting and diagnostics.
+The **DSL Editor** panel, opened from the left rail, gives you direct access to the Structurizr DSL source. It uses Monaco (the same editor engine as VS Code) with syntax highlighting and diagnostics.
 
 - Changes in the DSL editor update the canvas automatically.
 - Changes on the canvas serialize back to the DSL automatically.
 - This bidirectional sync is a core feature of ArchTect — you can work in whichever mode is most productive.
 
-![DSL Editor tab showing syntax-highlighted Structurizr DSL source](/images/screenshots/portal-guide/dsl-editor-tab.png)
+![DSL Editor panel showing syntax-highlighted Structurizr DSL source](/images/screenshots/portal-guide/dsl-editor-tab.png)
 
 <Aside type="tip">
 **Split workflow**
