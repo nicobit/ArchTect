@@ -1,0 +1,24 @@
+# ArchTect
+
+> ArchTect is a visual architecture IDE for Structurizr DSL, the C4 model and FINOS CALM, in the browser and in VS Code. Architecture stays in text files you can version: the diagram and the file stay in sync.
+
+- Documentation: https://archstudio.io
+- Browser IDE, no install: https://archstudio.dev
+- VS Code extension: nicobit.c4archtect (https://marketplace.visualstudio.com/items?itemName=nicobit.c4archtect, https://open-vsx.org/extension/nicobit/c4archtect)
+- Source code: https://github.com/nicobit/ArchTect (Apache-2.0)
+
+## Formats
+- Structurizr DSL (`.dsl`), with C4 views: system context, container, component, dynamic, deployment and filtered
+- FINOS CALM (`*.calm.json`, `*.architecture.json`, `architecture.json`)
+
+The AI chat and arc42 generation work with Structurizr DSL, not CALM. The Copilot chat participant and the MCP server are part of the VS Code extension.
+
+## Documentation
+- [Overview](https://archstudio.io/overview/)
+- [Getting started](https://archstudio.io/getting-started/)
+- [Structurizr DSL or CALM](https://archstudio.io/choose-a-format/)
+- [Structurizr DSL modeling](https://archstudio.io/modeling/)
+- [FINOS CALM](https://archstudio.io/calm/)
+- [Themes and icons](https://archstudio.io/editing/themes/)
+- [Export](https://archstudio.io/export/)
+- [VS Code extension](https://archstudio.io/vscode-extension/)

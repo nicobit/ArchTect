@@ -1,5 +1,54 @@
 ---
 import Default from '@astrojs/starlight/components/Head.astro';
+
+// Describes the product to search engines; on the home page only.
+const product = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ArchTect",
+  "alternateName": [
+    "ArchTect IDE",
+    "ArchStudio",
+    "c4archtect"
+  ],
+  "applicationCategory": "DeveloperApplication",
+  "applicationSubCategory": "Software Architecture Modeling IDE",
+  "operatingSystem": "Web browser, Windows, macOS, Linux (VS Code 1.84+)",
+  "description": "ArchTect is a visual architecture IDE for Structurizr DSL, the C4 model and FINOS CALM, in the browser and in VS Code. It includes an AI chat and arc42 documentation for Structurizr DSL; the VS Code extension adds a Copilot chat participant and an MCP server.",
+  "url": "https://archstudio.io",
+  "installUrl": [
+    "https://archstudio.dev",
+    "https://marketplace.visualstudio.com/items?itemName=nicobit.c4archtect",
+    "https://open-vsx.org/extension/nicobit/c4archtect"
+  ],
+  "softwareHelp": {
+    "@type": "CreativeWork",
+    "url": "https://archstudio.io/overview/"
+  },
+  "sameAs": [
+    "https://github.com/nicobit/ArchTect"
+  ],
+  "license": "https://www.apache.org/licenses/LICENSE-2.0",
+  "author": {
+    "@type": "Person",
+    "name": "Nicola Bitetti",
+    "url": "https://github.com/nicobit"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "Visual canvas synchronized with the Structurizr DSL text",
+    "FINOS CALM visual editing and validation",
+    "C4 views: system context, container, component, dynamic, deployment, filtered",
+    "MCP server for AI agents (VS Code extension, Structurizr DSL)",
+    "AI chat and arc42 documentation generation (Structurizr DSL)",
+    "Export to Mermaid, PlantUML, draw.io, Ilograph, SVG and PNG"
+  ]
+};
+const isHome = Astro.url.pathname === '/';
 ---
 
 {/* Applied before the body paints, so the sidebar renders already collapsed
@@ -11,3 +60,5 @@ import Default from '@astrojs/starlight/components/Head.astro';
 </script>
 
 <Default {...Astro.props} />
+
+{isHome && <script is:inline type="application/ld+json" set:html={JSON.stringify(product)} />}
