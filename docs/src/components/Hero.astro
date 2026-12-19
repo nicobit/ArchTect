@@ -7,9 +7,21 @@ const isSplash = Astro.locals.starlightRoute.entry.data.template === 'splash';
 {isSplash && (
 	<div class="hero-eyebrow">
 		<span class="hero-dot" />
-		Open source and architect first
+		THE VISUAL IDE FOR ARCHITECTURE
 	</div>
 )}
 <div class:list={{ 'hero-imageless': isSplash && !Astro.locals.starlightRoute.entry.data.hero?.image }}>
 	<Default {...Astro.props}><slot /></Default>
 </div>
+
+<script>
+	const title = document.querySelector<HTMLHeadingElement>('.hero-imageless .hero h1');
+	const lineBreak = title?.querySelector('br');
+	const secondLine = lineBreak?.nextSibling;
+	if (title && lineBreak && secondLine?.nodeType === Node.TEXT_NODE && secondLine.textContent?.trim()) {
+		const accent = document.createElement('span');
+		accent.className = 'landing-title-accent';
+		accent.textContent = secondLine.textContent;
+		secondLine.replaceWith(accent);
+	}
+</script>

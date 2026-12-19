@@ -27,9 +27,9 @@
 
         <!-- Right hex -->
         <g>
-          <polygon fill="#6366F1" points="326,200 386,235 386,305 326,340 266,305 266,235"/>
-          <polygon fill="#818CF8" points="326,200 266,235 266,305 326,270"/>
-          <polygon fill="#4F46E5" points="326,270 386,305 326,340 326,270"/>
+          <polygon fill="#A879FF" points="326,200 386,235 386,305 326,340 266,305 266,235"/>
+          <polygon fill="#C69AFF" points="326,200 266,235 266,305 326,270"/>
+          <polygon fill="#7C4DFF" points="326,270 386,305 326,340 326,270"/>
         </g>
       </g>
     </g>
@@ -41,6 +41,6 @@
        and vertical centering against the logo's 10-150 y-range. -->
   <g font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif"
      font-size="103.8" font-weight="700" letter-spacing="0.5">
-    <text x="172" y="123" text-anchor="start" fill="#F1F3F9">Arch</text><text x="404" y="123" text-anchor="start" fill="#6366F1">Tect</text>
+    <text x="172" y="123" text-anchor="start" fill="#F5F2FF">Arch</text><text x="404" y="123" text-anchor="start" fill="#C69AFF">Tect</text>
   </g>
 </svg>

@@ -12,6 +12,7 @@
 
 :root {
 	--sl-font: 'Inter';
+	--landing-display: 'Space Grotesk', 'Inter', sans-serif;
 	--sl-color-accent-low: #262a4a;
 	--sl-color-accent: #6366f1;
 	--sl-color-accent-high: #b4bcff;
@@ -27,6 +28,83 @@
 	--landing-plus: rgba(148, 163, 184, 0.45);
 	--landing-plus-glow: transparent;
 }
+
+/* Reference landing page */
+.archtect-landing {
+	position: relative;
+	min-height: calc(100vh - var(--sl-nav-height));
+	margin-inline: calc(50% - 50vw);
+	overflow: hidden;
+	background: #0b0a12;
+	color: #f5f2ff;
+}
+
+.archtect-landing a { color: inherit; }
+
+.landing-blueprint {
+	position: absolute;
+	inset: 0 0 auto;
+	height: 43rem;
+	pointer-events: none;
+	overflow: hidden;
+	background: radial-gradient(ellipse at 50% 48%, #29184a 0%, #12101e 38%, transparent 70%);
+	mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
+}
+
+.landing-blueprint::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background-image: linear-gradient(#aa83ff12 1px, transparent 1px), linear-gradient(90deg, #aa83ff12 1px, transparent 1px);
+	background-size: 54px 54px;
+	mask-image: radial-gradient(ellipse at 50% 51%, #000, transparent 75%);
+}
+
+.landing-blueprint span { position: absolute; width: 15rem; height: 15rem; border: 1px solid #a682fa33; transform: rotate(30deg) skewY(-24deg); opacity: .6; }
+.landing-blueprint span:nth-child(1) { left: 5%; top: 13rem; }
+.landing-blueprint span:nth-child(2) { right: 4%; top: 8rem; }
+.landing-blueprint span:nth-child(3) { left: 14%; top: 28rem; width: 7rem; height: 7rem; opacity: .35; }
+.landing-blueprint span:nth-child(4) { right: 18%; top: 27rem; width: 8rem; height: 8rem; opacity: .35; }
+
+.landing-hero, .landing-demo, .landing-features, .landing-cta { position: relative; z-index: 1; max-width: 71rem; margin-inline: auto; padding-inline: 1.5rem; }
+.landing-hero { display: flex; flex-direction: column; align-items: center; padding-top: 5.25rem; padding-bottom: 3.5rem; text-align: center; }
+.landing-eyebrow, .landing-section-label { color: #dbc4ff; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .7rem; font-weight: 600; letter-spacing: .14em; }
+.landing-eyebrow { display: inline-flex; align-items: center; gap: .55rem; border: 1px solid #503a71; border-radius: 999px; background: #21162f; padding: .45rem .8rem; }
+.landing-eyebrow span { width: .4rem; height: .4rem; border-radius: 50%; background: #c191ff; box-shadow: 0 0 10px #c191ff; }
+.landing-hero h1, .landing-features h2, .landing-cta h2 { margin: 1.4rem 0 0; font-family: var(--landing-display); font-weight: 700; letter-spacing: -.07em; line-height: .99; }
+.landing-hero h1 { font-size: clamp(3.2rem, 8vw, 5.65rem); }
+.landing-hero h1 em { font-style: normal; background: linear-gradient(100deg, #d6afff, #b990ff 55%, #9a81ff); background-clip: text; color: transparent; }
+.landing-hero > p { max-width: 35rem; margin: 1.5rem 0 0; color: #c2b9d4; font-size: 1.05rem; line-height: 1.65; }
+.landing-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.75rem; }
+.landing-button { display: inline-flex; min-height: 3rem; align-items: center; gap: .65rem; border-radius: .55rem; padding: .75rem 1.1rem; font-size: .875rem; font-weight: 700; text-decoration: none; transition: background-color .15s, border-color .15s, transform .15s; }
+.landing-button:hover { transform: translateY(-1px); text-decoration: none; }
+.landing-button.primary { background: #c69aff; color: #1a0c2b; box-shadow: 0 4px 24px #a16aff4a; }
+.landing-button.primary:hover { background: #d7b6ff; }
+.landing-button.secondary { border: 1px solid #574565; background: #171221; color: #eee6f8; }
+.landing-button.secondary:hover { border-color: #a67de1; background: #2a1e3b; }
+
+.landing-demo { padding-bottom: 5rem; }
+.demo-window { overflow: hidden; border: 1px solid #493965; border-radius: 1rem; background: #0e0e16; box-shadow: 0 -16px 100px #8855e326, 0 25px 80px #0007; }
+.demo-titlebar { display: flex; min-height: 3.2rem; align-items: center; justify-content: space-between; gap: .75rem; border-bottom: 1px solid #272536; background: #15141f; padding: .6rem 1.25rem; }
+.demo-dots { display: flex; gap: .45rem; }
+.demo-dots span { width: .6rem; height: .6rem; border-radius: 50%; background: #f47a84; }
+.demo-dots span:nth-child(2) { background: #ecb76c; }.demo-dots span:nth-child(3) { background: #72cfa7; }
+.demo-title { color: #d3cde1; font-size: .875rem; }.demo-title-icon { color: #c69aff; }.demo-badge { border: 1px solid #493760; border-radius: .35rem; background: #251c38; padding: .3rem .5rem; color: #d3baff; font: .65rem ui-monospace, monospace; }
+.demo-layout { display: grid; grid-template-columns: 12rem minmax(0, 1fr) 14rem; min-height: 26rem; }
+.demo-workspace, .demo-inspector { background: #12111b; padding: 1.2rem .8rem; }.demo-workspace { border-right: 1px solid #282537; }.demo-inspector { border-left: 1px solid #282537; padding-inline: 1rem; }
+.demo-label { margin: 0 .5rem .55rem; color: #aaa2bc; font: .65rem ui-monospace, monospace; letter-spacing: .12em; }.demo-label-spaced { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #2a2738; }
+.demo-tab, .demo-element { display: flex; width: 100%; min-height: 2.75rem; align-items: center; gap: .55rem; border: 0; border-radius: .35rem; background: transparent; padding: .5rem .65rem; color: #b8b1cb; font: .8rem Inter, sans-serif; text-align: left; cursor: pointer; }.demo-tab:hover, .demo-element:hover, .demo-tab.is-active, .demo-element.is-selected { background: #2b2040; color: #dfcdff; }.demo-element.is-selected { background: #20192e; }.demo-element-icon { width: 1.1rem; color: #c3a6ff; text-align: center; }
+.demo-canvas { position: relative; min-width: 0; overflow: hidden; background-color: #101019; background-image: radial-gradient(#73618e55 1px, transparent 1px); background-size: 17px 17px; }
+.canvas-mode { position: absolute; top: .8rem; left: .8rem; display: flex; align-items: center; gap: .45rem; border: 1px solid #333046; border-radius: .35rem; background: #171621; padding: .65rem .75rem; color: #d1c7e4; font-size: .8rem; }.canvas-mode-icon { color: #c69aff; }
+.canvas-lines { position: absolute; inset: 4rem 7% 4rem; width: 86%; height: calc(100% - 8rem); overflow: visible; }.canvas-lines path { fill: none; stroke: #8970b3; stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+.canvas-node { position: absolute; display: flex; min-width: 8rem; flex-direction: column; align-items: center; border: 1px solid #423650; border-radius: .55rem; background: #191724; padding: .65rem .7rem; color: #eee6f8; cursor: pointer; transform: translate(-50%, -50%); }.canvas-node:hover, .canvas-node.is-selected { border-color: #b889ff; background: #211833; box-shadow: 0 0 24px #9560ff35; }.canvas-node > span { margin-bottom: .25rem; color: #c3a6ff; font-size: 1rem; }.canvas-node strong { font-size: .75rem; }.canvas-node small { color: #aaa2bc; font-size: .65rem; }.node-client { left: 18%; top: 50%; }.node-model { left: 47%; top: 50%; }.node-views { left: 76%; top: 33%; }.node-docs { left: 76%; top: 68%; }
+.canvas-controls { position: absolute; bottom: .65rem; left: .75rem; display: flex; align-items: center; border: 1px solid #333046; border-radius: .35rem; background: #171621; color: #ded5ed; }.canvas-controls button { width: 2.25rem; height: 2.25rem; border: 0; border-right: 1px solid #333046; background: transparent; color: inherit; cursor: pointer; }.canvas-controls button:last-child { border-right: 0; border-left: 1px solid #333046; }.canvas-controls button:hover { background: #322644; }.canvas-controls output { min-width: 2.8rem; text-align: center; font: .65rem ui-monospace, monospace; }
+.inspector-heading { display: flex; align-items: center; gap: .6rem; margin-top: 1rem; }.inspector-heading h2 { margin: 0; color: #eee6f8; font-size: .85rem; }.inspector-icon { display: grid; width: 2rem; height: 2rem; place-items: center; border-radius: .4rem; background: #271d3d; color: #c3a6ff; }.inspector-details { margin: 1rem 0 0; border-block: 1px solid #2c2839; padding: .75rem 0; font-size: .75rem; }.inspector-details div { display: flex; justify-content: space-between; gap: .5rem; padding: .3rem 0; }.inspector-details dt { color: #b4abc6; }.inspector-details dd { margin: 0; text-align: right; }.inspector-copy { color: #bcb4ce; font-size: .78rem; line-height: 1.6; }.demo-caption { margin: 1rem 0 0; color: #aaa2bc; font-size: .8rem; text-align: center; }
+
+.landing-features { padding-top: 3rem; padding-bottom: 5rem; }.landing-section-label { margin: 0; color: #caa5ff; }.landing-features h2, .landing-cta h2 { margin-top: .75rem; font-size: clamp(2.2rem, 5vw, 3.4rem); }.feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }.feature-grid article { border: 1px solid #30263f; border-radius: .75rem; background: #14111e; padding: 1.5rem; }.feature-icon { display: grid; width: 2.5rem; height: 2.5rem; place-items: center; border-radius: .5rem; background: #271a3b; color: #d2abff; font-weight: 700; }.feature-grid h3 { margin: 1.25rem 0 0; font-family: var(--landing-display); font-size: 1.2rem; }.feature-grid p, .landing-cta p { color: #bcb4cd; font-size: .9rem; line-height: 1.65; }.landing-cta { border-top: 1px solid #262238; padding-top: 4rem; padding-bottom: 5rem; text-align: center; }.landing-cta p { max-width: 34rem; margin: 1rem auto 0; }.landing-cta .landing-actions { margin-top: 1.5rem; }
+
+@media (max-width: 50rem) { .landing-hero { padding-top: 3.5rem; }.demo-layout { grid-template-columns: 1fr; }.demo-workspace { display: flex; flex-wrap: wrap; gap: .35rem; border-right: 0; border-bottom: 1px solid #282537; padding: .75rem; }.demo-label { width: 100%; margin-bottom: 0; }.demo-label-spaced, .demo-element { display: none; }.demo-tab { width: auto; }.demo-inspector { border-top: 1px solid #282537; border-left: 0; }.demo-canvas { min-height: 23rem; }.feature-grid { grid-template-columns: 1fr; } }
+@media (max-width: 35rem) { .landing-hero h1 { font-size: 3rem; }.demo-titlebar { padding-inline: .75rem; }.demo-dots { display: none; }.demo-badge { font-size: .55rem; }.landing-hero, .landing-demo, .landing-features, .landing-cta { padding-inline: 1rem; } }
 
 :root[data-theme='light'] {
 	--sl-color-white: #101828;
@@ -717,6 +795,27 @@ h2.center {
 	opacity: 1;
 }
 
+.landing-blueprint-reference {
+	position: absolute;
+	top: 0;
+	left: 50%;
+	z-index: 0;
+	width: 100vw;
+	height: 42rem;
+	overflow: hidden;
+	pointer-events: none;
+	transform: translateX(-50%);
+	mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 100%);
+}
+
+.landing-blueprint-reference > * { position: absolute; inset: 0; }
+.landing-blueprint-glow { background: radial-gradient(ellipse at 50% 56%, #29184a 0%, #12101e 37%, transparent 70%); }
+.landing-blueprint-grid { background: linear-gradient(#aa83ff12 1px, transparent 1px), linear-gradient(90deg, #aa83ff12 1px, transparent 1px); background-size: 54px 54px; mask-image: radial-gradient(ellipse at 50% 51%, #000, transparent 75%); }
+.landing-blueprint-reference svg { width: 100%; height: 100%; color: #8460cf; }
+.landing-blueprint-reference + .hero-diagram { position: relative; z-index: 1; }
+.sl-markdown-content > :not(.landing-blueprint-reference) { position: relative; z-index: 1; }
+html[data-has-hero] .hero-imageless { position: relative; z-index: 1; }
+
 /* Home page: the same diagram in two styles, exported from ArchTect. */
 .theme-compare {
 	display: grid;
@@ -827,4 +926,139 @@ h2.center {
 /* The zoomed replay follows each step, so it fits a phone without swiping */
 @media (max-width: 40rem) and (prefers-reduced-motion: no-preference) {
 	.view-shot img[src*='-steps-'] { width: 100%; }
+}
+
+/* Reference visual treatment for the existing ArchTect homepage. The content
+   remains the documentation homepage; these rules bring its presentation in
+   line with the visual direction in FIGMA. */
+:root {
+	--sl-color-accent: #a879ff;
+	--sl-color-accent-high: #d6b6ff;
+	--sl-color-accent-low: #271a3b;
+	--landing-bg-base: #0b0a12;
+	--landing-grid: rgba(170, 131, 255, 0.075);
+	--landing-band: rgba(169, 121, 255, 0.055);
+}
+
+[data-has-hero] {
+	background:
+		radial-gradient(ellipse 55% 34% at 50% 8%, #29184a 0%, transparent 72%),
+		var(--landing-bg-base);
+}
+
+[data-has-hero]::after {
+	background-image:
+		linear-gradient(var(--landing-grid) 1px, transparent 1px),
+		linear-gradient(90deg, var(--landing-grid) 1px, transparent 1px);
+	background-size: 3.375rem 3.375rem;
+	mask-image: radial-gradient(ellipse 52rem 35rem at 50% 17%, #000, transparent 82%);
+	opacity: 1;
+}
+
+[data-has-hero] .sl-container { max-width: 71rem; }
+.hero-imageless .hero { padding-top: .9rem; padding-bottom: 3rem; }
+.hero-imageless .hero h1 { font-family: 'Space Grotesk', Inter, sans-serif; font-size: clamp(3rem, 8vw, 5.65rem); font-weight: 700; letter-spacing: -.07em; line-height: .99; color: #f5f2ff; }
+.hero-imageless .hero h1 .landing-title-accent { background: linear-gradient(100deg, #d6afff, #b990ff 55%, #9a81ff); background-clip: text; -webkit-background-clip: text; color: transparent; }
+.hero-imageless .hero .tagline { max-width: 35rem; color: #c2b9d4; font-size: 1.05rem; line-height: 1.65; }
+.hero-imageless .hero .sl-link-button.primary { border-color: #c69aff; background: #c69aff; color: #1a0c2b; box-shadow: 0 4px 24px #a16aff4a; }
+.hero-imageless .hero .sl-link-button.secondary { border-color: #574565; background: #171221; color: #eee6f8; }
+.hero-imageless .hero .sl-link-button { border-radius: .55rem; font-weight: 700; }
+.hero-eyebrow { display: flex; width: fit-content; align-items: center; gap: .5rem; margin-inline: auto; border: 1px solid #503a71; border-radius: 999px; background: #21162f; padding: .375rem .75rem; color: #dbc4ff; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: .75rem; font-weight: 400; letter-spacing: .12em; }
+.hero-dot { width: .375rem; height: .375rem; flex: none; background: #c191ff; box-shadow: 0 0 10px #c191ff; }
+
+.hero-diagram { border-color: #493965; border-radius: 1rem; background: #0e0e16; box-shadow: 0 -16px 100px #8855e326, 0 25px 80px #0007; }
+.hero-diagram-bar { border-color: #272536; background: #15141f; color: #d3cde1; }
+
+.section { padding-block: 5rem; }
+.section h2, .closing-cta h2 { font-family: 'Space Grotesk', Inter, sans-serif; letter-spacing: -.055em; }
+.eyebrow, .landing-section-label { color: #caa5ff; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+.section.section-alt { background: rgba(169, 121, 255, .055); }
+.section .card-grid > article.card.card { border-color: #30263f; background: #14111e; }
+.examples a, .compare-card { border-color: #30263f; background: #14111e; }
+.frame { border-color: #493965; border-radius: 1rem; background: #0e0e16; }
+.btn.btn-primary { background: #c69aff; color: #1a0c2b; }
+.btn.btn-secondary { border-color: #574565; background: #171221; color: #eee6f8; }
+.landing-footer { border-color: #262238; }
+
+@media (max-width: 50rem) {
+	.hero-imageless .hero { padding-top: .75rem; }
+	.section { padding-block: 3.5rem; }
+}
+
+/* The reference landing page is intentionally dark even when the Starlight
+   theme selector is set to Auto. Documentation routes retain their theme. */
+html[data-has-hero] body,
+html[data-has-hero] .header {
+	background: #0b0a12;
+	color: #f5f2ff;
+}
+
+html[data-has-hero] .header {
+	border-color: #262238;
+}
+
+html[data-has-hero] .hero-imageless .hero h1,
+html[data-has-hero] .hero-imageless .hero .tagline,
+html[data-has-hero] .section,
+html[data-has-hero] .section p,
+html[data-has-hero] .facts dd,
+html[data-has-hero] .footer-title,
+html[data-has-hero] .footer-heading {
+	color: #f5f2ff;
+}
+
+html[data-has-hero] .hero-imageless .hero .tagline,
+html[data-has-hero] .section p,
+html[data-has-hero] .footer-grid p,
+html[data-has-hero] .footer-grid ul a {
+	color: #bcb4cd;
+}
+
+html[data-has-hero] .hero-diagram,
+html[data-has-hero] .frame,
+html[data-has-hero] .compare-card,
+html[data-has-hero] .examples a,
+html[data-has-hero] .section .card-grid > article.card.card {
+	border-color: #30263f;
+	background: #14111e;
+}
+
+html[data-has-hero] .hero-diagram picture.hero-diagram-dark { display: block; }
+html[data-has-hero] .hero-diagram picture.hero-diagram-light { display: none; }
+
+/* Restore the light theme on the landing page. The dark Figma treatment is
+   the default, but the Starlight theme switch must still be meaningful. */
+html[data-theme='light'][data-has-hero] body,
+html[data-theme='light'][data-has-hero] .header {
+	background: #f6f7fb;
+	color: #101828;
+}
+
+html[data-theme='light'][data-has-hero] .header { border-color: #e3e6ef; }
+html[data-theme='light'][data-has-hero] [data-has-hero] { background: #f6f7fb; }
+html[data-theme='light'][data-has-hero] .hero-imageless .hero h1,
+html[data-theme='light'][data-has-hero] .section,
+html[data-theme='light'][data-has-hero] .section h2,
+html[data-theme='light'][data-has-hero] .facts dd,
+html[data-theme='light'][data-has-hero] .footer-title,
+html[data-theme='light'][data-has-hero] .footer-heading { color: #101828; }
+html[data-theme='light'][data-has-hero] .hero-imageless .hero .tagline,
+html[data-theme='light'][data-has-hero] .section p,
+html[data-theme='light'][data-has-hero] .footer-grid p,
+html[data-theme='light'][data-has-hero] .footer-grid ul a { color: #475467; }
+html[data-theme='light'][data-has-hero] .landing-blueprint-glow { background: radial-gradient(ellipse at 50% 56%, #e8ddff 0%, #f6f7fb 58%, transparent 78%); }
+html[data-theme='light'][data-has-hero] .landing-blueprint-grid { background-image: linear-gradient(#7051a51c 1px, transparent 1px), linear-gradient(90deg, #7051a51c 1px, transparent 1px); }
+html[data-theme='light'][data-has-hero] .landing-blueprint-reference svg { opacity: .45; }
+html[data-theme='light'][data-has-hero] .hero-diagram picture.hero-diagram-dark { display: none; }
+html[data-theme='light'][data-has-hero] .hero-diagram picture.hero-diagram-light { display: block; }
+html[data-theme='light'][data-has-hero] .hero-diagram,
+html[data-theme='light'][data-has-hero] .frame,
+html[data-theme='light'][data-has-hero] .compare-card,
+html[data-theme='light'][data-has-hero] .examples a,
+html[data-theme='light'][data-has-hero] .section .card-grid > article.card.card { border-color: #d5dae6; background: #ffffff; }
+
+html[data-has-hero] .hero-diagram-bar,
+html[data-has-hero] .mockup-titlebar {
+	border-color: #272536;
+	background: #15141f;
 }
