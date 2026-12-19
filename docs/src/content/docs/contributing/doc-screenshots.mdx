@@ -27,7 +27,7 @@ The script (`frontend/scripts/docs-screenshots.ts`) drives headless Chromium thr
 
 Two things about the app's behavior matter for writing new scenarios:
 
-- **Pasting DSL doesn't render until you save.** The sequence is: open the DSL tab, select-all and replace its content, then press `Ctrl+S` — that's what actually triggers a parse and re-render, not the paste itself.
+- **Pasting DSL doesn't render until you save.** The sequence is: open the DSL Editor panel, select-all and replace its content, then press `Ctrl+S` — that's what actually triggers a parse and re-render, not the paste itself.
 - **DSL-authored views don't automatically become the open tab.** A `systemContext`/`container`/etc. block in your `views { }` section shows up in the Views panel (tagged `DSL`, alongside `AUTO` auto-generated views of the same scope) — you have to open it from there.
 
 ## Fixtures

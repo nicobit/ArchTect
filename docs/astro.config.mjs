@@ -10,12 +10,20 @@ export default defineConfig({
 			title: 'ArchTect Docs',
 			description: 'Documentation for ArchTect — the visual, AI-assisted Structurizr DSL editor',
 			logo: {
-				src: './src/assets/archtect_logo_horizontal.svg',
+				light: './src/assets/archtect_logo_horizontal.svg',
+				dark: './src/assets/archtect_logo_horizontal_dark.svg',
 				replacesTitle: true,
 			},
 			favicon: '/archtect_favicon.svg',
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/nicobit/Archtect' }],
-			customCss: ['./src/styles/custom.css'],
+			customCss: [
+				'@fontsource/inter/400.css',
+				'@fontsource/inter/500.css',
+				'@fontsource/inter/600.css',
+				'@fontsource/inter/700.css',
+				'@fontsource/inter/800.css',
+				'./src/styles/custom.css',
+			],
 			components: {
 				Hero: './src/components/Hero.astro',
 				Sidebar: './src/components/Sidebar.astro',
@@ -35,6 +43,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Overview', slug: 'overview' },
 						{ label: 'Why ArchTect', slug: 'why-archtect' },
+						{ label: 'Structurizr DSL or CALM', slug: 'choose-a-format' },
 					],
 				},
 				{
@@ -46,8 +55,18 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'portal-guide' } }],
 				},
 				{
-					label: 'Modeling',
+					label: 'Structurizr DSL',
 					items: [{ autogenerate: { directory: 'modeling' } }],
+				},
+				{
+					label: 'FINOS CALM',
+					items: [
+						{ label: 'Overview', slug: 'calm' },
+						{ label: 'Your first CALM architecture', slug: 'calm/first-architecture' },
+						{ label: 'Editing', slug: 'calm/editing' },
+						{ label: 'Checking and comparing', slug: 'calm/governance' },
+						{ label: 'Reference', slug: 'calm/reference' },
+					],
 				},
 				{
 					label: 'Editing',
