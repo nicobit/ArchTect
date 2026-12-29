@@ -23,75 +23,76 @@ workspace "Azure Medallion Lakehouse" "Azure data platform with bronze, silver, 
         }
         monitor = softwareSystem "Azure Monitor" {
             description "Monitors pipelines, clusters, and data quality."
-            tags "Azure,Observability"
+            tags "Azure,Observability,Microsoft Azure - Monitor"
         }
 
         platform = softwareSystem "Enterprise Lakehouse Platform" {
             description "Batch-oriented medallion lakehouse and analytical serving platform."
+            tags "Azure,Microsoft Azure - Azure Databricks"
             factory = container "Data Orchestration" {
                 description "Schedules and coordinates ingestion and transformation pipelines."
                 technology "Azure Data Factory"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Data Factories"
             }
             integrationRuntime = container "Self-Hosted Integration Runtime" {
                 description "Connects securely to on-premises sources."
                 technology "Data Factory Integration Runtime"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - On Premises Data Gateways"
             }
             bronze = container "Bronze Data Lake" {
                 description "Stores raw, immutable source-aligned data."
                 technology "ADLS Gen2 / Delta"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Storage Accounts"
             }
             silver = container "Silver Data Lake" {
                 description "Stores validated, standardized, and conformed data."
                 technology "ADLS Gen2 / Delta"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Storage Accounts"
             }
             gold = container "Gold Data Lake" {
                 description "Stores business-ready aggregates and data products."
                 technology "ADLS Gen2 / Delta"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Storage Accounts"
             }
             databricks = container "Lakehouse Processing" {
                 description "Cleans, enriches, joins, and aggregates data."
                 technology "Azure Databricks"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Azure Databricks"
             }
             catalog = container "Data Governance Catalog" {
                 description "Provides discovery, lineage, classification, and governance."
                 technology "Microsoft Purview / Unity Catalog"
-                tags "Azure,Data,Security"
+                tags "Azure,Data,Security,Microsoft Azure - Azure Purview Accounts"
             }
             serving = container "Analytical Serving Database" {
                 description "Serves curated relational models and aggregates."
                 technology "Azure SQL Database / Fabric Warehouse"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - SQL Database"
             }
             bi = container "Business Intelligence" {
                 description "Provides semantic models, dashboards, and reports."
                 technology "Power BI"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Power BI Embedded"
             }
             kv = container "Data Platform Secrets" {
                 description "Stores secrets and credentials."
                 technology "Azure Key Vault"
-                tags "Azure,Security"
+                tags "Azure,Security,Microsoft Azure - Key Vaults"
             }
             telemetry = container "Data Platform Telemetry" {
                 description "Collects pipeline, job, cluster, and quality telemetry."
                 technology "Log Analytics / Application Insights"
-                tags "Azure,Observability"
+                tags "Azure,Observability,Microsoft Azure - Log Analytics Workspaces"
             }
         }
 
         dataProducer -> saas "Maintains data in"
         saas -> factory "Provides cloud data to" "Connectors/APIs"
-factory -> saas "Extracts cloud source data from" "Connectors/APIs"
-factory -> integrationRuntime "Orchestrates private-source extraction through"
-integrationRuntime -> onprem "Reads private source data from" "JDBC/ODBC/File"
-bi -> serving "Queries curated analytical models in"
-bi -> analyst "Renders dashboards and reports for" "HTTPS"
+        factory -> saas "Extracts cloud source data from" "Connectors/APIs"
+        factory -> integrationRuntime "Orchestrates private-source extraction through"
+        integrationRuntime -> onprem "Reads private source data from" "JDBC/ODBC/File"
+        bi -> serving "Queries curated analytical models in"
+        bi -> analyst "Renders dashboards and reports for" "HTTPS"
         onprem -> integrationRuntime "Provides private data to" "JDBC/ODBC/File"
         integrationRuntime -> factory "Transfers data under orchestration of"
         factory -> bronze "Ingests raw data into"
@@ -118,24 +119,29 @@ bi -> analyst "Renders dashboards and reports for" "HTTPS"
             deploymentNode "Azure Data Platform Subscription" {
                 description "Production data platform subscription."
                 technology "Azure Subscription"
+                tags "Microsoft Azure - Subscriptions"
                 deploymentNode "Data Platform Virtual Network" {
                     description "Private data platform network."
                     technology "Azure Virtual Network"
+                    tags "Microsoft Azure - Virtual Networks"
                     deploymentNode "Data Factory Managed VNet" {
                         description "Managed integration runtime network."
                         technology "Azure Managed VNet"
+                        tags "Microsoft Azure - Data Factories"
                         factoryInstance = containerInstance factory {
                         }
                     }
                     deploymentNode "Databricks Workspace VNet" {
                         description "Injected Databricks workspace."
                         technology "Azure Virtual Network"
+                        tags "Microsoft Azure - Azure Databricks"
                         databricksInstance = containerInstance databricks {
                         }
                     }
                     deploymentNode "Private Endpoint Subnet" {
                         description "Private endpoints for storage, SQL, and Key Vault."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         bronzeInstance = containerInstance bronze {
                         }
                         silverInstance = containerInstance silver {
@@ -151,18 +157,21 @@ bi -> analyst "Renders dashboards and reports for" "HTTPS"
                 deploymentNode "Governance Services" {
                     description "Enterprise governance plane."
                     technology "Azure Data Governance"
+                    tags "Microsoft Azure - Azure Purview Accounts"
                     catalogInstance = containerInstance catalog {
                     }
                 }
                 deploymentNode "Analytics and Reporting" {
                     description "Managed BI service."
                     technology "Power BI"
+                    tags "Microsoft Azure - Power BI Embedded"
                     biInstance = containerInstance bi {
                     }
                 }
                 deploymentNode "Monitoring Workspace" {
                     description "Central data platform monitoring."
                     technology "Azure Monitor"
+                    tags "Microsoft Azure - Monitor"
                     telemetryInstance = containerInstance telemetry {
                     }
                 }
@@ -170,15 +179,16 @@ bi -> analyst "Renders dashboards and reports for" "HTTPS"
             deploymentNode "Corporate Datacenter" {
                 description "Private source network."
                 technology "On-Premises"
-            integrationRuntimeInstance = containerInstance integrationRuntime {
+                integrationRuntimeInstance = containerInstance integrationRuntime {
+                }
+                onpremInstance = softwareSystemInstance onprem {
+                }
             }
-            onpremInstance = softwareSystemInstance onprem {
-            }
-        }
         }
     }
 
     views {
+        themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
         systemLandscape "Landscape" "Enterprise sources, lakehouse, and analytical consumers" {
             include *
             autoLayout lr 350 300
@@ -216,47 +226,6 @@ bi -> analyst "Renders dashboards and reports for" "HTTPS"
         }
 
         styles {
-            element "Element" {
-                color #ffffff
-                fontSize 22
-            }
-            element "Person" {
-                shape person
-                background #08427b
-            }
-            element "Software System" {
-                background #1168bd
-            }
-            element "Container" {
-                background #438dd5
-            }
-            element "Database" {
-                shape cylinder
-                background #2e73b8
-            }
-            element "Queue" {
-                shape pipe
-                background #6b5b95
-            }
-            element "Azure" {
-                background #0078d4
-                stroke #005a9e
-            }
-            element "External" {
-                background #666666
-            }
-            element "Security" {
-                background #8b1a1a
-            }
-            element "Observability" {
-                background #5c2d91
-            }
-            element "Data" {
-                background #00796b
-            }
-            element "Edge" {
-                background #ca5010
-            }
             relationship "Relationship" {
                 color #707070
                 thickness 2

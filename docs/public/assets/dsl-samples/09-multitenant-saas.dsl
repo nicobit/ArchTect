@@ -16,7 +16,7 @@ workspace "Azure Multitenant SaaS Deployment Stamps" "Multitenant SaaS architect
         }
         entraExternal = softwareSystem "Microsoft Entra External ID" {
             description "Authenticates tenant users."
-            tags "Azure,Security"
+            tags "Azure,Security,Microsoft Azure - Azure Active Directory"
         }
         billing = softwareSystem "Billing Provider" {
             description "Processes subscriptions and usage charges."
@@ -24,83 +24,84 @@ workspace "Azure Multitenant SaaS Deployment Stamps" "Multitenant SaaS architect
         }
         monitor = softwareSystem "Azure Monitor" {
             description "Aggregates platform and tenant telemetry."
-            tags "Azure,Observability"
+            tags "Azure,Observability,Microsoft Azure - Monitor"
         }
 
         saas = softwareSystem "Multitenant SaaS Platform" {
             description "Global SaaS platform using a control plane and deployment stamps."
+            tags "Azure,Microsoft Azure - Front Door and CDN Profiles"
             edge = container "Global Entry Point" {
                 description "Routes tenant traffic to the correct regional stamp."
                 technology "Azure Front Door with WAF"
-                tags "Azure,Edge,Security"
+                tags "Azure,Edge,Security,Microsoft Azure - Front Door and CDN Profiles"
             }
             portal = container "Tenant Administration Portal" {
                 description "Supports signup, configuration, and tenant administration."
                 technology "Azure App Service"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - App Services"
             }
             controlApi = container "Control Plane API" {
                 description "Manages tenant lifecycle, placement, configuration, and operations."
                 technology "Azure App Service / Container Apps"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - App Services"
             }
             catalog = container "Tenant Catalog" {
                 description "Maps tenant identities to configuration, plan, and deployment stamp."
                 technology "Azure Cosmos DB"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Azure Cosmos DB"
             }
             provisioner = container "Stamp and Tenant Provisioner" {
                 description "Deploys infrastructure and configures tenants."
                 technology "Azure Functions / Durable Functions"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Function Apps"
             }
             config = container "Tenant Configuration Store" {
                 description "Stores per-tenant configuration and feature flags."
                 technology "Azure App Configuration"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - App Configuration"
             }
             stampApi = container "Regional Application API" {
                 description "Serves tenant business requests within a deployment stamp."
                 technology "Azure Container Apps / AKS"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Kubernetes Services"
             }
             stampWorker = container "Regional Background Worker" {
                 description "Processes asynchronous tenant work."
                 technology "Azure Container Apps / AKS"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Worker Container App"
             }
             stampBus = container "Regional Message Bus" {
                 description "Isolates asynchronous workload processing per stamp."
                 technology "Azure Service Bus"
-                tags "Azure,Queue"
+                tags "Azure,Queue,Microsoft Azure - Azure Service Bus"
             }
             sharedDb = container "Shared Tenant Database" {
                 description "Stores partitioned data for standard tenants."
                 technology "Azure SQL Database / Cosmos DB"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - SQL Database"
             }
             dedicatedDb = container "Dedicated Tenant Database" {
                 description "Provides stronger isolation for selected tenants."
                 technology "Azure SQL Database"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - SQL Database"
             }
             usage = container "Usage Metering" {
                 description "Aggregates tenant usage for limits and billing."
                 technology "Azure Functions / Data Explorer"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Azure Data Explorer Clusters"
             }
             telemetry = container "SaaS Telemetry" {
                 description "Collects stamp, tenant, and control-plane telemetry."
                 technology "Application Insights / Log Analytics"
-                tags "Azure,Observability"
+                tags "Azure,Observability,Microsoft Azure - Application Insights"
             }
         }
 
         tenantAdmin -> portal "Signs up and configures a tenant through" "HTTPS"
         portal -> entraExternal "Authenticates tenant administrators with" "OIDC"
         portal -> controlApi "Invokes tenant lifecycle operations" "HTTPS"
-controlApi -> tenantAdmin "Returns tenant lifecycle status to" "HTTPS"
-stampApi -> tenantUser "Returns tenant application responses to" "HTTPS"
+        controlApi -> tenantAdmin "Returns tenant lifecycle status to" "HTTPS"
+        stampApi -> tenantUser "Returns tenant application responses to" "HTTPS"
         controlApi -> catalog "Creates and reads tenant records in"
         controlApi -> provisioner "Starts provisioning workflows in"
         provisioner -> catalog "Updates tenant placement and status in"
@@ -128,15 +129,18 @@ stampApi -> tenantUser "Returns tenant application responses to" "HTTPS"
             deploymentNode "Azure Global Services" {
                 description "Global entry and identity services."
                 technology "Azure"
+                tags "Microsoft Azure - Front Door and CDN Profiles"
                 edgeInstance = containerInstance edge {
                 }
             }
             deploymentNode "Control Plane Subscription" {
                 description "Central SaaS management plane."
                 technology "Azure Subscription"
+                tags "Microsoft Azure - Subscriptions"
                 deploymentNode "Control Plane Region" {
                     description "Primary management region."
                     technology "Azure Region"
+                    tags "Microsoft Azure - Region Management"
                     portalInstance = containerInstance portal {
                     }
                     controlApiInstance = containerInstance controlApi {
@@ -156,9 +160,11 @@ stampApi -> tenantUser "Returns tenant application responses to" "HTTPS"
             deploymentNode "Deployment Stamp A" {
                 description "Regional scale unit for a set of tenants."
                 technology "Azure Subscription / Resource Group"
+                tags "Microsoft Azure - Subscriptions"
                 deploymentNode "Region A" {
                     description "Regional workload resources."
                     technology "Azure Region"
+                    tags "Microsoft Azure - Region Management"
                     stampApiInstance = containerInstance stampApi {
                     }
                     stampWorkerInstance = containerInstance stampWorker {
@@ -174,9 +180,11 @@ stampApi -> tenantUser "Returns tenant application responses to" "HTTPS"
             deploymentNode "Deployment Stamp B" {
                 description "Second independent regional scale unit."
                 technology "Azure Subscription / Resource Group"
+                tags "Microsoft Azure - Subscriptions"
                 deploymentNode "Region B" {
                     description "Regional workload resources."
                     technology "Azure Region"
+                    tags "Microsoft Azure - Region Management"
                     stampApiInstance2 = containerInstance stampApi {
                     }
                     stampWorkerInstance2 = containerInstance stampWorker {
@@ -193,6 +201,7 @@ stampApi -> tenantUser "Returns tenant application responses to" "HTTPS"
     }
 
     views {
+        themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
         systemLandscape "Landscape" "Tenants, identity, billing, operations, and the SaaS platform" {
             include *
             autoLayout lr 350 300
@@ -231,47 +240,6 @@ stampApi -> tenantUser "Returns tenant application responses to" "HTTPS"
         }
 
         styles {
-            element "Element" {
-                color #ffffff
-                fontSize 22
-            }
-            element "Person" {
-                shape person
-                background #08427b
-            }
-            element "Software System" {
-                background #1168bd
-            }
-            element "Container" {
-                background #438dd5
-            }
-            element "Database" {
-                shape cylinder
-                background #2e73b8
-            }
-            element "Queue" {
-                shape pipe
-                background #6b5b95
-            }
-            element "Azure" {
-                background #0078d4
-                stroke #005a9e
-            }
-            element "External" {
-                background #666666
-            }
-            element "Security" {
-                background #8b1a1a
-            }
-            element "Observability" {
-                background #5c2d91
-            }
-            element "Data" {
-                background #00796b
-            }
-            element "Edge" {
-                background #ca5010
-            }
             relationship "Relationship" {
                 color #707070
                 thickness 2
