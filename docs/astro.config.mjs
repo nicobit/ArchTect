@@ -118,10 +118,6 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'reference' } }],
 				},
 				{
-					label: 'Contributing',
-					items: [{ autogenerate: { directory: 'contributing' } }],
-				},
-				{
 					label: 'Changelog',
 					items: [{ label: 'Changelog', slug: 'changelog' }],
 				},
