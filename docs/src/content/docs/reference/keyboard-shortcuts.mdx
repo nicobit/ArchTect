@@ -1,6 +1,56 @@
 ---
 title: Keyboard Shortcuts
-description: Full keyboard shortcut reference.
+description: Keyboard and mouse shortcuts for the canvas.
 ---
 
-See [Portal Guide: Keyboard Shortcuts](/portal-guide/keyboard-shortcuts) for the full reference.
+import { Aside } from '@astrojs/starlight/components';
+
+Shortcuts work when the canvas has the focus. On macOS, use `Cmd` for `Ctrl`.
+
+## View
+
+| Shortcut | Action |
+|---|---|
+| `Space` + drag, or middle drag | Pan |
+| `Ctrl` `+` / `Ctrl` `-` | Zoom in / out |
+| `Ctrl+0` | Zoom to 100% |
+| `Ctrl+Shift+H` | Fit to view |
+| `V` / `H` | Select tool / Hand tool (with nothing selected) |
+
+## Selection
+
+| Shortcut | Action |
+|---|---|
+| `Shift+click`, `Ctrl+click` | Add to or remove from the selection |
+| `Shift` or `Ctrl` + drag on empty canvas | Select an area |
+| `Ctrl+A` | Select all |
+| `Esc` | Deselect, or cancel a drag |
+
+## Editing
+
+| Shortcut | Action |
+|---|---|
+| `A`, or double-click empty canvas | Add an element |
+| `F2`, `Enter`, or just type | Rename the selected element |
+| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copy / cut / paste |
+| `Ctrl+D` | Duplicate |
+| `Delete`, `Backspace` | Delete |
+| `Ctrl+G` | Group |
+| `Ctrl+Shift+U` | Ungroup |
+| `Ctrl+Z` | Undo |
+| `Ctrl+Y`, `Ctrl+Shift+Z` | Redo |
+| `Ctrl+S` | Save |
+
+## Moving
+
+| Shortcut | Action |
+|---|---|
+| Arrow keys | Nudge |
+| `Shift` + arrow keys | Move one grid step |
+| `Shift` + drag | Move in a straight line |
+| `Ctrl` + drag | Copy |
+| `Shift` + resize | Keep proportions |
+
+<Aside type="tip">
+For the VS Code Command Palette, see [VS Code Commands](/reference/commands-vscode).
+</Aside>

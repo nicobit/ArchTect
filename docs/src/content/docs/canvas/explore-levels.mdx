@@ -1,0 +1,48 @@
+---
+title: Explore levels
+description: Open an element in place, drill down to another view, and use semantic zoom.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+There are three ways to see more or less detail:
+
+| You want to | Use |
+|---|---|
+| See inside one element, and keep its surroundings | **Open** it in place |
+| Move to the diagram of the next level | **Drill down** |
+| Read a large diagram when zoomed out | **Semantic zoom** |
+
+## Open an element in place
+
+An element that has something inside shows a **+** button in its top right corner.
+
+![A container view. The API card has a plus button at the top right and a drill-down button at the bottom right](/images/screenshots/canvas/levels-closed.png)
+
+Select **+**. The element becomes a frame with its parts inside, and the rest of the diagram stays. Select **−** to close it.
+
+![The same view with the API open, showing two components inside it](/images/screenshots/canvas/levels-open.png)
+
+<Aside type="note">
+Opening an element doesn't change your file, and it lasts only for your session.
+</Aside>
+
+## Drill down
+
+The round button at the bottom right of a card goes to the view of the next level. Use the breadcrumbs or the back button to return.
+
+## Semantic zoom
+
+Semantic zoom shows less detail as you zoom out. It is **off by default**: turn it on with the eye button at the bottom right. The choice is saved with the view.
+
+| Zoom | What you see |
+|---|---|
+| 90% and above | Everything |
+| 55% to 90% | Long relationship labels are shortened and their technology is hidden |
+| Below 55% | A compact view: cards show only their title, and relationship labels are hidden |
+
+![The compact view: small cards with only an icon and a title](/images/screenshots/canvas/levels-compact.png)
+
+- Hover or select a relationship to see its full label.
+- In the compact view you can still select elements, use their menus and connect them. You can't resize them.
+- Exported images keep every label.

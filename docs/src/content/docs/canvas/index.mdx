@@ -1,0 +1,47 @@
+---
+title: Canvas overview
+description: The diagram, its tools, and how it stays in step with the file.
+sidebar:
+  label: Overview
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+The canvas shows one view at a time. You can change the model by working on the diagram, or by editing the file: each follows the other.
+
+![Canvas showing a populated diagram](/images/screenshots/portal-guide/full-window-three-panel.png)
+
+## What you can do
+
+| Page | What it covers |
+|---|---|
+| [Move around and select](/canvas/move-and-select/) | Pan, zoom, select |
+| [Add and connect](/canvas/add-and-connect/) | New elements, what can go where, relationships |
+| [Explore levels](/canvas/explore-levels/) | Open an element in place, drill down, semantic zoom |
+| [Edit](/canvas/edit/) | Rename, move, resize, copy, delete, menus |
+| [Layout](/canvas/layout/) | Automatic and manual layout, layout engines |
+| [Themes](/editing/themes/) | Colours, shapes and icons |
+
+## Tools
+
+The toolbar on the left of the canvas has two tools. Select the tool button to switch between them.
+
+| Tool | Key | What it does |
+|---|---|---|
+| **Select** | `V` | Edit the diagram |
+| **Hand** | `H` | Look around without changing anything. Relationships are animated and the editing buttons are hidden |
+
+<Aside type="tip">
+The gear at the bottom of the canvas toolbar chooses which buttons the toolbar shows.
+</Aside>
+
+## The DSL editor
+
+:::note[CALM projects]
+This section describes Structurizr DSL. In a CALM project, the editor is called **CALM JSON**. See [Editing a CALM architecture](/calm/editing/).
+:::
+
+Select **Editor** in the side bar, or the **Show source** button (`</>`) in the top toolbar. The editor opens beside the diagram.
+
+- What you type shows on the canvas as you type. If the text has an error, **Go to error** takes you to it.
+- What you do on the canvas is written back to the DSL.

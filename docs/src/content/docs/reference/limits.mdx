@@ -1,0 +1,47 @@
+---
+title: What ArchTect doesn't do
+description: Current limits, and which of them are intentional.
+---
+
+This page lists things you might expect and won't find. Each has one of three labels:
+
+| Label | Meaning |
+|---|---|
+| **By design** | ArchTect works this way on purpose |
+| **Not available yet** | You can see it in the product, but it doesn't work yet |
+| **Not supported** | ArchTect doesn't do this today |
+
+## Canvas
+
+| Limit | Label |
+|---|---|
+| Paste works only within the view you copied from | By design |
+| An element can't be connected to its own parent or child | By design |
+| Opening an element in place isn't saved to the file | By design |
+| Images are exported one view at a time | Not supported |
+
+## AI
+
+| Limit | Label |
+|---|---|
+| The in-app [AI Chat](/portal-guide/ai-chat/) doesn't work. Use Copilot Chat in VS Code | Not available yet |
+
+## Structurizr DSL
+
+| Limit | Label |
+|---|---|
+| `!script`, `!plugin` and `!components` | Not supported |
+
+Some properties are read and kept but not drawn. See the [DSL Support Matrix](/reference/dsl-support/).
+
+## FINOS CALM
+
+| Limit | Label |
+|---|---|
+| A CALM file holds no positions or styles; they are kept outside it | By design |
+| Nothing is fetched from the network | By design |
+| An actor can't be inside another node | By design |
+| Only three levels of nesting are drawn | Not supported |
+| A third-level component can't be deployed on its own | Not supported |
+
+The full list is in the [CALM reference](/calm/reference/#known-limits).

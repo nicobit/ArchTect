@@ -35,10 +35,53 @@ Click empty canvas space to deselect all elements — the Inspector switches to 
 |---|---|
 | **Properties** | Name, Identifier, Type, Description, Scope/root element, Source (Auto-generated or Defined in DSL) |
 | **Content** | Include/exclude rules for what appears in this view |
-| **Layout** | Auto-layout direction and the layout engine (see [View Settings](/editing/view-settings)) |
+| **Layout** | Auto-layout direction and the layout engine (see [Layout](/canvas/layout/)) |
 | **Appearance** | Applied themes and visual settings for the view |
 
 Views tagged `Auto-generated` in the Source section exist only in the running app; use **Add to DSL** to make them explicit and durable in your `.dsl` file. Views tagged `Defined in DSL` already have a corresponding block in your source and offer **Remove from DSL** instead.
+
+## Fields
+
+### Element properties (person, software system, container, component)
+
+| Field | Description |
+|---|---|
+| **Name** | Display name |
+| **Description** | Purpose or role of the element |
+| **Technology** | Technology stack (e.g., "Java", "PostgreSQL") |
+| **Tags** | Comma-separated tags for styling and filtering |
+| **URL** | External documentation link |
+| **Properties** | Custom key-value metadata |
+
+### Relationship properties
+
+| Field | Description |
+|---|---|
+| **Source** | Originating element |
+| **Destination** | Target element |
+| **Description** | What the relationship represents |
+| **Technology** | Communication protocol (e.g., "HTTPS", "gRPC") |
+| **Tags** | Tags for styling |
+
+### View properties (when no element is selected)
+
+| Field | Description |
+|---|---|
+| **Title** | View display title |
+| **Description** | View description |
+| **Auto layout** | Enable/disable and direction |
+| **Layout engine** | See [Layout](/canvas/layout/) |
+| **Themes** | Applied theme list |
+
+### Filtered view properties
+
+In addition to standard view properties:
+
+| Field | Description |
+|---|---|
+| **Base view** | The view being filtered |
+| **Filter mode** | Include or exclude |
+| **Tag list** | Tags used for filtering |
 
 ## Editing workflow
 
@@ -56,6 +99,5 @@ Tags control which styles are applied to elements. Use the `styles { }` block in
 
 ## See also
 
-- [Canvas & DSL Editor](/portal-guide/canvas-and-dsl) — How Inspector and canvas edits sync to the DSL
+- [Canvas](/canvas/): how the diagram and the file stay in step
 - [Views Panel](/portal-guide/views-panel) — Understanding auto-generated vs. authored views
-- [Inspector Editing (reference)](/editing/inspector) — Detailed field reference
