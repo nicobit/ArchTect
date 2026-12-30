@@ -1,0 +1,456 @@
+{
+  "name": "Generic Cloud (Lucide) 2026.12",
+  "description": "Vendor-neutral cloud architecture theme using Lucide icons.",
+  "elements": [
+    {
+      "tag": "User",
+      "shape": "Person",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/user.svg"
+    },
+    {
+      "tag": "Users",
+      "shape": "Person",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/users.svg"
+    },
+    {
+      "tag": "Admin",
+      "shape": "Person",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/user-cog.svg"
+    },
+    {
+      "tag": "External User",
+      "shape": "Person",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/user-x.svg"
+    },
+    {
+      "tag": "Web App",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/app-window.svg"
+    },
+    {
+      "tag": "Frontend",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/layout.svg"
+    },
+    {
+      "tag": "Mobile App",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/smartphone.svg"
+    },
+    {
+      "tag": "Desktop App",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/monitor.svg"
+    },
+    {
+      "tag": "Browser",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/globe.svg"
+    },
+    {
+      "tag": "CLI",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/terminal.svg"
+    },
+    {
+      "tag": "Service",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/server.svg"
+    },
+    {
+      "tag": "Microservice",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/cpu.svg"
+    },
+    {
+      "tag": "API",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/share-2.svg"
+    },
+    {
+      "tag": "REST API",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/share-2.svg"
+    },
+    {
+      "tag": "GraphQL",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/git-merge.svg"
+    },
+    {
+      "tag": "gRPC",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/cable.svg"
+    },
+    {
+      "tag": "Gateway",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/route.svg"
+    },
+    {
+      "tag": "API Gateway",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/route.svg"
+    },
+    {
+      "tag": "BFF",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/layers.svg"
+    },
+    {
+      "tag": "Function",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/zap.svg"
+    },
+    {
+      "tag": "Worker",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/cog.svg"
+    },
+    {
+      "tag": "Job",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/play-circle.svg"
+    },
+    {
+      "tag": "Scheduler",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/clock.svg"
+    },
+    {
+      "tag": "Cron",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/timer.svg"
+    },
+    {
+      "tag": "Database",
+      "shape": "Cylinder",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/database.svg"
+    },
+    {
+      "tag": "SQL",
+      "shape": "Cylinder",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/table.svg"
+    },
+    {
+      "tag": "NoSQL",
+      "shape": "Cylinder",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/database.svg"
+    },
+    {
+      "tag": "Cache",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/layers.svg"
+    },
+    {
+      "tag": "Search",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/search.svg"
+    },
+    {
+      "tag": "Data Warehouse",
+      "shape": "Cylinder",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/warehouse.svg"
+    },
+    {
+      "tag": "Data Lake",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/waves.svg"
+    },
+    {
+      "tag": "Queue",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/list.svg"
+    },
+    {
+      "tag": "Topic",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/rss.svg"
+    },
+    {
+      "tag": "Message Broker",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/send.svg"
+    },
+    {
+      "tag": "Event Bus",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/radio.svg"
+    },
+    {
+      "tag": "Event",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/bell.svg"
+    },
+    {
+      "tag": "Stream",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/arrow-right.svg"
+    },
+    {
+      "tag": "Webhook",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/anchor.svg"
+    },
+    {
+      "tag": "Object Storage",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/archive.svg"
+    },
+    {
+      "tag": "File Storage",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/folder.svg"
+    },
+    {
+      "tag": "Blob Storage",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/archive.svg"
+    },
+    {
+      "tag": "Block Storage",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/hard-drive.svg"
+    },
+    {
+      "tag": "CDN",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/globe-2.svg"
+    },
+    {
+      "tag": "Load Balancer",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/git-branch.svg"
+    },
+    {
+      "tag": "Network",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/network.svg"
+    },
+    {
+      "tag": "Firewall",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/shield-off.svg"
+    },
+    {
+      "tag": "VPN",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/lock.svg"
+    },
+    {
+      "tag": "DNS",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/map-pin.svg"
+    },
+    {
+      "tag": "Proxy",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/shuffle.svg"
+    },
+    {
+      "tag": "Container",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/package.svg"
+    },
+    {
+      "tag": "VM",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/server.svg"
+    },
+    {
+      "tag": "Kubernetes Cluster",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/boxes.svg"
+    },
+    {
+      "tag": "On-Premises",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/building.svg"
+    },
+    {
+      "tag": "Cloud",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/cloud.svg"
+    },
+    {
+      "tag": "Region",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/map.svg"
+    },
+    {
+      "tag": "Security",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/shield.svg"
+    },
+    {
+      "tag": "Identity",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/key.svg"
+    },
+    {
+      "tag": "Auth",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/log-in.svg"
+    },
+    {
+      "tag": "SSO",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/fingerprint.svg"
+    },
+    {
+      "tag": "Secret",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/key-round.svg"
+    },
+    {
+      "tag": "Vault",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/lock-keyhole.svg"
+    },
+    {
+      "tag": "Certificate",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/badge-check.svg"
+    },
+    {
+      "tag": "Monitoring",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/activity.svg"
+    },
+    {
+      "tag": "Logging",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/file-text.svg"
+    },
+    {
+      "tag": "Tracing",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/git-commit.svg"
+    },
+    {
+      "tag": "Alerting",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/bell-ring.svg"
+    },
+    {
+      "tag": "Dashboard",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/layout-dashboard.svg"
+    },
+    {
+      "tag": "Analytics",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/bar-chart-2.svg"
+    },
+    {
+      "tag": "Reporting",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/bar-chart.svg"
+    },
+    {
+      "tag": "CI/CD",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/git-pull-request.svg"
+    },
+    {
+      "tag": "Pipeline",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/workflow.svg"
+    },
+    {
+      "tag": "Registry",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/package-open.svg"
+    },
+    {
+      "tag": "Repository",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/git-branch-plus.svg"
+    },
+    {
+      "tag": "Artifact",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/box.svg"
+    },
+    {
+      "tag": "Email",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/mail.svg"
+    },
+    {
+      "tag": "Notification",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/bell.svg"
+    },
+    {
+      "tag": "SMS",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/message-square.svg"
+    },
+    {
+      "tag": "Chat",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/message-circle.svg"
+    },
+    {
+      "tag": "Push",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/send.svg"
+    },
+    {
+      "tag": "External System",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/plug.svg"
+    },
+    {
+      "tag": "Third Party",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/plug-2.svg"
+    },
+    {
+      "tag": "SaaS",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/cloud.svg"
+    },
+    {
+      "tag": "Partner",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/handshake.svg"
+    },
+    {
+      "tag": "Payment",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/credit-card.svg"
+    },
+    {
+      "tag": "Map",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/map-pin.svg"
+    },
+    {
+      "tag": "AI",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/brain.svg"
+    },
+    {
+      "tag": "ML Model",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/sparkles.svg"
+    },
+    {
+      "tag": "IoT",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/radio-tower.svg"
+    },
+    {
+      "tag": "Device",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/cpu.svg"
+    },
+    {
+      "tag": "AI Agent",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/bot.svg"
+    },
+    {
+      "tag": "LLM",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/brain-circuit.svg"
+    },
+    {
+      "tag": "Vector Database",
+      "shape": "Cylinder",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/database-zap.svg"
+    },
+    {
+      "tag": "MCP Server",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/waypoints.svg"
+    },
+    {
+      "tag": "Batch Job",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/calendar-clock.svg"
+    },
+    {
+      "tag": "Audit Log",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/scroll-text.svg"
+    },
+    {
+      "tag": "Policy Engine",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/shield-check.svg"
+    },
+    {
+      "tag": "Workflow Engine",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/workflow.svg"
+    },
+    {
+      "tag": "Time Series Database",
+      "shape": "Cylinder",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/chart-line.svg"
+    },
+    {
+      "tag": "Graph Database",
+      "shape": "Cylinder",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/git-fork.svg"
+    },
+    {
+      "tag": "Document Database",
+      "shape": "Cylinder",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/files.svg"
+    },
+    {
+      "tag": "Static Site",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/file-code.svg"
+    },
+    {
+      "tag": "Legacy System",
+      "icon": "https://archstudio.io/assets/icons/lucide/1.94.0/history.svg"
+    }
+  ],
+  "relationships": [
+    {
+      "tag": "Async",
+      "dashed": true
+    },
+    {
+      "tag": "Sync",
+      "dashed": false
+    },
+    {
+      "tag": "Event",
+      "dashed": true
+    },
+    {
+      "tag": "HTTP",
+      "dashed": false
+    },
+    {
+      "tag": "HTTPS",
+      "dashed": false
+    },
+    {
+      "tag": "gRPC",
+      "dashed": false
+    },
+    {
+      "tag": "Queue",
+      "dashed": true
+    }
+  ]
+}

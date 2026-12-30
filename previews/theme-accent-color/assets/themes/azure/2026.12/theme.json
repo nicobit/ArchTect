@@ -1,0 +1,3032 @@
+{
+  "name": "Azure Icons 2026.12",
+  "description": "This theme includes element styles with icons for each of the Azure services, based upon the Microsoft Azure icon set (https://docs.microsoft.com/en-us/azure/architecture/icons/).",
+  "elements": [
+    {
+      "tag": "Microsoft Azure - Container Apps Environments",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02989-icon-service-Container-Apps-Environments.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Controls Horizontal",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10790-icon-service-Controls-Horizontal.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Tenant Status",
+      "stroke": "#b31b1b",
+      "color": "#b31b1b",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10342-icon-service-Tenant-Status.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Intune App Protection",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10344-icon-service-Intune-App-Protection.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Learn",
+      "stroke": "#54aef0",
+      "color": "#54aef0",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10816-icon-service-Learn.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Fileshares",
+      "stroke": "#50e5ff",
+      "color": "#50e5ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10400-icon-service-Azure-Fileshares.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Web App + Database",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02515-icon-service-Web-App-%2B-Database.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Image Templates",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/02634-icon-service-Image-Templates.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Data Lake Store Gen1",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/10150-icon-service-Data-Lake-Store-Gen1.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Private Link Services",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/02209-icon-service-Private-Link-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Feature Previews",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10827-icon-service-Feature-Previews.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Update Management Center",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02846-icon-service-Update-Management-Center.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Activity Log",
+      "stroke": "#54aef0",
+      "color": "#54aef0",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00007-icon-service-Activity-Log.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Load Balancer Hub",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/02302-icon-service-Load-Balancer-Hub.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure AD Authentication Methods",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/themes/azure/03343-icon-service-Azure-AD-Authentication-Methods.png"
+    },
+    {
+      "tag": "Microsoft Azure - Elastic SAN",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03190-icon-service-Elastic-SAN.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Automanaged VM",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/02112-icon-service-Automanaged-VM.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Resource Explorer",
+      "stroke": "#ef7100",
+      "color": "#ef7100",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10349-icon-service-Resource-Explorer.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Reserved IP Addresses (Classic)",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10371-icon-service-Reserved-IP-Addresses-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Sentinel",
+      "stroke": "#c3f1ff",
+      "color": "#c3f1ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/10248-icon-service-Azure-Sentinel.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Elastic Job Agents",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10128-icon-service-Elastic-Job-Agents.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Chaos Studio",
+      "stroke": "#a80000",
+      "color": "#a80000",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02223-icon-service-Azure-Chaos-Studio.svg"
+    },
+    {
+      "tag": "Microsoft Azure - VM Images (Classic)",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10040-icon-service-VM-Images-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Host Pools",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/00328-icon-service-Host-Pools.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Logic Apps Custom Connector",
+      "stroke": "#6dae2a",
+      "color": "#6dae2a",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10363-icon-service-Logic-Apps-Custom-Connector.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Media",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10854-icon-service-Media.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Controls",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10789-icon-service-Controls.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Managed Identities",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10227-icon-service-Managed-Identities.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Bastions",
+      "stroke": "#83b9f9",
+      "color": "#83b9f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/02422-icon-service-Bastions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Relays",
+      "stroke": "#999999",
+      "color": "#999999",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10209-icon-service-Relays.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Edge Management",
+      "stroke": "#579ded",
+      "color": "#579ded",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/10117-icon-service-Edge-Management.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Key Vaults",
+      "stroke": "#ffd70f",
+      "color": "#ffd70f",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/10245-icon-service-Key-Vaults.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Container Instances",
+      "stroke": "#a67af4",
+      "color": "#a67af4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10104-icon-service-Container-Instances.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Managed Desktop",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/10311-icon-service-Managed-Desktop.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Storage Mover",
+      "stroke": "#b14d95",
+      "color": "#b14d95",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03091-icon-service-Azure-Storage-Mover.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Device Enrollment",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10337-icon-service-Device-Enrollment.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Application Group",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/00329-icon-service-Application-Group.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Storage Tasks",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/themes/azure/02909-icon-service-Storage-Tasks.png"
+    },
+    {
+      "tag": "Microsoft Azure - ExtendedSecurityUpdates",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/10572-icon-service-ExtendedSecurityUpdates.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Local Network Gateways",
+      "stroke": "#4aa599",
+      "color": "#4aa599",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10077-icon-service-Local-Network-Gateways.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Instance Pools",
+      "stroke": "#777777",
+      "color": "#777777",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10139-icon-service-Instance-Pools.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Management Portal",
+      "stroke": "#198ab3",
+      "color": "#198ab3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10820-icon-service-Management-Portal.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Data Lake Storage Gen1",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10090-icon-service-Data-Lake-Storage-Gen1.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Administrative Units",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/00919-icon-service-Administrative-Units.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Applied AI Services",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/02749-icon-service-Azure-Applied-AI-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Computer Vision",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00792-icon-service-Computer-Vision.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Service Fabric Clusters",
+      "stroke": "#e27908",
+      "color": "#e27908",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10036-icon-service-Service-Fabric-Clusters.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Event Hub Clusters",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/10149-icon-service-Event-Hub-Clusters.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Region Management",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10116-icon-service-Region-Management.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Ceres",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02828-icon-service-Ceres.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure AD Risky Users",
+      "stroke": "#59b4d9",
+      "color": "#59b4d9",
+      "icon": "https://archstudio.io/assets/themes/azure/03342-icon-service-Azure-AD-Risky-Users.png"
+    },
+    {
+      "tag": "Microsoft Azure - Service Endpoint Policies",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10085-icon-service-Service-Endpoint-Policies.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Spot VMSS",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/02692-icon-service-Spot-VMSS.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Batch Accounts",
+      "stroke": "#83b9f9",
+      "color": "#83b9f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10031-icon-service-Batch-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Savings Plans",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02880-icon-service-Savings-Plans.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Diagnostics Settings",
+      "stroke": "#5e9624",
+      "color": "#5e9624",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00008-icon-service-Diagnostics-Settings.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Private Link",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/00427-icon-service-Private-Link.svg"
+    },
+    {
+      "tag": "Microsoft Azure - On Premises Data Gateways",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10070-icon-service-On-Premises-Data-Gateways.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Event Grid Domains",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10215-icon-service-Event-Grid-Domains.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Device Configuration",
+      "stroke": "#5b9fee",
+      "color": "#5b9fee",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10338-icon-service-Device-Configuration.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Windows Notification Services",
+      "stroke": "#ffb34d",
+      "color": "#ffb34d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02733-icon-service-Windows-Notification-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - IoT Edge",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10186-icon-service-IoT-Edge.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Intune For Education",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10343-icon-service-Intune-For-Education.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Outbound Connection",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/blockchain/10364-icon-service-Outbound-Connection.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Host Groups",
+      "stroke": "#198ab3",
+      "color": "#198ab3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10346-icon-service-Host-Groups.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Automation Accounts",
+      "stroke": "#599eed",
+      "color": "#599eed",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00022-icon-service-Automation-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Maintenance Configuration",
+      "stroke": "#7a7a7a",
+      "color": "#7a7a7a",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/00195-icon-service-Maintenance-Configuration.svg"
+    },
+    {
+      "tag": "Microsoft Azure - DNS Private Resolver",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/02882-icon-service-DNS-Private-Resolver.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure SQL Edge",
+      "stroke": "#0072c6",
+      "color": "#0072c6",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/02750-icon-service-Azure-SQL-Edge.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Journey Hub",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10814-icon-service-Journey-Hub.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Device Security Apple",
+      "stroke": "#dc92bf",
+      "color": "#dc92bf",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/00399-icon-service-Device-Security-Apple.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Deployment Environments",
+      "stroke": "#3cd4c2",
+      "color": "#3cd4c2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03251-icon-service-Azure-Deployment-Environments.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cost Analysis",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10792-icon-service-Cost-Analysis.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Genomics Accounts",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/10164-icon-service-Genomics-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure AD Domain Services",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/themes/azure/10222-icon-service-Azure-AD-Domain-Services.png"
+    },
+    {
+      "tag": "Microsoft Azure - Azure NetApp Files",
+      "stroke": "#198ab3",
+      "color": "#198ab3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10096-icon-service-Azure-NetApp-Files.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure AD Identity Protection",
+      "stroke": "#f78d1e",
+      "color": "#f78d1e",
+      "icon": "https://archstudio.io/assets/themes/azure/10231-icon-service-Azure-AD-Identity-Protection.png"
+    },
+    {
+      "tag": "Microsoft Azure - App Services",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/app%20services/10035-icon-service-App-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Marketplace Management",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10112-icon-service-Marketplace-Management.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Heart",
+      "stroke": "#e62323",
+      "color": "#e62323",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10811-icon-service-Heart.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cost Management and Billing",
+      "stroke": "#ffca00",
+      "color": "#ffca00",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/00004-icon-service-Cost-Management-and-Billing.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Active Directory",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10231-icon-service-Entra-ID-Protection.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Spring Apps",
+      "stroke": "#5fb832",
+      "color": "#5fb832",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10370-icon-service-Azure-Spring-Apps.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cost Management",
+      "stroke": "#74b92c",
+      "color": "#74b92c",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10019-icon-service-Cost-Management.svg"
+    },
+    {
+      "tag": "Microsoft Azure - User Settings",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10433-icon-service-User-Settings.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Peering Service",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/00970-icon-service-Peering-Service.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Log Streaming",
+      "stroke": "#f78d1e",
+      "color": "#f78d1e",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10819-icon-service-Log-Streaming.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Powershell",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10825-icon-service-Powershell.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure VMware Solution",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/01219-icon-service-Azure-VMware-Solution.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Help and Support",
+      "stroke": "#767676",
+      "color": "#767676",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10013-icon-service-Help-and-Support.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Network Function Manager Functions",
+      "stroke": "#b796f9",
+      "color": "#b796f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/01001-icon-service-Azure-Network-Function-Manager-Functions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Server Farm",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10835-icon-service-Server-Farm.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Identity Governance",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10235-icon-service-Identity-Governance.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Template Specs",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02340-icon-service-Template-Specs.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual Networks",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10061-icon-service-Virtual-Networks.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Database PostgreSQL Server Group",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/02827-icon-service-Azure-Database-PostgreSQL-Server-Group.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Kubernetes Services",
+      "stroke": "#341a6e",
+      "color": "#341a6e",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10023-icon-service-Kubernetes-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Industrial IoT",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/02359-icon-service-Industrial-IoT.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Subnet",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/02742-icon-service-Subnet.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Education",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00026-icon-service-Education.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Service Catalog MAD",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00027-icon-service-Service-Catalog-MAD.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Stack Edge",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10095-icon-service-Azure-Stack-Edge.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Web Application Firewall Policies(WAF)",
+      "stroke": "#821010",
+      "color": "#821010",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10362-icon-service-Web-Application-Firewall-Policies%28WAF%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Availability Sets",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10025-icon-service-Availability-Sets.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Quickstart Center",
+      "stroke": "#f78d1e",
+      "color": "#f78d1e",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10010-icon-service-Quickstart-Center.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Resource Guard",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02819-icon-service-Resource-Guard.svg"
+    },
+    {
+      "tag": "Microsoft Azure - HD Insight Clusters",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/10142-icon-service-HD-Insight-Clusters.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Network Security Perimeters",
+      "stroke": "#ffbd02",
+      "color": "#ffbd02",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02939-icon-service-Network-Security-Perimeters.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Open Supply Chain Platform",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02602-icon-service-Open-Supply-Chain-Platform.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Private Link Service",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/01105-icon-service-Private-Link-Service.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Production Ready Database",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10829-icon-service-Production-Ready-Database.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Solutions",
+      "stroke": "#31d1f2",
+      "color": "#31d1f2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00021-icon-service-Solutions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Connected Cache",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/02509-icon-service-Connected-Cache.svg"
+    },
+    {
+      "tag": "Microsoft Azure - FHIR Service",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02658-icon-service-FHIR-Service.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Container Services (Deprecated)",
+      "stroke": "#341a6e",
+      "color": "#341a6e",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10049-icon-service-Container-Services-%28Deprecated%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Mobile Engagement",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10823-icon-service-Mobile-Engagement.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Mobile",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10822-icon-service-Mobile.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Experimentation Studio",
+      "stroke": "#552f99",
+      "color": "#552f99",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/01239-icon-service-Azure-Experimentation-Studio.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Storage Accounts",
+      "stroke": "#37c2b1",
+      "color": "#37c2b1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10086-icon-service-Storage-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Front Door and CDN Profiles",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10073-icon-service-Front-Door-and-CDN-Profiles.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Backup Center",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02360-icon-service-Azure-Backup-Center.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Resource Group List",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10830-icon-service-Resource-Group-List.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Network Managers",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02237-icon-service-Network-Managers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Connections",
+      "stroke": "#5e9624",
+      "color": "#5e9624",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10081-icon-service-Connections.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Edge Hardware Center",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02810-icon-service-Azure-Edge-Hardware-Center.svg"
+    },
+    {
+      "tag": "Microsoft Azure - OS Images (Classic)",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10027-icon-service-OS-Images-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Web Test",
+      "stroke": "#3cd4c2",
+      "color": "#3cd4c2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10850-icon-service-Web-Test.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Custom Azure AD Roles",
+      "stroke": "#f78d1e",
+      "color": "#f78d1e",
+      "icon": "https://archstudio.io/assets/themes/azure/02680-icon-service-Custom-Azure-AD-Roles.png"
+    },
+    {
+      "tag": "Microsoft Azure - Endpoint Analytics",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/00562-icon-service-Endpoint-Analytics.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Partner Registration",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/02265-icon-service-Partner-Registration.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Detonation",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/00378-icon-service-Detonation.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Firewall Policy",
+      "stroke": "#821010",
+      "color": "#821010",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/00272-icon-service-Azure-Firewall-Policy.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Capacity Reservation Groups",
+      "stroke": "#a33a85",
+      "color": "#a33a85",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02732-icon-service-Capacity-Reservation-Groups.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Video Analyzers",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/00712-icon-service-Video-Analyzers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Recent",
+      "stroke": "#7a7a7a",
+      "color": "#7a7a7a",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10006-icon-service-Recent.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure API for FHIR",
+      "stroke": "#ffe452",
+      "color": "#ffe452",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10212-icon-service-Azure-API-for-FHIR.svg"
+    },
+    {
+      "tag": "Microsoft Azure - ExpressRoute Circuits",
+      "stroke": "#a67af4",
+      "color": "#a67af4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10079-icon-service-ExpressRoute-Circuits.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Security Center",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/themes/azure/10241-icon-service-Security-Center.png"
+    },
+    {
+      "tag": "Microsoft Azure - Input Output",
+      "stroke": "#999999",
+      "color": "#999999",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10813-icon-service-Input-Output.svg"
+    },
+    {
+      "tag": "Microsoft Azure - DNS Zones",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10064-icon-service-DNS-Zones.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Express Route Traffic Collector",
+      "stroke": "#6536c1",
+      "color": "#6536c1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03137-icon-service-Express-Route-Traffic-Collector.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Network Interfaces",
+      "stroke": "#365615",
+      "color": "#365615",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10080-icon-service-Network-Interfaces.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Time Series Data Sets",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10198-icon-service-Time-Series-Data-Sets.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual Router",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/02496-icon-service-Virtual-Router.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Device Update IoT Hub",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02475-icon-service-Device-Update-IoT-Hub.svg"
+    },
+    {
+      "tag": "Microsoft Azure - QnA Makers",
+      "stroke": "#40d1ed",
+      "color": "#40d1ed",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00799-icon-service-QnA-Makers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Monitor Dashboard",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02488-icon-service-Azure-Monitor-Dashboard.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Biz Talk",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10779-icon-service-Biz-Talk.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Speech Services",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00797-icon-service-Speech-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Reserved Capacity",
+      "stroke": "#dc93c0",
+      "color": "#dc93c0",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02638-icon-service-Reserved-Capacity.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Hybrid Center",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20ecosystem/02573-icon-service-Azure-Hybrid-Center.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Download",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10797-icon-service-Download.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Troubleshoot",
+      "stroke": "#31d1f2",
+      "color": "#31d1f2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10341-icon-service-Troubleshoot.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Form Recognizers",
+      "stroke": "#83b9f9",
+      "color": "#83b9f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00819-icon-service-Form-Recognizers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Extensions",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10799-icon-service-Extensions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Databricks",
+      "stroke": "#ff3621",
+      "color": "#ff3621",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/10787-icon-service-Azure-Databricks.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Folder Blank",
+      "stroke": "#ffd100",
+      "color": "#ffd100",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10802-icon-service-Folder-Blank.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azurite",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02842-icon-service-Azurite.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Lighthouse",
+      "stroke": "#83b9f9",
+      "color": "#83b9f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00471-icon-service-Azure-Lighthouse.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Connected Vehicle Platform",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02573-icon-service-Connected-Vehicle-Platform.svg"
+    },
+    {
+      "tag": "Microsoft Azure - ExpressRoute Direct",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/00903-icon-service-ExpressRoute-Direct.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Workbooks",
+      "stroke": "#188de6",
+      "color": "#188de6",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/02189-icon-service-Azure-Workbooks.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Location",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10818-icon-service-Location.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Media Service",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/web/10309-icon-service-Azure-Media-Service.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cubes",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10795-icon-service-Cubes.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Machine Learning Studio Workspaces",
+      "stroke": "#83b9f9",
+      "color": "#83b9f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/10167-icon-service-Machine-Learning-Studio-Workspaces.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Keys",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/menu/00787-icon-service-Keys.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Storage Explorer",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10091-icon-service-Storage-Explorer.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Traffic Manager Profiles",
+      "stroke": "#6f4bb2",
+      "color": "#6f4bb2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10065-icon-service-Traffic-Manager-Profiles.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure SQL Server Stretch Databases",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10137-icon-service-Azure-SQL-Server-Stretch-Databases.svg"
+    },
+    {
+      "tag": "Microsoft Azure - API Proxy",
+      "stroke": "#3cd4c2",
+      "color": "#3cd4c2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/02386-icon-service-API-Proxy.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Users",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10230-icon-service-Users.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Exchange On Premises Access",
+      "stroke": "#5a9eee",
+      "color": "#5a9eee",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/10334-icon-service-Exchange-On-Premises-Access.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Software as a Service",
+      "stroke": "#959595",
+      "color": "#959595",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10213-icon-service-Software-as-a-Service.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Blockchain Applications",
+      "stroke": "#b796f9",
+      "color": "#b796f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/blockchain/10210-icon-service-Blockchain-Applications.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Machine Learning Studio Web Service Plans",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/10168-icon-service-Machine-Learning-Studio-Web-Service-Plans.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Client Apps",
+      "stroke": "#5a9eee",
+      "color": "#5a9eee",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10331-icon-service-Client-Apps.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Migrate",
+      "stroke": "#31d1f3",
+      "color": "#31d1f3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/migrate/10281-icon-service-Azure-Migrate.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Public IP Addresses (Classic)",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10068-icon-service-Public-IP-Addresses-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Blob Page",
+      "stroke": "#198ab3",
+      "color": "#198ab3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10781-icon-service-Blob-Page.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Custom IP Prefix",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02654-icon-service-Custom-IP-Prefix.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Security Baselines",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10336-icon-service-Security-Baselines.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Language",
+      "stroke": "#faa21d",
+      "color": "#faa21d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/02876-icon-service-Language.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Files",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10801-icon-service-Files.svg"
+    },
+    {
+      "tag": "Microsoft Azure - TFS VC Repository",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10843-icon-service-TFS-VC-Repository.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Event Grid Topics",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10206-icon-service-Event-Grid-Topics.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Search Grid",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10856-icon-service-Search-Grid.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Sonic Dash",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02922-icon-service-Sonic-Dash.svg"
+    },
+    {
+      "tag": "Microsoft Azure - IoT Hub",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10182-icon-service-IoT-Hub.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual WAN Hub",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/00860-icon-service-Virtual-WAN-Hub.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Quotas",
+      "stroke": "#b4ec36",
+      "color": "#b4ec36",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02951-icon-service-Azure-Quotas.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Blockchain Service",
+      "stroke": "#b796f9",
+      "color": "#b796f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/blockchain/10366-icon-service-Azure-Blockchain-Service.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual Machines (Classic)",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10028-icon-service-Virtual-Machines-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Preview Features",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/00456-icon-service-Preview-Features.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SignalR",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/web/10052-icon-service-SignalR.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Private Endpoints",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02579-icon-service-Private-Endpoints.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Website Power",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10847-icon-service-Website-Power.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Storage Sync Services",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10093-icon-service-Storage-Sync-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Auto Scale",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/monitor/10832-icon-service-Auto-Scale.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Security",
+      "stroke": "#5a9fee",
+      "color": "#5a9fee",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/00321-icon-service-Security.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Object Understanding",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/01688-icon-service-Azure-Object-Understanding.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Purview Accounts",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/02517-icon-service-Azure-Purview-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Globe Success",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10808-icon-service-Globe-Success.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Lab Services",
+      "stroke": "#3c91e5",
+      "color": "#3c91e5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/10265-icon-service-Lab-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Scheduler Job Collections",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00010-icon-service-Scheduler-Job-Collections.svg"
+    },
+    {
+      "tag": "Microsoft Azure - App Service Domains",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/app%20services/00050-icon-service-App-Service-Domains.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Central Service Instance For SAP",
+      "stroke": "#0077d2",
+      "color": "#0077d2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03092-icon-service-Central-Service-Instance-For-SAP.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Consortium",
+      "stroke": "#5e9624",
+      "color": "#5e9624",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/blockchain/10375-icon-service-Consortium.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Database MySQL Server",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10122-icon-service-Azure-Database-MySQL-Server.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Marketplace",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10008-icon-service-Marketplace.svg"
+    },
+    {
+      "tag": "Microsoft Azure - CloudTest",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/02373-icon-service-CloudTest.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Folder Website",
+      "stroke": "#dfa500",
+      "color": "#dfa500",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10803-icon-service-Folder-Website.svg"
+    },
+    {
+      "tag": "Microsoft Azure - API Connections",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/10048-icon-service-API-Connections.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure AD Roles and Administrators",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/themes/azure/10340-icon-service-Azure-AD-Roles-and-Administrators.png"
+    },
+    {
+      "tag": "Microsoft Azure - Image",
+      "stroke": "#b4ec36",
+      "color": "#b4ec36",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10812-icon-service-Image.svg"
+    },
+    {
+      "tag": "Microsoft Azure - IoT Central Applications",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10184-icon-service-IoT-Central-Applications.svg"
+    },
+    {
+      "tag": "Microsoft Azure - App Service Plans",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/app%20services/00046-icon-service-App-Service-Plans.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Disks (Classic)",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10041-icon-service-Disks-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - StorSimple Data Managers",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10092-icon-service-StorSimple-Data-Managers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure HPC Workbenches",
+      "stroke": "#1b93eb",
+      "color": "#1b93eb",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02518-icon-service-Azure-HPC-Workbenches.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual WANs",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10353-icon-service-Virtual-WANs.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Mission Landing Zone",
+      "stroke": "#5e9624",
+      "color": "#5e9624",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02793-icon-service-Mission-Landing-Zone.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Managed Service Fabric",
+      "stroke": "#e27908",
+      "color": "#e27908",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/02370-icon-service-Managed-Service-Fabric.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Time Series Insights Environments",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10181-icon-service-Time-Series-Insights-Environments.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Devices",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10332-icon-service-Devices.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Customer Lockbox for Microsoft Azure",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/10314-icon-service-Customer-Lockbox-for-Microsoft-Azure.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cost Export",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/00913-icon-service-Cost-Export.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Exchange Access",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10339-icon-service-Exchange-Access.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Firewalls",
+      "stroke": "#821010",
+      "color": "#821010",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10084-icon-service-Firewalls.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Device Provisioning Services",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10369-icon-service-Device-Provisioning-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Image Versions",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10038-icon-service-Image-Versions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SSIS Lift And Shift IR",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/02392-icon-service-SSIS-Lift-And-Shift-IR.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Dedicated HSM",
+      "stroke": "#ffd70f",
+      "color": "#ffd70f",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02322-icon-service-Dedicated-HSM.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Restore Points Collections",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/02818-icon-service-Restore-Points-Collections.svg"
+    },
+    {
+      "tag": "Microsoft Azure - User Subscriptions",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20stack/10111-icon-service-User-Subscriptions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Intune Trends",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00408-icon-service-Intune-Trends.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Search",
+      "stroke": "#198ab3",
+      "color": "#198ab3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10834-icon-service-Search.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Windows10 Core Services",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10203-icon-service-Windows10-Core-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Peerings",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/01285-icon-service-Peerings.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Restore Points",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/02817-icon-service-Restore-Points.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Event Grid Subscriptions",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10221-icon-service-Event-Grid-Subscriptions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SendGrid Accounts",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10220-icon-service-SendGrid-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Machine Learning",
+      "stroke": "#198ab3",
+      "color": "#198ab3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/10166-icon-service-Machine-Learning.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Integration Service Environments",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/00555-icon-service-Integration-Service-Environments.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Database Migration Services",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10133-icon-service-Azure-Database-Migration-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Public IP Addresses",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10069-icon-service-Public-IP-Addresses.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Notification Hubs",
+      "stroke": "#ffe452",
+      "color": "#ffe452",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/app%20services/10045-icon-service-Notification-Hubs.svg"
+    },
+    {
+      "tag": "Microsoft Azure - VM App Versions",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02806-icon-service-VM-App-Versions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Synapse Analytics",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/00606-icon-service-Azure-Synapse-Analytics.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Application Insights",
+      "stroke": "#624fd0",
+      "color": "#624fd0",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/00012-icon-service-Application-Insights.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SSD",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10837-icon-service-SSD.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Data Share Invitations",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10097-icon-service-Data-Share-Invitations.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Center for SAP",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03090-icon-service-Azure-Center-for-SAP.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Media File",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10821-icon-service-Media-File.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Application Gateways",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10076-icon-service-Application-Gateways.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Alerts",
+      "stroke": "#629c25",
+      "color": "#629c25",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00002-icon-service-Alerts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - File",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10800-icon-service-File.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Image Definitions",
+      "stroke": "#c3f1ff",
+      "color": "#c3f1ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10037-icon-service-Image-Definitions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Counter",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10794-icon-service-Counter.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Resource Graph Explorer",
+      "stroke": "#b796f9",
+      "color": "#b796f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/10318-icon-service-Resource-Graph-Explorer.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Service Bus",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10836-icon-service-Azure-Service-Bus.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Time Series Insights Access Policies",
+      "stroke": "#ffd70f",
+      "color": "#ffd70f",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10192-icon-service-Time-Series-Insights-Access-Policies.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Batch AI",
+      "stroke": "#1b93eb",
+      "color": "#1b93eb",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00028-icon-service-Batch-AI.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Support Center Blue",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02507-icon-service-Azure-Support-Center-Blue.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Versions",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10845-icon-service-Versions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - VM Image Version",
+      "stroke": "#c3f1ff",
+      "color": "#c3f1ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02866-icon-service-VM-Image-Version.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Load Balancers",
+      "stroke": "#b4ec36",
+      "color": "#b4ec36",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10062-icon-service-Load-Balancers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - App Configuration",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10219-icon-service-App-Configuration.svg"
+    },
+    {
+      "tag": "Microsoft Azure - VM Scale Sets",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10034-icon-service-VM-Scale-Sets.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Virtual Desktop",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/00327-icon-service-Azure-Virtual-Desktop.svg"
+    },
+    {
+      "tag": "Microsoft Azure - eBooks",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10330-icon-service-eBooks.svg"
+    },
+    {
+      "tag": "Microsoft Azure - DevTest Labs",
+      "stroke": "#552f99",
+      "color": "#552f99",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/10264-icon-service-DevTest-Labs.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Change Analysis",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/00563-icon-service-Change-Analysis.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Verifiable Credentials",
+      "stroke": "#b796f9",
+      "color": "#b796f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/01084-icon-service-Verifiable-Credentials.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Targets Management",
+      "stroke": "#82bbff",
+      "color": "#82bbff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02908-icon-service-Targets-Management.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Device Compliance",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10333-icon-service-Device-Compliance.svg"
+    },
+    {
+      "tag": "Microsoft Azure - ABS Member",
+      "stroke": "#b796f9",
+      "color": "#b796f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/blockchain/10374-icon-service-ABS-Member.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Disks",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10032-icon-service-Disks.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Import Export Jobs",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10100-icon-service-Import-Export-Jobs.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Resource Mover",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02200-icon-service-Resource-Mover.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual Visits Builder",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02949-icon-service-Virtual-Visits-Builder.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Load Testing",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/02423-icon-service-Load-Testing.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Commit",
+      "stroke": "#a67af4",
+      "color": "#a67af4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10788-icon-service-Commit.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Databox Gateway",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/00691-icon-service-Azure-Databox-Gateway.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure DevOps",
+      "stroke": "#509aeb",
+      "color": "#509aeb",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/10261-icon-service-Azure-DevOps.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Code",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10787-icon-service-Code.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Managed Applications Center",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/10313-icon-service-Managed-Applications-Center.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Infrastructure Backup",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20stack/10108-icon-service-Infrastructure-Backup.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Templates",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10009-icon-service-Templates.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Static Apps",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/web/01007-icon-service-Static-Apps.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Worker Container App",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02884-icon-service-Worker-Container-App.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Workbooks",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10851-icon-service-Workbooks.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SQL Database",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10130-icon-service-SQL-Database.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Managed Grafana",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02905-icon-service-Azure-Managed-Grafana.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cloud Services (Classic)",
+      "stroke": "#1a83dc",
+      "color": "#1a83dc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10030-icon-service-Cloud-Services-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cost Budgets",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10793-icon-service-Cost-Budgets.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Toolbox",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10844-icon-service-Toolbox.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Stack",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10114-icon-service-Azure-Stack.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Database PostgreSQL Server",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10131-icon-service-Azure-Database-PostgreSQL-Server.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SSH Keys",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/00412-icon-service-SSH-Keys.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Tags",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10842-icon-service-Tags.svg"
+    },
+    {
+      "tag": "Microsoft Azure - VM App Definitions",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02805-icon-service-VM-App-Definitions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Shared Image Galleries",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10039-icon-service-Shared-Image-Galleries.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SCVMM Management Servers",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02503-icon-service-SCVMM-Management-Servers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Network Watcher",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/monitor/10066-icon-service-Network-Watcher.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Personalizers",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00796-icon-service-Personalizers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Process Explorer",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10828-icon-service-Process-Explorer.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cognitive Search",
+      "stroke": "#83b9f9",
+      "color": "#83b9f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/10044-icon-service-Cognitive-Search.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Tenant Properties",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/02679-icon-service-Tenant-Properties.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Data Shares",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10098-icon-service-Data-Shares.svg"
+    },
+    {
+      "tag": "Microsoft Azure - App Service Certificates",
+      "stroke": "#ffb34d",
+      "color": "#ffb34d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/app%20services/00049-icon-service-App-Service-Certificates.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Operation Log (Classic)",
+      "stroke": "#54aef0",
+      "color": "#54aef0",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00024-icon-service-Operation-Log-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Mesh Applications",
+      "stroke": "#f78d1e",
+      "color": "#f78d1e",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10024-icon-service-Mesh-Applications.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Route Tables",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10082-icon-service-Route-Tables.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SQL Data Warehouses",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/00036-icon-service-SQL-Data-Warehouses.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Log Analytics Query Pack",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/01085-icon-service-Log-Analytics-Query-Pack.svg"
+    },
+    {
+      "tag": "Microsoft Azure - CDN Profiles",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/app%20services/00056-icon-service-CDN-Profiles.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Blob Block",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10780-icon-service-Blob-Block.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Policy",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/10316-icon-service-Policy.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cache Redis",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10137-icon-service-Cache-Redis.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual Machine",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10021-icon-service-Virtual-Machine.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Internet Analyzer Profiles",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/00469-icon-service-Internet-Analyzer-Profiles.svg"
+    },
+    {
+      "tag": "Microsoft Azure - App Service Environments",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/app%20services/10047-icon-service-App-Service-Environments.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual Network Gateways",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10063-icon-service-Virtual-Network-Gateways.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Partner Topic",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/02072-icon-service-Partner-Topic.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Compliance Center",
+      "stroke": "#57a300",
+      "color": "#57a300",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02931-icon-service-Compliance-Center.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cost Alerts",
+      "stroke": "#629c25",
+      "color": "#629c25",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10791-icon-service-Cost-Alerts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Guide",
+      "stroke": "#198ab3",
+      "color": "#198ab3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10810-icon-service-Guide.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Information",
+      "stroke": "#54aef0",
+      "color": "#54aef0",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10005-icon-service-Information.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Device Security Windows",
+      "stroke": "#83b9f9",
+      "color": "#83b9f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/00399-icon-service-Device-Security-Windows.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Red Hat OpenShift",
+      "stroke": "#db212f",
+      "color": "#db212f",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/containers/03331-icon-service-Azure-Red-Hat-OpenShift.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Immersive Readers",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00812-icon-service-Immersive-Readers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Kubernetes Fleet Manager",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03134-icon-service-Kubernetes-Fleet-Manager.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure AD Risky Signins",
+      "stroke": "#0072c6",
+      "color": "#0072c6",
+      "icon": "https://archstudio.io/assets/themes/azure/03341-icon-service-Azure-AD-Risky-Signins.png"
+    },
+    {
+      "tag": "Microsoft Azure - Device Security Google",
+      "stroke": "#b4ec36",
+      "color": "#b4ec36",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/00399-icon-service-Device-Security-Google.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Web Slots",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10849-icon-service-Web-Slots.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Dashboard Hub",
+      "stroke": "#37c3b2",
+      "color": "#37c3b2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/01757-icon-service-Dashboard-Hub.svg"
+    },
+    {
+      "tag": "Microsoft Azure - RTOS",
+      "stroke": "#b3b4b4",
+      "color": "#b3b4b4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/10778-icon-service-RTOS.svg"
+    },
+    {
+      "tag": "Microsoft Azure - API Management Services",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/10042-icon-service-API-Management-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Subscriptions",
+      "stroke": "#ffd70f",
+      "color": "#ffd70f",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10002-icon-service-Subscriptions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Web Jobs",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/10846-icon-service-Web-Jobs.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Translator Text",
+      "stroke": "#0379d5",
+      "color": "#0379d5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00800-icon-service-Translator-Text.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure AD Privleged Identity Management",
+      "stroke": "#ffd70f",
+      "color": "#ffd70f",
+      "icon": "https://archstudio.io/assets/themes/azure/02251-icon-service-Azure-AD-Privleged-Identity-Management.png"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Compute Galleries",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/02864-icon-service-Azure-Compute-Galleries.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Globe Warning",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10809-icon-service-Globe-Warning.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Aquila",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02625-icon-service-Aquila.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Service Providers",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00025-icon-service-Service-Providers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - MachinesAzureArc",
+      "stroke": "#552f99",
+      "color": "#552f99",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/10450-icon-service-MachinesAzureArc.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Identity Secure Score",
+      "stroke": "#fcd116",
+      "color": "#fcd116",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/03340-icon-service-Identity-Secure-Score.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Network Function Manager",
+      "stroke": "#37c2b1",
+      "color": "#37c2b1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02740-icon-service-Azure-Network-Function-Manager.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Sphere",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/10190-icon-service-Azure-Sphere.svg"
+    },
+    {
+      "tag": "Microsoft Azure - User Privacy",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/10303-icon-service-User-Privacy.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Software Updates",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10335-icon-service-Software-Updates.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Plans",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20stack/10113-icon-service-Plans.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Management Groups",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10011-icon-service-Management-Groups.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Images",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10033-icon-service-Images.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Storage Container",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10839-icon-service-Storage-Container.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Groups",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10223-icon-service-Groups.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Browser",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10783-icon-service-Browser.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Power Platform",
+      "stroke": "#007a84",
+      "color": "#007a84",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/03335-icon-service-Power-Platform.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Container Registries",
+      "stroke": "#767676",
+      "color": "#767676",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/containers/10105-icon-service-Container-Registries.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Launch Portal",
+      "stroke": "#45a7ef",
+      "color": "#45a7ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10815-icon-service-Launch-Portal.svg"
+    },
+    {
+      "tag": "Microsoft Azure - FTP",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10804-icon-service-FTP.svg"
+    },
+    {
+      "tag": "Microsoft Azure - WAC",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/10355-icon-service-WAC.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Data Factories",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/10126-icon-service-Data-Factories.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Capacity",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20stack/10109-icon-service-Capacity.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Fiji",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02486-icon-service-Fiji.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Globe Error",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10807-icon-service-Globe-Error.svg"
+    },
+    {
+      "tag": "Microsoft Azure - All Resources",
+      "stroke": "#75bb2d",
+      "color": "#75bb2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10001-icon-service-All-Resources.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual Networks (Classic)",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10075-icon-service-Virtual-Networks-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Bare Metal Infrastructure",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02561-icon-service-Bare-Metal-Infrastructure.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure AD Privilege Identity Management",
+      "stroke": "#a67af4",
+      "color": "#a67af4",
+      "icon": "https://archstudio.io/assets/themes/azure/10234-icon-service-Azure-AD-Privilege-Identity-Management.png"
+    },
+    {
+      "tag": "Microsoft Azure - Cache",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10786-icon-service-Cache.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cognitive Services",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/10162-icon-service-Cognitive-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Genomics",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00031-icon-service-Genomics.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Token Service",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/blockchain/10367-icon-service-Azure-Token-Service.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual Instance for SAP",
+      "stroke": "#005aa0",
+      "color": "#005aa0",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03089-icon-service-Virtual-Instance-for-SAP.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Disk Pool",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02560-icon-service-Disk-Pool.svg"
+    },
+    {
+      "tag": "Microsoft Azure - System Topic",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/02073-icon-service-System-Topic.svg"
+    },
+    {
+      "tag": "Microsoft Azure - My Customers",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00014-icon-service-My-Customers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - AVS VM",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/01846-icon-service-AVS-VM.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Compliance",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00011-icon-service-Compliance.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Power",
+      "stroke": "#fea11b",
+      "color": "#fea11b",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10824-icon-service-Power.svg"
+    },
+    {
+      "tag": "Microsoft Azure - AzureAttestation",
+      "stroke": "#72b52c",
+      "color": "#72b52c",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/10422-icon-service-AzureAttestation.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Builds",
+      "stroke": "#a67af4",
+      "color": "#a67af4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10785-icon-service-Builds.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Managed Database",
+      "stroke": "#eaeaea",
+      "color": "#eaeaea",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10135-icon-service-Managed-Database.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Collaborative Service",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20ecosystem/01038-icon-service-Collaborative-Service.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Lab Accounts",
+      "stroke": "#faa21d",
+      "color": "#faa21d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/02761-icon-service-Lab-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Public IP Prefixes",
+      "stroke": "#767676",
+      "color": "#767676",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10372-icon-service-Public-IP-Prefixes.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Test Base",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02691-icon-service-Test-Base.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Active Directory Connect Health",
+      "stroke": "#f04049",
+      "color": "#f04049",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10224-icon-service-Active-Directory-Connect-Health.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Scheduler",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10833-icon-service-Scheduler.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Workflow",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10852-icon-service-Workflow.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Reservations",
+      "stroke": "#6f4bb2",
+      "color": "#6f4bb2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10003-icon-service-Reservations.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SQL Server",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10132-icon-service-SQL-Server.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Virtual Clusters",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10127-icon-service-Virtual-Clusters.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Spatial Anchor Accounts",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/mixed%20reality/10352-icon-service-Spatial-Anchor-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Information Protection",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10229-icon-service-Azure-Information-Protection.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Intune",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10329-icon-service-Intune.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Firewall Manager",
+      "stroke": "#821010",
+      "color": "#821010",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/00271-icon-service-Azure-Firewall-Manager.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Arc",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00756-icon-service-Azure-Arc.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Service Health",
+      "stroke": "#54aef0",
+      "color": "#54aef0",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10004-icon-service-Service-Health.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure HCP Cache",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/00776-icon-service-Azure-HCP-Cache.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure SQL VM",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10124-icon-service-Azure-SQL-VM.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Route Filters",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10071-icon-service-Route-Filters.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Bot Services",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/10165-icon-service-Bot-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Bonsai",
+      "stroke": "#52a646",
+      "color": "#52a646",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/03337-icon-service-Bonsai.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Blueprints",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00006-icon-service-Blueprints.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Hosts",
+      "stroke": "#b4ec36",
+      "color": "#b4ec36",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10347-icon-service-Hosts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Multi Tenancy",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20stack/00965-icon-service-Multi-Tenancy.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Load Test",
+      "stroke": "#32d3f4",
+      "color": "#32d3f4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10817-icon-service-Load-Test.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Workspaces",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/00330-icon-service-Workspaces.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Data Lake Analytics",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/10143-icon-service-Data-Lake-Analytics.svg"
+    },
+    {
+      "tag": "Microsoft Azure - External Identities",
+      "stroke": "#59b4d9",
+      "color": "#59b4d9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/03338-icon-service-External-Identities.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Resource Groups",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10007-icon-service-Resource-Groups.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Disk Encryption Sets",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/00398-icon-service-Disk-Encryption-Sets.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Resource Management Private Link",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/02145-icon-service-Resource-Management-Private-Link.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Integration Accounts",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10218-icon-service-Integration-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Updates",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20stack/10115-icon-service-Updates.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Disks Snapshots",
+      "stroke": "#76bc2d",
+      "color": "#76bc2d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10026-icon-service-Disks-Snapshots.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Backlog",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10853-icon-service-Backlog.svg"
+    },
+    {
+      "tag": "Microsoft Azure - App Registrations",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10232-icon-service-App-Registrations.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SQL Server Registries",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10351-icon-service-SQL-Server-Registries.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure SQL",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/02390-icon-service-Azure-SQL.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Function Apps",
+      "stroke": "#1490df",
+      "color": "#1490df",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/compute/10029-icon-service-Function-Apps.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Multifactor Authentication",
+      "stroke": "#215694",
+      "color": "#215694",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/03344-icon-service-Multifactor-Authentication.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Table",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10841-icon-service-Table.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Managed Instance Apache Cassandra",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02663-icon-service-Managed-Instance-Apache-Cassandra.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Microsoft Defender EASM",
+      "stroke": "#5191fb",
+      "color": "#5191fb",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/03336-icon-service-Microsoft-Defender-EASM.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Cloud Services (extended support)",
+      "stroke": "#e3e3e3",
+      "color": "#e3e3e3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02505-icon-service-Cloud-Services-%28extended-support%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Proximity Placement Groups",
+      "stroke": "#999999",
+      "color": "#999999",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10365-icon-service-Proximity-Placement-Groups.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Free Services",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10016-icon-service-Free-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Cloud Shell",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/00559-icon-service-Azure-Cloud-Shell.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Recovery Services Vaults",
+      "stroke": "#31d2f3",
+      "color": "#31d2f3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00017-icon-service-Recovery-Services-Vaults.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Modular Data Center",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02323-icon-service-Modular-Data-Center.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Enterprise Applications",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10225-icon-service-Enterprise-Applications.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Power BI Embedded",
+      "stroke": "#dfa210",
+      "color": "#dfa210",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/03332-icon-service-Power-BI-Embedded.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Advisor",
+      "stroke": "#ffca00",
+      "color": "#ffca00",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00003-icon-service-Advisor.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Time Series Insights Event Sources",
+      "stroke": "#c3f1ff",
+      "color": "#c3f1ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10188-icon-service-Time-Series-Insights-Event-Sources.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Spot VM",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/02695-icon-service-Spot-VM.svg"
+    },
+    {
+      "tag": "Microsoft Azure - MedTech Service",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02660-icon-service-MedTech-Service.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Storage Accounts (Classic)",
+      "stroke": "#198ab3",
+      "color": "#198ab3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/storage/10087-icon-service-Storage-Accounts-%28Classic%29.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Network Security Groups",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10067-icon-service-Network-Security-Groups.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Resource Linked",
+      "stroke": "#6dad2a",
+      "color": "#6dad2a",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10831-icon-service-Resource-Linked.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Bug",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10784-icon-service-Bug.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Logic Apps",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/02631-icon-service-Logic-Apps.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Data Explorer Clusters",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/10145-icon-service-Azure-Data-Explorer-Clusters.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Database MariaDB Server",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10123-icon-service-Azure-Database-MariaDB-Server.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Universal Print",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00571-icon-service-Universal-Print.svg"
+    },
+    {
+      "tag": "Microsoft Azure - AAD Licenses",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/themes/azure/02681-icon-service-AAD-Licenses.png"
+    },
+    {
+      "tag": "Microsoft Azure - Microsoft Defender for IoT",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/02247-icon-service-Microsoft-Defender-for-IoT.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Face APIs",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00794-icon-service-Face-APIs.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Stream Analytics Jobs",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/00042-icon-service-Stream-Analytics-Jobs.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Community Images",
+      "stroke": "#c3f1ff",
+      "color": "#c3f1ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02865-icon-service-Community-Images.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Microsoft Dev Box",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03250-icon-service-Microsoft-Dev-Box.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Data Box",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/migrate/10094-icon-service-Data-Box.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Tag",
+      "stroke": "#552f99",
+      "color": "#552f99",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10014-icon-service-Tag.svg"
+    },
+    {
+      "tag": "Microsoft Azure - NAT",
+      "stroke": "#3ed3f2",
+      "color": "#3ed3f2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10310-icon-service-NAT.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Dashboard",
+      "stroke": "#6bc5b8",
+      "color": "#6bc5b8",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10015-icon-service-Dashboard.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure AD B2C",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/identity/10228-icon-service-Azure-AD-B2C.svg"
+    },
+    {
+      "tag": "Microsoft Azure - IP Groups",
+      "stroke": "#83b9f9",
+      "color": "#83b9f9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/00701-icon-service-IP-Groups.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Partner Namespace",
+      "stroke": "#a3a3a3",
+      "color": "#a3a3a3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/02266-icon-service-Partner-Namespace.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Maps Accounts",
+      "stroke": "#32d4f5",
+      "color": "#32d4f5",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/10185-icon-service-Azure-Maps-Accounts.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Custom Vision",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00793-icon-service-Custom-Vision.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Dev Console",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10796-icon-service-Dev-Console.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Branch",
+      "stroke": "#c3f1ff",
+      "color": "#c3f1ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10782-icon-service-Branch.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Database Instance For SAP",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03175-icon-service-Database-Instance-For-SAP.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Monitor",
+      "stroke": "#32bedd",
+      "color": "#32bedd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00001-icon-service-Monitor.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SQL Managed Instance",
+      "stroke": "#003067",
+      "color": "#003067",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10136-icon-service-SQL-Managed-Instance.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Remote Rendering",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/mixed%20reality/00698-icon-service-Remote-Rendering.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Anomaly Detector",
+      "stroke": "#faa21d",
+      "color": "#faa21d",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00814-icon-service-Anomaly-Detector.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Language Understanding",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00801-icon-service-Language-Understanding.svg"
+    },
+    {
+      "tag": "Microsoft Azure - SQL Elastic Pools",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10134-icon-service-SQL-Elastic-Pools.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Storage Azure Files",
+      "stroke": "#eff6fd",
+      "color": "#eff6fd",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10838-icon-service-Storage-Azure-Files.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Communication Services",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/00968-icon-service-Azure-Communication-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Monitors for SAP Solutions",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/monitor/00438-icon-service-Azure-Monitors-for-SAP-Solutions.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Application Security Groups",
+      "stroke": "#1b93eb",
+      "color": "#1b93eb",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/10244-icon-service-Application-Security-Groups.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Load Testing",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02944-icon-service-Azure-Load-Testing.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Metrics",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/management%20%2B%20governance/00020-icon-service-Metrics.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Orbital",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02697-icon-service-Azure-Orbital.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Storage Queue",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10840-icon-service-Storage-Queue.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Analysis Services",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/10148-icon-service-Analysis-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Mindaro",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/intune/10350-icon-service-Mindaro.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Gear",
+      "stroke": "#32c8e8",
+      "color": "#32c8e8",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10805-icon-service-Gear.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Error",
+      "stroke": "#32d2f2",
+      "color": "#32d2f2",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10798-icon-service-Error.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Mobile Networks",
+      "stroke": "#86d633",
+      "color": "#86d633",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02794-icon-service-Mobile-Networks.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Video Indexer",
+      "stroke": "#9cebff",
+      "color": "#9cebff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/01800-icon-service-Azure-Video-Indexer.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Data Catalog",
+      "stroke": "#b1b0b1",
+      "color": "#b1b0b1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/integration/10216-icon-service-Azure-Data-Catalog.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Backup Vault",
+      "stroke": "#33bfde",
+      "color": "#33bfde",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02361-icon-service-Backup-Vault.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Offers",
+      "stroke": "#005ba1",
+      "color": "#005ba1",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20stack/10110-icon-service-Offers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Website Staging",
+      "stroke": "#198ab3",
+      "color": "#198ab3",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10848-icon-service-Website-Staging.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Module",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10855-icon-service-Module.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Log Analytics Workspaces",
+      "stroke": "#54aef0",
+      "color": "#54aef0",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/analytics/00009-icon-service-Log-Analytics-Workspaces.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Metrics Advisor",
+      "stroke": "#ffd400",
+      "color": "#ffd400",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/02409-icon-service-Metrics-Advisor.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Power Up",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/general/10826-icon-service-Power-Up.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Digital Twins",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/iot/01030-icon-service-Digital-Twins.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Content Moderators",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00795-icon-service-Content-Moderators.svg"
+    },
+    {
+      "tag": "Microsoft Azure - DDoS Protection Plans",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/networking/10072-icon-service-DDoS-Protection-Plans.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Confidential Ledgers",
+      "stroke": "#773adc",
+      "color": "#773adc",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/02668-icon-service-Confidential-Ledgers.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Azure Cosmos DB",
+      "stroke": "#50e6ff",
+      "color": "#50e6ff",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/databases/10121-icon-service-Azure-Cosmos-DB.svg"
+    },
+    {
+      "tag": "Microsoft Azure - DevOps Starter",
+      "stroke": "#417be9",
+      "color": "#417be9",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/devops/03339-icon-service-DevOps-Starter.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Applens",
+      "stroke": "#f78d1e",
+      "color": "#f78d1e",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/azure%20ecosystem/02354-icon-service-Applens.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Machine Learning Studio (Classic) Web Services",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/ai%20%2B%20machine%20learning/00030-icon-service-Machine-Learning-Studio-%28Classic%29-Web-Services.svg"
+    },
+    {
+      "tag": "Microsoft Azure - App Compliance Automation",
+      "stroke": "#5ea0ef",
+      "color": "#5ea0ef",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/other/03071-icon-service-App-Compliance-Automation.svg"
+    },
+    {
+      "tag": "Microsoft Azure - Conditional Access",
+      "stroke": "#0078d4",
+      "color": "#0078d4",
+      "icon": "https://archstudio.io/assets/icons/azure/2026.12/security/10233-icon-service-Conditional-Access.svg"
+    }
+  ]
+}
