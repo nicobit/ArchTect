@@ -24,61 +24,62 @@ workspace "Azure Enterprise Integration" "Enterprise integration architecture us
         }
         monitor = softwareSystem "Azure Monitor" {
             description "Central observability and alerting."
-            tags "Azure,Observability"
+            tags "Azure,Observability,Microsoft Azure - Monitor"
         }
 
         integration = softwareSystem "Enterprise Integration Platform" {
             description "API-led and message-driven integration platform."
+            tags "Azure,Microsoft Azure - Integration Service Environments"
             apim = container "API Gateway" {
                 description "Secures, publishes, throttles, and observes enterprise APIs."
                 technology "Azure API Management"
-                tags "Azure,Security"
+                tags "Azure,Security,Microsoft Azure - API Management Services"
             }
             workflow = container "Business Workflow" {
                 description "Orchestrates long-running integration processes."
                 technology "Azure Logic Apps Standard"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Logic Apps"
             }
             functions = container "Integration Functions" {
                 description "Performs custom validation and transformation."
                 technology "Azure Functions"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Function Apps"
             }
             bus = container "Enterprise Message Bus" {
                 description "Provides reliable queues and topics."
                 technology "Azure Service Bus Premium"
-                tags "Azure,Queue"
+                tags "Azure,Queue,Microsoft Azure - Azure Service Bus"
             }
             eventGrid = container "Integration Events" {
                 description "Routes discrete integration events to subscribers."
                 technology "Azure Event Grid"
-                tags "Azure,Queue"
+                tags "Azure,Queue,Microsoft Azure - Event Grid Topics"
             }
             dataFactory = container "Batch Data Integration" {
                 description "Moves and transforms scheduled data sets."
                 technology "Azure Data Factory"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Data Factories"
             }
             storage = container "Integration Storage" {
                 description "Stores payloads, files, and claim-check content."
                 technology "Azure Storage"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Storage Accounts"
             }
             kv = container "Integration Secrets" {
                 description "Stores certificates, secrets, and connection metadata."
                 technology "Azure Key Vault"
-                tags "Azure,Security"
+                tags "Azure,Security,Microsoft Azure - Key Vaults"
             }
             insights = container "Integration Telemetry" {
                 description "Collects workflow and API telemetry."
                 technology "Application Insights / Log Analytics"
-                tags "Azure,Observability"
+                tags "Azure,Observability,Microsoft Azure - Application Insights"
             }
         }
 
         consumer -> apim "Invokes enterprise APIs" "HTTPS/JSON"
-workflow -> consumer "Returns orchestrated API responses to" "HTTPS/JSON"
-functions -> bus "Publishes validated work items to" "AMQP" "Asynchronous"
+        workflow -> consumer "Returns orchestrated API responses to" "HTTPS/JSON"
+        functions -> bus "Publishes validated work items to" "AMQP" "Asynchronous"
         apim -> workflow "Starts managed business workflows" "HTTPS"
         apim -> functions "Invokes custom API logic" "HTTPS"
         workflow -> crm "Calls CRM connectors and APIs" "HTTPS"
@@ -103,30 +104,36 @@ functions -> bus "Publishes validated work items to" "AMQP" "Asynchronous"
             deploymentNode "Azure Integration Subscription" {
                 description "Production integration subscription."
                 technology "Azure Subscription"
+                tags "Microsoft Azure - Subscriptions"
                 deploymentNode "Integration Virtual Network" {
                     description "Private integration network."
                     technology "Azure Virtual Network"
+                    tags "Microsoft Azure - Virtual Networks"
                     deploymentNode "API Management Subnet" {
                         description "Internal API gateway subnet."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         apimInstance = containerInstance apim {
                         }
                     }
                     deploymentNode "Logic Apps Integration Subnet" {
                         description "Workflow runtime integration subnet."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         workflowInstance = containerInstance workflow {
                         }
                     }
                     deploymentNode "Functions Integration Subnet" {
                         description "Function runtime integration subnet."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         functionsInstance = containerInstance functions {
                         }
                     }
                     deploymentNode "Private Endpoint Subnet" {
                         description "Private PaaS endpoints."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         busInstance = containerInstance bus {
                         }
                         eventGridInstance = containerInstance eventGrid {
@@ -140,12 +147,14 @@ functions -> bus "Publishes validated work items to" "AMQP" "Asynchronous"
                 deploymentNode "Managed Data Integration" {
                     description "Data movement service."
                     technology "Azure Data Factory"
+                    tags "Microsoft Azure - Data Factories"
                     dataFactoryInstance = containerInstance dataFactory {
                     }
                 }
                 deploymentNode "Monitoring Workspace" {
                     description "Central integration monitoring."
                     technology "Azure Monitor"
+                    tags "Microsoft Azure - Monitor"
                     insightsInstance = containerInstance insights {
                     }
                 }
@@ -154,6 +163,7 @@ functions -> bus "Publishes validated work items to" "AMQP" "Asynchronous"
     }
 
     views {
+        themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
         systemLandscape "Landscape" "Enterprise systems connected by Azure Integration Services" {
             include *
             autoLayout lr 350 300
@@ -190,47 +200,6 @@ functions -> bus "Publishes validated work items to" "AMQP" "Asynchronous"
         }
 
         styles {
-            element "Element" {
-                color #ffffff
-                fontSize 22
-            }
-            element "Person" {
-                shape person
-                background #08427b
-            }
-            element "Software System" {
-                background #1168bd
-            }
-            element "Container" {
-                background #438dd5
-            }
-            element "Database" {
-                shape cylinder
-                background #2e73b8
-            }
-            element "Queue" {
-                shape pipe
-                background #6b5b95
-            }
-            element "Azure" {
-                background #0078d4
-                stroke #005a9e
-            }
-            element "External" {
-                background #666666
-            }
-            element "Security" {
-                background #8b1a1a
-            }
-            element "Observability" {
-                background #5c2d91
-            }
-            element "Data" {
-                background #00796b
-            }
-            element "Edge" {
-                background #ca5010
-            }
             relationship "Relationship" {
                 color #707070
                 thickness 2

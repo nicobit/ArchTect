@@ -43,25 +43,25 @@ workspace "Azure Basic Web Application" "Structurizr interpretation of the Azure
       appInsights = container "Application Telemetry" {
         description "Collects traces, requests, dependencies, and exceptions."
         technology "Application Insights"
-        tags "Azure" "Observability" "Microsoft Azure - Metrics"
+        tags "Azure" "Observability" "Microsoft Azure - Application Insights"
       }
       web -> database "Reads from and writes to" "TDS/TLS"
       web -> keyVault "Retrieves secrets and certificates from" "HTTPS"
       web -> appInsights "Emits application telemetry to" "HTTPS"
     }
     production = deploymentEnvironment "Production" {
-      microsoft_azure = deploymentNode "Microsoft Azure" "Azure cloud platform." "Azure" {
-        primary_region = deploymentNode "Primary Region" "Single Azure region." "Azure Region" {
-          app_service_plan = deploymentNode "App Service Plan" "Managed compute plan." "Azure App Service" {
+      microsoft_azure = deploymentNode "Microsoft Azure" "Azure cloud platform." "Azure" "Microsoft Azure - Subscriptions" {
+        primary_region = deploymentNode "Primary Region" "Single Azure region." "Azure Region" "Microsoft Azure - Region Management" {
+          app_service_plan = deploymentNode "App Service Plan" "Managed compute plan." "Azure App Service" "Microsoft Azure - App Service Plans" {
             webInstance = containerInstance web
           }
-          azure_sql_logical_server = deploymentNode "Azure SQL Logical Server" "Managed relational database service." "Azure SQL" {
+          azure_sql_logical_server = deploymentNode "Azure SQL Logical Server" "Managed relational database service." "Azure SQL" "Microsoft Azure - SQL Server" {
             databaseInstance = containerInstance database
           }
-          key_vault = deploymentNode "Key Vault" "Managed secrets service." "Azure Key Vault" {
+          key_vault = deploymentNode "Key Vault" "Managed secrets service." "Azure Key Vault" "Microsoft Azure - Key Vaults" {
             keyVaultInstance = containerInstance keyVault
           }
-          application_insights_resource = deploymentNode "Application Insights Resource" "Application performance monitoring." "Application Insights" {
+          application_insights_resource = deploymentNode "Application Insights Resource" "Application performance monitoring." "Application Insights" "Microsoft Azure - Application Insights" {
             appInsightsInstance = containerInstance appInsights
           }
         }
@@ -76,7 +76,7 @@ workspace "Azure Basic Web Application" "Structurizr interpretation of the Azure
   }
 
   views {
-    themes "https://static.structurizr.com/themes/microsoft-azure-2023.01.24/theme.json"
+    themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
     systemLandscape "Landscape" "Azure basic web application landscape" {
       include *
       autoLayout lr

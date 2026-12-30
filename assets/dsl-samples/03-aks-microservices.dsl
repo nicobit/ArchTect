@@ -10,7 +10,7 @@ workspace "Azure AKS Microservices" "Microservices application deployed to Azure
     }
     entra = softwareSystem "Microsoft Entra ID" {
       description "Provides identities for users and workloads."
-      tags "Azure" "Security" "Microsoft Azure - Identity Governance"
+      tags "Azure" "Security" "Microsoft Azure - Azure Active Directory"
     }
     acr = softwareSystem "Azure Container Registry" {
       description "Stores signed application container images."
@@ -108,41 +108,41 @@ workspace "Azure AKS Microservices" "Microservices application deployed to Azure
       notification -> telemetry "Emits telemetry to"
     }
     production = deploymentEnvironment "Production" {
-      azure_primary_region = deploymentNode "Azure Primary Region" "Primary production region." "Azure Region" {
-        hub_virtual_network = deploymentNode "Hub Virtual Network" "Shared connectivity and security services." "Azure Virtual Network" {
-          azure_firewall_subnet = deploymentNode "Azure Firewall Subnet" "Central egress and inspection." "Azure Subnet" {
-            azure_firewall = infrastructureNode "Azure Firewall" "Controls ingress and egress." "Azure Firewall" {
+      azure_primary_region = deploymentNode "Azure Primary Region" "Primary production region." "Azure Region" "Microsoft Azure - Region Management" {
+        hub_virtual_network = deploymentNode "Hub Virtual Network" "Shared connectivity and security services." "Azure Virtual Network" "Microsoft Azure - Virtual Networks" {
+          azure_firewall_subnet = deploymentNode "Azure Firewall Subnet" "Central egress and inspection." "Azure Subnet" "Microsoft Azure - Subnet" {
+            azure_firewall = infrastructureNode "Azure Firewall" "Controls ingress and egress." "Azure Firewall" "Microsoft Azure - Firewalls" {
             }
           }
         }
-        aks_spoke_virtual_network = deploymentNode "AKS Spoke Virtual Network" "Workload network." "Azure Virtual Network" {
-          application_gateway_subnet = deploymentNode "Application Gateway Subnet" "Ingress subnet." "Azure Subnet" {
-            application_gateway_waf = deploymentNode "Application Gateway WAF" "Regional ingress." "Application Gateway" {
+        aks_spoke_virtual_network = deploymentNode "AKS Spoke Virtual Network" "Workload network." "Azure Virtual Network" "Microsoft Azure - Virtual Networks" {
+          application_gateway_subnet = deploymentNode "Application Gateway Subnet" "Ingress subnet." "Azure Subnet" "Microsoft Azure - Subnet" {
+            application_gateway_waf = deploymentNode "Application Gateway WAF" "Regional ingress." "Application Gateway" "Microsoft Azure - Application Gateways" {
               gatewayInstance = containerInstance gateway
             }
           }
-          aks_node_subnet = deploymentNode "AKS Node Subnet" "Private AKS nodes." "Azure Subnet" {
-            aks_cluster = deploymentNode "AKS Cluster" "Private Kubernetes cluster." "Azure Kubernetes Service" {
+          aks_node_subnet = deploymentNode "AKS Node Subnet" "Private AKS nodes." "Azure Subnet" "Microsoft Azure - Subnet" {
+            aks_cluster = deploymentNode "AKS Cluster" "Private Kubernetes cluster." "Azure Kubernetes Service" "Microsoft Azure - Kubernetes Services" {
               system_node_pool = deploymentNode "System Node Pool" "Hosts cluster system pods." "Kubernetes node pool" {
               }
               user_node_pool = deploymentNode "User Node Pool" "Hosts application workloads." "Kubernetes node pool" {
-                deliveryInstance = containerInstance delivery droneInstance
-                containerInstance drone packageInstance
-                containerInstance package notificationInstance
-                containerInstance notification
+                deliveryInstance = containerInstance delivery
+                droneInstance = containerInstance drone
+                packageInstance = containerInstance package
+                notificationInstance = containerInstance notification
               }
             }
           }
-          private_endpoint_subnet = deploymentNode "Private Endpoint Subnet" "Private access to managed dependencies." "Azure Subnet" {
-            deliveryDbInstance = containerInstance deliveryDb droneDbInstance
-            containerInstance droneDb packageDbInstance
-            containerInstance packageDb busInstance
-            containerInstance bus kvInstance
-            containerInstance kv acrInstance
-            softwareSystemInstance acr
+          private_endpoint_subnet = deploymentNode "Private Endpoint Subnet" "Private access to managed dependencies." "Azure Subnet" "Microsoft Azure - Subnet" {
+            deliveryDbInstance = containerInstance deliveryDb
+            droneDbInstance = containerInstance droneDb
+            packageDbInstance = containerInstance packageDb
+            busInstance = containerInstance bus
+            kvInstance = containerInstance kv
+            acrInstance = softwareSystemInstance acr
           }
         }
-        monitoring_services = deploymentNode "Monitoring Services" "Managed monitoring plane." "Azure Monitor" {
+        monitoring_services = deploymentNode "Monitoring Services" "Managed monitoring plane." "Azure Monitor" "Microsoft Azure - Monitor" {
           telemetryInstance = containerInstance telemetry
         }
       }
@@ -160,7 +160,7 @@ workspace "Azure AKS Microservices" "Microservices application deployed to Azure
   }
 
   views {
-    themes "https://static.structurizr.com/themes/microsoft-azure-2023.01.24/theme.json"
+    themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
     systemLandscape "Landscape" "AKS microservices ecosystem" {
       include *
       autoLayout lr

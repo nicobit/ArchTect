@@ -17,60 +17,61 @@ workspace "Azure Serverless Event-Driven Platform" "Serverless publish-subscribe
         }
         monitor = softwareSystem "Azure Monitor" {
             description "Central observability and alerting."
-            tags "Azure,Observability"
+            tags "Azure,Observability,Microsoft Azure - Monitor"
         }
 
         system = softwareSystem "Serverless Event Processing Platform" {
             description "Processes events and commands with managed messaging and Azure Functions."
+            tags "Azure,Microsoft Azure - Function Apps"
             ingestion = container "Event Ingestion API" {
                 description "Validates producers and accepts incoming events."
                 technology "Azure Functions HTTP trigger"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Function Apps"
             }
             eventGrid = container "Event Router" {
                 description "Routes discrete events to interested subscribers."
                 technology "Azure Event Grid"
-                tags "Azure,Queue"
+                tags "Azure,Queue,Microsoft Azure - Event Grid Topics"
             }
             serviceBus = container "Command and Work Queue" {
                 description "Provides reliable queues, topics, retries, and dead-lettering."
                 technology "Azure Service Bus"
-                tags "Azure,Queue"
+                tags "Azure,Queue,Microsoft Azure - Azure Service Bus"
             }
             processor = container "Event Processor" {
                 description "Transforms and enriches incoming events."
                 technology "Azure Functions"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Function Apps"
             }
             commandWorker = container "Command Worker" {
                 description "Executes durable business commands."
                 technology "Azure Functions"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Function Apps"
             }
             notifier = container "Notification Handler" {
                 description "Creates user notifications."
                 technology "Azure Functions"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Function Apps"
             }
             replay = container "Dead-Letter and Replay Worker" {
                 description "Inspects, repairs, and replays failed messages."
                 technology "Azure Functions / Durable Functions"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Function Apps"
             }
             state = container "Processing State" {
                 description "Stores idempotency keys and processing state."
                 technology "Azure Cosmos DB"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Azure Cosmos DB"
             }
             payloads = container "Event Payload Store" {
                 description "Stores large payloads referenced through claim checks."
                 technology "Azure Blob Storage"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Storage Accounts"
             }
             telemetry = container "Serverless Telemetry" {
                 description "Collects traces, logs, metrics, and failures."
                 technology "Application Insights"
-                tags "Azure,Observability"
+                tags "Azure,Observability,Microsoft Azure - Application Insights"
             }
         }
 
@@ -87,7 +88,7 @@ workspace "Azure Serverless Event-Driven Platform" "Serverless publish-subscribe
         eventGrid -> notifier "Triggers notifications" "Event Grid delivery" "Asynchronous"
         notifier -> subscriber "Sends operational notifications to" "Email/SMS/Push"
         serviceBus -> replay "Makes dead-lettered messages available to" "AMQP" "Asynchronous"
-replay -> payloads "Loads original claim-check payloads from" "HTTPS"
+        replay -> payloads "Loads original claim-check payloads from" "HTTPS"
         replay -> serviceBus "Replays repaired messages to" "AMQP" "Asynchronous"
         ingestion -> telemetry "Emits telemetry to"
         processor -> telemetry "Emits telemetry to"
@@ -100,9 +101,11 @@ replay -> payloads "Loads original claim-check payloads from" "HTTPS"
             deploymentNode "Azure Primary Region" {
                 description "Production serverless region."
                 technology "Azure Region"
+                tags "Microsoft Azure - Region Management"
                 deploymentNode "Functions Premium Plan" {
                     description "Network-integrated serverless compute."
                     technology "Azure Functions"
+                    tags "Microsoft Azure - Function Apps"
                     ingestionInstance = containerInstance ingestion {
                     }
                     processorInstance = containerInstance processor {
@@ -117,6 +120,7 @@ replay -> payloads "Loads original claim-check payloads from" "HTTPS"
                 deploymentNode "Messaging Services" {
                     description "Managed eventing and messaging."
                     technology "Azure Messaging"
+                    tags "Microsoft Azure - Azure Service Bus"
                     eventGridInstance = containerInstance eventGrid {
                     }
                     serviceBusInstance = containerInstance serviceBus {
@@ -125,6 +129,7 @@ replay -> payloads "Loads original claim-check payloads from" "HTTPS"
                 deploymentNode "State and Payload Services" {
                     description "Managed persistence."
                     technology "Azure Data Services"
+                    tags "Microsoft Azure - Storage Accounts"
                     stateInstance = containerInstance state {
                     }
                     payloadsInstance = containerInstance payloads {
@@ -133,6 +138,7 @@ replay -> payloads "Loads original claim-check payloads from" "HTTPS"
                 deploymentNode "Application Monitoring" {
                     description "Serverless telemetry."
                     technology "Application Insights"
+                    tags "Microsoft Azure - Application Insights"
                     telemetryInstance = containerInstance telemetry {
                     }
                 }
@@ -141,6 +147,7 @@ replay -> payloads "Loads original claim-check payloads from" "HTTPS"
     }
 
     views {
+        themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
         systemLandscape "Landscape" "Producers, subscribers, and downstream systems" {
             include *
             autoLayout lr 350 300
@@ -180,47 +187,6 @@ replay -> payloads "Loads original claim-check payloads from" "HTTPS"
         }
 
         styles {
-            element "Element" {
-                color #ffffff
-                fontSize 22
-            }
-            element "Person" {
-                shape person
-                background #08427b
-            }
-            element "Software System" {
-                background #1168bd
-            }
-            element "Container" {
-                background #438dd5
-            }
-            element "Database" {
-                shape cylinder
-                background #2e73b8
-            }
-            element "Queue" {
-                shape pipe
-                background #6b5b95
-            }
-            element "Azure" {
-                background #0078d4
-                stroke #005a9e
-            }
-            element "External" {
-                background #666666
-            }
-            element "Security" {
-                background #8b1a1a
-            }
-            element "Observability" {
-                background #5c2d91
-            }
-            element "Data" {
-                background #00796b
-            }
-            element "Edge" {
-                background #ca5010
-            }
             relationship "Relationship" {
                 color #707070
                 thickness 2
