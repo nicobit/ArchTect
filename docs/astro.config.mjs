@@ -1,13 +1,20 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import previewBase from './scripts/preview-base.mjs';
+
+// Set by the feature preview workflow, e.g. /previews/my-feature/. Unset for the live site.
+const base = process.env.DOCS_BASE;
 
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://archstudio.io',
+	base,
 	integrations: [
 		starlight({
 			title: 'ArchTect Docs',
+			// Keeps search engines away from previews.
+			head: base ? [{ tag: 'meta', attrs: { name: 'robots', content: 'noindex, nofollow' } }] : [],
 			description: 'Documentation for ArchTect — the visual, AI-assisted Structurizr DSL editor',
 			logo: {
 				light: './src/assets/archtect_logo_horizontal.svg',
@@ -102,5 +109,6 @@ export default defineConfig({
 				},
 			],
 		}),
+		...(base ? [previewBase(base)] : []),
 	],
 });
