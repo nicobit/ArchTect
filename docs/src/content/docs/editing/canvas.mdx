@@ -1,116 +1,133 @@
 ---
 title: Canvas
-description: Canvas navigation, selection, and keyboard shortcuts.
+description: Selecting, moving, adding and connecting elements on the diagram.
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 
-The canvas is the central diagram surface in ArchTect. It displays the currently active view and provides interactive editing capabilities.
+The canvas is where you work on the current view. This page lists what you can do there.
 
-![Canvas showing a populated diagram with the toolbar visible at the top](/images/screenshots/portal-guide/full-window-three-panel.png)
+![Canvas showing a populated diagram](/images/screenshots/portal-guide/full-window-three-panel.png)
 
-## Navigation
+## Tools
+
+The toolbar on the left of the canvas has two tools. Select the tool button to switch between them.
+
+| Tool | Key | What it does |
+|---|---|---|
+| **Select** | `V` | Edit the diagram: select, move, add and connect |
+| **Hand** | `H` | Look around without changing anything. Relationships are animated and the editing buttons are hidden |
+
+## Move around
 
 | Action | How |
 |---|---|
-| **Pan** | Hold `Space` and drag, or use the middle mouse button |
-| **Zoom in** | Scroll wheel up, or `Ctrl/Cmd` + `+` |
-| **Zoom out** | Scroll wheel down, or `Ctrl/Cmd` + `-` |
-| **Fit to view** | `Ctrl+0` or the toolbar Fit button |
-| **Zoom to 100%** | `Ctrl+1` |
+| **Pan** | Hold `Space` and drag, or drag with the middle mouse button. Your selection is kept |
+| **Zoom** | Scroll wheel, `Ctrl` `+` / `Ctrl` `-`, or the buttons at the bottom right |
+| **Zoom to 100%** | `Ctrl+0`, or select the percentage |
+| **Fit to view** | `Ctrl+Shift+H` or the **Fit view** button |
+| **Minimap** | **Show minimap** button at the bottom right |
+| **Semantic zoom** | The eye button shows less detail when you zoom out |
 
-## Selection
+## Select
 
 | Action | How |
 |---|---|
-| **Select element** | Click on a node or relationship |
-| **Multi-select** | `Shift+click` additional elements |
-| **Select all** | `Ctrl+A` |
-| **Deselect all** | Press `Esc` or click empty space |
+| **One element or relationship** | Click it |
+| **Add or remove one** | `Shift+click` or `Ctrl+click` |
+| **Several in an area** | `Shift` or `Ctrl` and drag on the empty canvas |
+| **Everything** | `Ctrl+A` |
+| **Nothing** | `Esc` or click the empty canvas |
 
-When an element is selected:
+A selected element gets a floating toolbar: delete, colour, shape, icon, add a child element, zoom to selection and edit.
 
-- Selection handles appear around the element.
-- The **Inspector** opens on the right with the element's properties.
-- The element is highlighted on the canvas.
+## Add elements
 
-## Editing on the canvas
+Open the list of elements in any of these ways, then pick one:
 
-### Moving elements
+- Select **+** in the canvas toolbar.
+- Double-click the empty canvas, or press `A` with nothing selected.
+- Right-click the empty canvas and choose **Add element…**.
 
-Drag elements to reposition them on the canvas:
+Type to search. The search also finds shapes and icons from the workspace's themes. You can drag a row from the list onto the canvas, or onto an element to put the new one inside it.
 
-1. Click an element to select it.
-2. Drag to the desired position.
-3. Alignment guides appear when the element aligns with others.
-4. Release to drop.
+With auto layout off, the new element is placed where you asked for it.
 
-You can also **nudge** selected elements with the arrow keys (hold `Shift` for larger increments).
+### Add a child element
 
-### Creating relationships
+Select an element and choose **Add child element** in its floating toolbar. A software system gets a container, a container gets a component, and a component gets a code element. If the element isn't the one the view is about, it opens in place so that you see what you added.
 
-1. Drag from one element to another to create a relationship.
-2. Edit the relationship's properties in the Inspector.
+## Open an element
 
-### Deleting elements
+| Button on the card | What it does |
+|---|---|
+| **+** | Opens the element in place and shows what is inside it. **−** closes it |
+| **Drill down** | Goes to the view of the next level |
 
-- Select an element or relationship and press `Delete` or `Backspace`.
-- Or right-click → **Delete**.
-- Use `Ctrl+Z` to undo within the current session.
+Opening in place lasts for your session. It doesn't change your file.
+
+## Rename and describe
+
+- **Name:** double-click the element, or select it and press `F2` or `Enter`. You can also just start typing.
+- **Description:** double-click below the name. `Tab` moves from the name to the description, and `Shift+Tab` goes back.
+- `Enter` saves, `Shift+Enter` starts a new line, `Esc` cancels.
+
+## Move and resize
+
+| Action | How |
+|---|---|
+| **Move** | Drag. In manual layout, a dashed red line shows when the element lines up with another one, and it snaps to it |
+| **Move in a straight line** | Hold `Shift` while dragging |
+| **Nudge** | Arrow keys. Hold `Shift` to move one grid step |
+| **Copy by dragging** | Hold `Ctrl` (`Cmd`) while dragging |
+| **Cancel a drag** | `Esc` before you release |
+| **Resize** | Drag a corner handle. Hold `Shift` first to keep the proportions |
+
+## Copy, paste and delete
+
+| Action | Shortcut |
+|---|---|
+| Cut, copy, paste | `Ctrl+X`, `Ctrl+C`, `Ctrl+V` |
+| Duplicate | `Ctrl+D` |
+| Delete | `Delete` or `Backspace` |
+| Undo, redo | `Ctrl+Z`, `Ctrl+Y` |
+
+Paste creates **new** elements in the model, with the relationships among them, as one undo step. It works within the same view. Deleting a selection is also one undo step.
+
+## Relationships
+
+- **Create:** drag from a handle of one element to another element.
+- **Label:** double-click the relationship or its label.
+- **Bend:** select it, then drag the handle in the middle of a segment. Double-click a bend to remove it.
+- **Rules:** an element can't be connected to its own parent or child, and the same relationship can't be added twice to a view (dynamic views allow repeated steps).
+
+### Connection points
+
+With auto layout off, the **Connection points** button in the canvas toolbar offers two modes:
+
+| Mode | Behaviour |
+|---|---|
+| **Automatic** | ArchTect chooses where each relationship meets an element |
+| **Fixed** | Relationships connect to fixed points on each side. Select a relationship and drag one of its ends to another point, or to another element |
+
+## Right-click menus
+
+| Right-click on | Menu |
+|---|---|
+| Element | Rename, Properties, Cut, Copy, Paste, Duplicate, Delete, and grouping commands |
+| Relationship | Line style and Delete |
+| Empty canvas | Paste, Select all, Add element |
 
 ## Layout
 
-ArchTect supports multiple layout engines. The layout engine is set per view and saved in the DSL properties.
+The layout engine, direction, routing and spacing have their own buttons in the canvas toolbar. See [View Settings](/editing/view-settings).
 
-### Auto layout
-The layout engine positions elements automatically. The layout is **deterministic** — the same model always produces the same diagram.
-
-Available layout engines:
-
-| Engine | Description |
-|---|---|
-| **Default** | Built-in default layout |
-| **Graphviz** | Classic graph layout — good for dense, interconnected graphs |
-| **Dagre** | Directed acyclic graph layout — good for tree-like structures |
-| **ELK** | Eclipse Layout Kernel — hierarchical, layered layouts |
-
-Auto-layout directions:
-
-- Top to bottom (default)
-- Left to right
-- Bottom to top
-- Right to left
-
-<Aside type="note">
-**Per-view layout engine**
-
-Each view can use a different layout engine. The choice is saved in the view's `properties` block in the DSL (e.g., `layoutEngine graphviz`). Select the engine in the Inspector when a view is selected.
+<Aside type="tip">
+The gear at the bottom of the canvas toolbar chooses which buttons it shows.
 </Aside>
-
-## Keyboard shortcuts
-
-| Shortcut | Action |
-|---|---|
-| `Space` + drag | Pan |
-| `Ctrl+0` | Fit to view |
-| `Ctrl+1` | Zoom to 100% |
-| `Ctrl+Z` | Undo |
-| `Ctrl+Shift+Z` / `Ctrl+Y` | Redo |
-| `Ctrl+C` / `Ctrl+X` / `Ctrl+V` | Copy / Cut / Paste |
-| `Ctrl+D` | Duplicate |
-| `Ctrl+A` | Select all |
-| `Delete` / `Backspace` | Delete selected |
-| `Esc` | Deselect all |
-| `Shift+click` | Add to selection |
-| Arrow keys | Nudge selected elements |
-| `Shift` + Arrow keys | Nudge (large increment) |
-| `Ctrl+G` | Group |
-| `Ctrl+Shift+G` | Ungroup |
-| `[` / `]` | Send back / Bring front |
-| `Ctrl+[` / `Ctrl+]` | Send to back / Bring to front |
 
 ## See also
 
-- [Inspector](/editing/inspector) — Editing properties for selected elements
-- [View Settings](/editing/view-settings) — Configuring layout options
-- [Canvas & DSL Editor (Portal Guide)](/portal-guide/canvas-and-dsl) — Step-by-step editing workflows
+- [Keyboard Shortcuts](/portal-guide/keyboard-shortcuts)
+- [Inspector](/editing/inspector): editing properties of the selection
+- [Manual Layout](/editing/manual-layout): positions and how they are saved

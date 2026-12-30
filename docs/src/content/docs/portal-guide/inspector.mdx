@@ -9,7 +9,9 @@ import { Aside } from '@astrojs/starlight/components';
 A CALM node or connection has CALM fields, such as node type, protocol, interfaces and controls. See [Editing a CALM architecture](/calm/editing/).
 :::
 
-The Inspector is the right-side panel that shows and lets you edit properties for whatever is currently selected — an element, a relationship, or the view itself when nothing is selected.
+The Inspector is the right-side panel that shows and lets you edit properties for whatever is selected: an element, a relationship, or the view itself when nothing is selected.
+
+It starts closed. Open it with the button at the top right of the toolbar, or right-click an element and choose **Properties**. To change a value, select the **pencil** button, edit, and save.
 
 ![Inspector showing properties for a selected software system element](/images/screenshots/portal-guide/inspector-element-selected.png)
 
@@ -33,16 +35,16 @@ Click empty canvas space to deselect all elements — the Inspector switches to 
 |---|---|
 | **Properties** | Name, Identifier, Type, Description, Scope/root element, Source (Auto-generated or Defined in DSL) |
 | **Content** | Include/exclude rules for what appears in this view |
-| **Layout** | Auto-layout direction and the layout engine (Default, Graphviz, Dagre, ELK) |
+| **Layout** | Auto-layout direction and the layout engine (see [View Settings](/editing/view-settings)) |
 | **Appearance** | Applied themes and visual settings for the view |
 
 Views tagged `Auto-generated` in the Source section exist only in the running app; use **Add to DSL** to make them explicit and durable in your `.dsl` file. Views tagged `Defined in DSL` already have a corresponding block in your source and offer **Remove from DSL** instead.
 
 ## Editing workflow
 
-1. Select an element, relationship, or view on the canvas (or click a view in the [Views panel](/portal-guide/views-panel)).
-2. Edit the fields in the Inspector.
-3. Most edits apply immediately; broader changes (like pasted DSL) need `Ctrl+S` — see [Canvas & DSL Editor](/portal-guide/canvas-and-dsl).
+1. Select an element or relationship, or nothing to edit the view.
+2. Open the Inspector and select the **pencil** button.
+3. Edit the fields and save, or cancel to discard.
 
 Changes made in the Inspector serialize back to the DSL automatically.
 

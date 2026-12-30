@@ -1,35 +1,40 @@
 ---
-title: Left Rail
-description: The icon strip that switches between ArchTect's side panels.
+title: Side Bar & Toolbars
+description: Where to find things around the canvas.
 ---
 
 import { Aside } from '@astrojs/starlight/components';
 
 :::note[CALM projects]
-CALM projects add the **Node Types**, **Document**, **Flows**, **Options**, **Compliance** and **Changes** panels, and show **CALM JSON** in place of the DSL editor. See [FINOS CALM](/calm/).
+CALM projects have more panels and show **CALM JSON** in place of the DSL editor. See [FINOS CALM](/calm/).
 :::
 
-The narrow icon strip on the far left switches which panel is shown alongside the canvas. Only one panel is open at a time — clicking the active icon again collapses the panel.
+## Side bar
 
-| Icon | Panel | What it shows |
-|---|---|---|
-| Explorer | [Explorer](/portal-guide/explorer) | Model elements grouped by DSL `group { }` blocks |
-| Views | [Views Panel](/portal-guide/views-panel) | Workspace structure and view list |
-| Search | [Search](/portal-guide/search) | Find elements, relationships, and views |
-| Palette | [Palette](/portal-guide/palette) | Drag-and-drop element creation and icon libraries |
-| DSL | Canvas & DSL Editor | Opens the DSL editor in a side panel |
-| Plugins | [Plugins](/plugins) | Installed plugin list |
+The strip on the far left opens one panel at a time.
+
+| Item | What it shows |
+|---|---|
+| **Explorer** | [Model elements](/portal-guide/explorer) |
+| **Views** | [Views of the workspace](/portal-guide/views-panel) |
+| **Palette** | [Elements to drag onto the canvas](/portal-guide/palette) |
+| **Search** | [Find elements, relationships and views](/portal-guide/search) |
+| **Editor** | [The DSL source](/portal-guide/canvas-and-dsl) |
+
+## Top toolbar
+
+From left to right: hide the side bar, the name of the architecture, the view finder and breadcrumbs, undo and redo, view appearance (theme, shape pack and icon set), show source, light or dark canvas, **Export**, settings, and the Inspector.
+
+## Canvas toolbar
+
+The vertical toolbar on the canvas holds **+**, the Select or Hand tool, auto layout, layout direction, edge routing, layout engine, spacing, connection points (manual layout only), themes, node styles and icon libraries. Its gear chooses which of these are shown.
+
+**Themes**, **Node styles** and **Icon libraries** can apply to the whole workspace or only to the current view.
+
+## Zoom controls
+
+At the bottom right: zoom out, zoom level, zoom in, fit view, semantic zoom and minimap.
 
 <Aside type="tip">
-**Collapsing for more canvas space**
-
-Click the highlighted rail icon again to collapse the left panel entirely — useful when reviewing a diagram and you don't need the panel open.
+To give the diagram more room, close the panel, hide the side bar, or switch to the Hand tool.
 </Aside>
-
-## See also
-
-- [Explorer](/portal-guide/explorer)
-- [Views Panel](/portal-guide/views-panel)
-- [Search](/portal-guide/search)
-- [Palette](/portal-guide/palette)
-- [Plugins](/plugins)

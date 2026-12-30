@@ -777,6 +777,10 @@ h2.center {
 	background: var(--sl-color-gray-6);
 }
 
+/* The home screenshot follows the page theme. */
+:root[data-theme='light'] .mockup-preview img.on-dark,
+:root:not([data-theme='light']) .mockup-preview img.on-light { display: none; }
+
 /* Home page background: one faint square grid, without the dots or glow. */
 :root { --landing-grid: rgba(148, 163, 184, 0.075); }
 :root[data-theme='light'] { --landing-grid: rgba(71, 85, 105, 0.09); }

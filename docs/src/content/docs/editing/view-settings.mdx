@@ -17,16 +17,14 @@ ArchTect supports multiple layout engines. Each view can use a different engine,
 
 | Engine | Description | Best for |
 |---|---|---|
-| **Default** | The built-in default layout | General use |
-| **Graphviz** | Classic graph layout engine | Dense, interconnected graphs |
+| **App default** | What ArchTect uses when the view doesn't choose one | General use |
+| **Graphviz** | Classic graph layout | Dense, connected graphs |
+| **ELK** | Eclipse Layout Kernel, layered layouts | Diagrams with many layers |
 | **Dagre** | Directed acyclic graph layout | Tree-like structures |
-| **ELK** | Eclipse Layout Kernel — hierarchical, layered layouts | Complex diagrams with many layers |
+| **C4 Dagre** | Dagre arranged for C4 diagrams | C4 views |
+| **TALA** | Listed with the other engines when enabled | |
 
-To change the layout engine:
-
-1. Click the canvas background to show view-level settings in the Inspector.
-2. Select the desired engine from the **Layout Engine** dropdown.
-3. The view re-renders with the new engine.
+To change the layout engine, use the **Layout engine** button in the canvas toolbar and choose whether it applies to the workspace or the current view. You can also set it in the Inspector with nothing selected.
 
 <Aside type="note">
 **Saved in DSL**

@@ -24,11 +24,9 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-extension.ps
 ```bash
 cd frontend
 npm ci
-npm run build
 cd ../extension
-rm -rf media/*
-cp -r ../frontend/dist/* media/
-npm run compile
+npm ci
+npm run compile   # builds the webview into extension/media, then the extension
 ```
 
 After rebuilding, press `F5` to restart the Extension Development Host.

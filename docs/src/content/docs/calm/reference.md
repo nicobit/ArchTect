@@ -35,7 +35,6 @@ FINOS command line tool.
 | Parent and child | A connection between a node and its own parent or child is not drawn |
 | Overlapping labels | Connections between the same two nodes share a line, so labels can overprint |
 | Deployment | A third-level component cannot be deployed on its own |
-| Interfaces | A connection's interfaces can only be chosen in the JSON |
 | Renaming an interface | Connections that use it are not updated; the broken reference is reported |
 | Flows | Steps with the same number are not shown as parallel |
 | Other files | Renaming a unique ID does not update references from other files |

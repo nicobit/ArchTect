@@ -37,7 +37,7 @@ relationships, flows, options and interface lists are updated together.
 ## Interfaces
 
 A node's interfaces (URL, host and port, and the other CALM interface kinds) are edited as a
-table. Choosing which interfaces a connection uses is not available yet; edit the JSON.
+table. On a connection, the Inspector lets you choose the **Source interfaces** and **Destination interfaces** it uses.
 
 ## Deployment
 

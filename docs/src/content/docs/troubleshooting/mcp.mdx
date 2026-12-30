@@ -12,8 +12,8 @@ Run `ArchTect: MCP Show Status` from the Command Palette to see whether the embe
 | Symptom | Likely cause | Fix |
 |---|---|---|
 | `@archtect` doesn't respond or errors | MCP server disabled or not running | Run `ArchTect: MCP Toggle Server`, then retry |
-| Claude Code can't see ArchTect tools | Client not configured | Run `ArchTect: MCP Configure Claude Code` |
-| Another MCP client can't connect | Client not configured, or port conflict | Run `ArchTect: MCP Configure Client`; check `archtect.mcp.port` isn't in use by something else |
+| Claude Code can't see ArchTect tools | Client not configured | Switch the MCP server on, run `ArchTect: MCP Configure AI Tools` and choose Claude Code |
+| Another MCP client can't connect | Client not configured, or port conflict | Run `ArchTect: MCP Configure AI Tools`; check `archtect.mcp.port` isn't in use by something else |
 | SSE transport fails in extension host | `stdio` requested but unsupported in this mode | The extension automatically falls back to SSE on localhost — confirm `archtect.mcp.transport` and `archtect.mcp.port` settings |
 
 ## Settings reference

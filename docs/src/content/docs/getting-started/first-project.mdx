@@ -52,30 +52,28 @@ You can also right-click the file in the Explorer and choose **ArchTect: Open wi
 **Browser app:**
 
 1. Open the ArchTect web app.
-2. Open or upload your `workspace.dsl` file.
+2. Select **New project**, then **Open a file instead…**, and pick your `workspace.dsl`.
 
 ## 3. Explore the diagram
 
-Once the file is loaded, open the left rail's **Views** panel and click **SystemContext** to open the view you defined:
+Once the file is loaded, open the **Views** panel in the side bar and click **SystemContext** to open the view you defined:
 
 ![Context view showing User connected to My System via a "Uses" relationship](/images/screenshots/getting-started/first-project-diagram.png)
 
 - The **canvas** shows your system context diagram with the User and My System elements.
-- Click on an element to see its properties in the **Inspector**.
+- Click an element to select it, and open the **Inspector** (top right) to see its properties.
 - The Views panel lists both your authored view and views ArchTect auto-generates (tagged `AUTO`) alongside it.
 
 ![Inspector showing the System Context view's properties, including "Defined in DSL" origin](/images/screenshots/getting-started/first-project-inspector.png)
 
 ## 4. Add an element visually
 
-Try adding a new element using drag-and-drop:
+1. Select **+** in the canvas toolbar, or double-click the empty canvas.
+2. Choose **Software System**.
+3. Type its name and press `Enter`.
+4. Drag from a handle of one element to another to create a relationship.
 
-1. Use the element palette or toolbar to add a new **Software System** to the canvas.
-2. Drag it into position.
-3. Create a relationship by dragging from one element to another.
-4. Edit the name and description in the **Inspector**.
-
-The DSL updates automatically to reflect your visual changes — this is the bidirectional sync in action.
+The DSL updates to match what you did.
 
 <Aside type="tip">
 **DSL editing works too**
@@ -94,7 +92,7 @@ The canvas updates to show the new element and relationship.
 
 ## 5. Your changes are saved
 
-Changes you make on the canvas or in the DSL editor are synced to the underlying `.dsl` file automatically. In VS Code, the file tab may show as modified — use `Ctrl+S` / `Cmd+S` to flush it to disk.
+Changes you make on the canvas or in the DSL editor are written to the DSL automatically. In VS Code, the file tab may show as modified — use `Ctrl+S` / `Cmd+S` to flush it to disk.
 
 <Aside type="tip">
 **Next level**

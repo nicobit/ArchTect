@@ -13,7 +13,7 @@ import { Aside, Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 
 ## Everything in the editor, in one place
 
-This guide covers the full ArchTect interface — panels, canvas, Inspector, AI chat, and every workflow that ties them together.
+This guide covers the full ArchTect interface — panels, canvas, Inspector, and every workflow that ties them together.
 
 <CardGrid>
   <LinkCard title="Start with the canvas" href="/portal-guide/canvas-and-dsl" />
@@ -27,21 +27,21 @@ This guide covers the full ArchTect interface — panels, canvas, Inspector, AI 
 - Export or generate documentation
 </Card>
 
-![ArchTect full-window view: left rail and panel, canvas, and Inspector](/images/screenshots/portal-guide/full-window-three-panel.png)
+![ArchTect full-window view: side bar and panel, canvas, and Inspector](/images/screenshots/portal-guide/full-window-three-panel.png)
 
 ## Interface areas
 
 | Area | What it covers |
 |---|---|
 | [Top Bar & Menus](/portal-guide/top-bar) | File, Edit, View, Architecture, Help menus and quick actions (hidden in wide browser windows) |
-| [Left Rail](/portal-guide/left-rail) | The icon strip that switches between panels |
+| [Side Bar & Toolbars](/portal-guide/left-rail) | Where to find things around the canvas |
 | [Explorer](/portal-guide/explorer) | Browsing model elements grouped by DSL groups |
 | [Views Panel](/portal-guide/views-panel) | Structure and Views tabs for navigating your workspace |
 | [Search](/portal-guide/search) | Finding elements, relationships, and views |
 | [Palette](/portal-guide/palette) | Drag-and-drop element creation and icon libraries |
 | [Canvas & DSL Editor](/portal-guide/canvas-and-dsl) | The diagram surface and the Monaco-based DSL editor |
 | [Inspector](/portal-guide/inspector) | Editing properties for the selected element, relationship, or view |
-| [AI Chat](/portal-guide/ai-chat) | In-app AI assistant for modeling |
+| [AI Chat](/portal-guide/ai-chat) | Not available yet; use Copilot Chat in VS Code |
 | [Status Bar](/portal-guide/status-bar) | Workspace name, problems, and cursor position |
 | [Command Palette](/portal-guide/command-palette) | Quick-access commands (VS Code) |
 | [Keyboard Shortcuts](/portal-guide/keyboard-shortcuts) | Full shortcut reference |
@@ -51,9 +51,9 @@ This guide covers the full ArchTect interface — panels, canvas, Inspector, AI 
 
 | Problem | Solution |
 |---|---|
-| Changes not visible after edit | Canvas and DSL sync automatically — press `Ctrl+S` to apply and flush to disk |
+| Changes not visible after edit | Check the DSL editor for an error. In VS Code, `Ctrl+S` saves the file to disk |
 | Working in the wrong view | Check the active view name in the Views panel; DSL-authored views are tagged `DSL`, auto-generated ones `AUTO` |
-| Inspector changes not applied | Make sure the element is selected — some fields commit on blur, others need `Ctrl+S` |
+| Inspector changes not applied | Switch the Inspector to edit mode with the pencil, then save |
 | View not showing expected elements | Check `include` / `exclude` rules in the view definition |
 | Layout looks different after re-opening | Check the layout engine set per view in the Inspector's Layout tab |
 

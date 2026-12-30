@@ -31,13 +31,13 @@ system. Select **+** on Online Banking to see the web app, the API and the datab
 
 ## 4. Look at the CALM file
 
-Select **CALM JSON** in the left rail. This is your architecture: the diagram is drawn from it,
+Select **CALM JSON** in the side bar. This is your architecture: the diagram is drawn from it,
 and your new description is in the `banking-api` node. You can type here too. The text is
 applied once it is valid CALM.
 
 ## 5. Check it
 
-Select **Compliance** in the left rail. For this example, **Schema** and **References** pass.
+Select **Compliance** in the side bar. For this example, **Schema** and **References** pass.
 **Pattern** and **Controls** show **None**, because the example defines neither.
 
 ## Next steps
