@@ -106,10 +106,6 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'vscode-extension' } }],
 				},
 				{
-					label: 'Plugins',
-					items: [{ autogenerate: { directory: 'plugins' } }],
-				},
-				{
 					label: 'Troubleshooting',
 					items: [{ autogenerate: { directory: 'troubleshooting' } }],
 				},
