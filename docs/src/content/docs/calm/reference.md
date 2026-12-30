@@ -1,6 +1,6 @@
 ---
 title: CALM reference
-description: Supported CALM versions, file names, and known limits.
+description: "FINOS CALM in ArchTect: supported schema versions (1.0 to 1.4), recognised file names, layout files and known limits."
 ---
 
 :::note[Not an official CALM tool]
