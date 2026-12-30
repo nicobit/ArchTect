@@ -22,80 +22,81 @@ workspace "Azure Industrial IoT Edge to Cloud" "Industrial IoT architecture with
         }
         monitor = softwareSystem "Azure Monitor" {
             description "Monitors edge and cloud platform health."
-            tags "Azure,Observability"
+            tags "Azure,Observability,Microsoft Azure - Monitor"
         }
 
         platform = softwareSystem "Industrial IoT Platform" {
             description "Edge-to-cloud industrial telemetry, analytics, and command platform."
+            tags "Azure,Microsoft Azure - Industrial IoT"
             opc = container "OPC UA Connectivity" {
                 description "Discovers assets and collects industrial data."
                 technology "OPC UA Connector"
-                tags "Edge"
+                tags "Edge,Microsoft Azure - IoT Edge"
             }
             mqtt = container "Edge MQTT Broker" {
                 description "Provides local publish-subscribe messaging."
                 technology "Azure IoT Operations MQTT Broker"
-                tags "Edge,Queue"
+                tags "Edge,Queue,Microsoft Azure - IoT Hub"
             }
             edgeProcessor = container "Edge Data Processor" {
                 description "Filters, normalizes, and enriches telemetry close to equipment."
                 technology "Azure IoT Operations Data Flows"
-                tags "Edge"
+                tags "Edge,Microsoft Azure - IoT Edge"
             }
             edgeConfig = container "Edge Configuration and Registry" {
                 description "Stores asset definitions and edge configuration."
                 technology "Azure Device Registry / Arc"
-                tags "Azure,Edge"
+                tags "Azure,Edge,Microsoft Azure - Azure Arc"
             }
             eventHubs = container "Cloud Telemetry Ingestion" {
                 description "Ingests high-volume industrial telemetry."
                 technology "Azure Event Hubs"
-                tags "Azure,Queue"
+                tags "Azure,Queue,Microsoft Azure - Event Hub Clusters"
             }
             stream = container "Streaming Analytics" {
                 description "Processes telemetry and detects conditions in near real time."
                 technology "Azure Stream Analytics / Databricks"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Stream Analytics Jobs"
             }
             lake = container "Industrial Data Lake" {
                 description "Stores raw and curated telemetry history."
                 technology "ADLS Gen2 / Delta Lake"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Storage Accounts"
             }
             explorer = container "Time-Series Analytics" {
                 description "Supports low-latency exploration and operational analytics."
                 technology "Azure Data Explorer"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Azure Data Explorer Clusters"
             }
             digitalTwin = container "Asset Context Model" {
                 description "Represents assets, relationships, and contextual metadata."
                 technology "Azure Digital Twins / Fabric Real-Time Intelligence"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Digital Twins"
             }
             alerts = container "Alert and Workflow Service" {
                 description "Creates operational alerts and maintenance workflows."
                 technology "Azure Functions / Logic Apps"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Alerts"
             }
             dashboards = container "Industrial Dashboards" {
                 description "Provides OEE, condition, anomaly, and fleet dashboards."
                 technology "Power BI / Managed Grafana"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Azure Managed Grafana"
             }
             ml = container "Predictive Analytics" {
                 description "Trains and serves anomaly and failure prediction models."
                 technology "Azure Machine Learning"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Machine Learning"
             }
             command = container "Cloud-to-Edge Command Service" {
                 description "Sends approved configuration and control messages to edge sites."
                 technology "Azure IoT Operations / Event Grid"
-                tags "Azure,Security"
+                tags "Azure,Security,Microsoft Azure - Event Grid Topics"
             }
             telemetry = container "Platform Telemetry" {
                 description "Collects edge and cloud operational telemetry."
                 technology "Log Analytics / Managed Prometheus"
-                tags "Azure,Observability"
+                tags "Azure,Observability,Microsoft Azure - Log Analytics Workspaces"
             }
         }
 
@@ -135,9 +136,11 @@ workspace "Azure Industrial IoT Edge to Cloud" "Industrial IoT architecture with
                 deploymentNode "Azure Arc-enabled Kubernetes Cluster" {
                     description "Connected edge Kubernetes cluster."
                     technology "Azure Arc-enabled Kubernetes"
+                    tags "Microsoft Azure - Azure Arc"
                     deploymentNode "Azure IoT Operations" {
                         description "Industrial edge services."
                         technology "Kubernetes namespace"
+                        tags "Microsoft Azure - IoT Edge"
                         opcInstance = containerInstance opc {
                         }
                         mqttInstance = containerInstance mqtt {
@@ -150,23 +153,27 @@ workspace "Azure Industrial IoT Edge to Cloud" "Industrial IoT architecture with
             deploymentNode "Azure Primary Region" {
                 description "Cloud ingestion, analytics, and management region."
                 technology "Azure Region"
+                tags "Microsoft Azure - Region Management"
                 deploymentNode "Edge Management Plane" {
                     description "Central edge configuration and inventory."
                     technology "Azure IoT Operations / Azure Arc"
-            edgeConfigInstance = containerInstance edgeConfig {
-            }
-            commandInstance = containerInstance command {
-            }
-        }
+                    tags "Microsoft Azure - Azure Arc"
+                    edgeConfigInstance = containerInstance edgeConfig {
+                    }
+                    commandInstance = containerInstance command {
+                    }
+                }
                 deploymentNode "Streaming Ingestion" {
                     description "Managed telemetry ingestion."
                     technology "Azure Event Hubs"
+                    tags "Microsoft Azure - Event Hub Clusters"
                     eventHubsInstance = containerInstance eventHubs {
                     }
                 }
                 deploymentNode "Analytics Platform" {
                     description "Stream, lakehouse, time-series, contextual, and ML services."
                     technology "Azure Data Platform"
+                    tags "Microsoft Azure - Stream Analytics Jobs"
                     streamInstance = containerInstance stream {
                     }
                     lakeInstance = containerInstance lake {
@@ -181,14 +188,16 @@ workspace "Azure Industrial IoT Edge to Cloud" "Industrial IoT architecture with
                 deploymentNode "Operations Services" {
                     description "Alerts and visualization."
                     technology "Azure Operations"
-            alertsInstance = containerInstance alerts {
-            }
-            dashboardsInstance = containerInstance dashboards {
-            }
-        }
+                    tags "Microsoft Azure - Azure Managed Grafana"
+                    alertsInstance = containerInstance alerts {
+                    }
+                    dashboardsInstance = containerInstance dashboards {
+                    }
+                }
                 deploymentNode "Monitoring Workspace" {
                     description "Central platform monitoring."
                     technology "Azure Monitor"
+                    tags "Microsoft Azure - Monitor"
                     telemetryInstance = containerInstance telemetry {
                     }
                 }
@@ -197,6 +206,7 @@ workspace "Azure Industrial IoT Edge to Cloud" "Industrial IoT architecture with
     }
 
     views {
+        themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
         systemLandscape "Landscape" "Industrial equipment, enterprise systems, users, and the IoT platform" {
             include *
             autoLayout lr 350 300
@@ -235,47 +245,6 @@ workspace "Azure Industrial IoT Edge to Cloud" "Industrial IoT architecture with
         }
 
         styles {
-            element "Element" {
-                color #ffffff
-                fontSize 22
-            }
-            element "Person" {
-                shape person
-                background #08427b
-            }
-            element "Software System" {
-                background #1168bd
-            }
-            element "Container" {
-                background #438dd5
-            }
-            element "Database" {
-                shape cylinder
-                background #2e73b8
-            }
-            element "Queue" {
-                shape pipe
-                background #6b5b95
-            }
-            element "Azure" {
-                background #0078d4
-                stroke #005a9e
-            }
-            element "External" {
-                background #666666
-            }
-            element "Security" {
-                background #8b1a1a
-            }
-            element "Observability" {
-                background #5c2d91
-            }
-            element "Data" {
-                background #00796b
-            }
-            element "Edge" {
-                background #ca5010
-            }
             relationship "Relationship" {
                 color #707070
                 thickness 2

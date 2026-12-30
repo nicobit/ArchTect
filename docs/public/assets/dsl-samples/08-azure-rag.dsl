@@ -15,81 +15,82 @@ workspace "Azure RAG Application" "Retrieval-augmented generation application us
         }
         entra = softwareSystem "Microsoft Entra ID" {
             description "Authenticates users and workload identities."
-            tags "Azure,Security"
+            tags "Azure,Security,Microsoft Azure - Azure Active Directory"
         }
         monitor = softwareSystem "Azure Monitor" {
             description "Provides operational monitoring and alerting."
-            tags "Azure,Observability"
+            tags "Azure,Observability,Microsoft Azure - Monitor"
         }
 
         rag = softwareSystem "Enterprise RAG Assistant" {
             description "Grounded conversational assistant over enterprise content."
+            tags "Azure,Microsoft Azure - Cognitive Services"
             web = container "Chat Web Application" {
                 description "Provides the conversational user experience."
                 technology "React on Azure App Service"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - App Services"
             }
             api = container "RAG API" {
                 description "Authorizes requests and coordinates the online RAG flow."
                 technology "ASP.NET Core / Python on App Service"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - App Services"
             }
             orchestrator = container "RAG Orchestrator" {
                 description "Rewrites queries, retrieves context, builds prompts, and applies response policies."
                 technology "Microsoft Foundry SDK / Semantic Kernel"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Cognitive Services"
             }
             search = container "Vector and Hybrid Search" {
                 description "Indexes and retrieves relevant document chunks."
                 technology "Azure AI Search"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Cognitive Search"
             }
             model = container "Chat Model Deployment" {
                 description "Generates grounded answers from prompts and context."
                 technology "Azure OpenAI / Microsoft Foundry Models"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Cognitive Services"
             }
             embeddings = container "Embedding Model Deployment" {
                 description "Creates vector representations for queries and chunks."
                 technology "Azure OpenAI Embeddings"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Cognitive Services"
             }
             documents = container "Source Document Store" {
                 description "Stores approved source documents."
                 technology "Azure Blob Storage"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Storage Accounts"
             }
             ingestion = container "Document Ingestion Pipeline" {
                 description "Extracts, chunks, enriches, embeds, and indexes documents."
                 technology "Azure Functions / Data Factory"
-                tags "Azure,Data"
+                tags "Azure,Data,Microsoft Azure - Function Apps"
             }
             safety = container "AI Content Safety" {
                 description "Evaluates prompts and outputs for configured safety categories."
                 technology "Azure AI Content Safety"
-                tags "Azure,Security"
+                tags "Azure,Security,Microsoft Azure - Security"
             }
             state = container "Conversation Store" {
                 description "Stores conversation metadata and feedback."
                 technology "Azure Cosmos DB"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - Azure Cosmos DB"
             }
             kv = container "AI Secrets and Configuration" {
                 description "Stores secrets, certificates, and protected settings."
                 technology "Azure Key Vault"
-                tags "Azure,Security"
+                tags "Azure,Security,Microsoft Azure - Key Vaults"
             }
             telemetry = container "AI Application Telemetry" {
                 description "Collects traces, token usage, retrieval metrics, and evaluations."
                 technology "Application Insights / Foundry Observability"
-                tags "Azure,Observability"
+                tags "Azure,Observability,Microsoft Azure - Application Insights"
             }
         }
 
         user -> web "Uses" "HTTPS"
         web -> entra "Authenticates users with" "OIDC"
         web -> api "Sends chat requests to" "HTTPS/JSON"
-api -> user "Streams grounded answers to" "HTTPS"
+        api -> user "Streams grounded answers to" "HTTPS"
         api -> orchestrator "Delegates grounded answer generation to"
         orchestrator -> embeddings "Creates a query embedding with" "HTTPS"
         orchestrator -> search "Runs hybrid and vector retrieval against" "HTTPS"
@@ -111,30 +112,36 @@ api -> user "Streams grounded answers to" "HTTPS"
             deploymentNode "Azure AI Workload Subscription" {
                 description "Production AI workload subscription."
                 technology "Azure Subscription"
+                tags "Microsoft Azure - Subscriptions"
                 deploymentNode "Application Virtual Network" {
                     description "Private application network."
                     technology "Azure Virtual Network"
+                    tags "Microsoft Azure - Virtual Networks"
                     deploymentNode "App Service Integration Subnet" {
                         description "Application compute integration."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         deploymentNode "Web App Service Plan" {
                             description "Hosts the user interface."
                             technology "Azure App Service"
+                            tags "Microsoft Azure - App Service Plans"
                             webInstance = containerInstance web {
                             }
                         }
                         deploymentNode "API App Service Plan" {
                             description "Hosts API and orchestration logic."
                             technology "Azure App Service"
-                    apiInstance = containerInstance api {
-                    }
-                    orchestratorInstance = containerInstance orchestrator {
-                    }
-                }
+                            tags "Microsoft Azure - App Service Plans"
+                            apiInstance = containerInstance api {
+                            }
+                            orchestratorInstance = containerInstance orchestrator {
+                            }
+                        }
                     }
                     deploymentNode "Private Endpoint Subnet" {
                         description "Private endpoints for AI and data services."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         searchInstance = containerInstance search {
                         }
                         modelInstance = containerInstance model {
@@ -154,12 +161,14 @@ api -> user "Streams grounded answers to" "HTTPS"
                 deploymentNode "Serverless Ingestion" {
                     description "Document processing compute."
                     technology "Azure Functions"
+                    tags "Microsoft Azure - Function Apps"
                     ingestionInstance = containerInstance ingestion {
                     }
                 }
                 deploymentNode "AI Observability" {
                     description "Application and AI telemetry."
                     technology "Azure Monitor / Microsoft Foundry"
+                    tags "Microsoft Azure - Monitor"
                     telemetryInstance = containerInstance telemetry {
                     }
                 }
@@ -168,6 +177,7 @@ api -> user "Streams grounded answers to" "HTTPS"
     }
 
     views {
+        themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
         systemLandscape "Landscape" "Users, identity, monitoring, and the enterprise RAG assistant" {
             include *
             autoLayout lr 350 300
@@ -207,47 +217,6 @@ api -> user "Streams grounded answers to" "HTTPS"
         }
 
         styles {
-            element "Element" {
-                color #ffffff
-                fontSize 22
-            }
-            element "Person" {
-                shape person
-                background #08427b
-            }
-            element "Software System" {
-                background #1168bd
-            }
-            element "Container" {
-                background #438dd5
-            }
-            element "Database" {
-                shape cylinder
-                background #2e73b8
-            }
-            element "Queue" {
-                shape pipe
-                background #6b5b95
-            }
-            element "Azure" {
-                background #0078d4
-                stroke #005a9e
-            }
-            element "External" {
-                background #666666
-            }
-            element "Security" {
-                background #8b1a1a
-            }
-            element "Observability" {
-                background #5c2d91
-            }
-            element "Data" {
-                background #00796b
-            }
-            element "Edge" {
-                background #ca5010
-            }
             relationship "Relationship" {
                 color #707070
                 thickness 2

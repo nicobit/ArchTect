@@ -21,50 +21,51 @@ workspace "Azure Hub-Spoke Network" "Enterprise hybrid connectivity and shared-s
 
         network = softwareSystem "Azure Enterprise Network" {
             description "Customer-managed hub-and-spoke network platform."
+            tags "Azure,Microsoft Azure - Virtual Networks"
             gateway = container "Hybrid Connectivity Gateway" {
                 description "Terminates ExpressRoute and VPN connectivity."
                 technology "ExpressRoute Gateway / VPN Gateway"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Virtual Network Gateways"
             }
             firewall = container "Central Firewall" {
                 description "Inspects north-south and east-west traffic."
                 technology "Azure Firewall Premium"
-                tags "Azure,Security"
+                tags "Azure,Security,Microsoft Azure - Firewalls"
             }
             bastion = container "Secure Administration" {
                 description "Provides browser-based administrative access."
                 technology "Azure Bastion"
-                tags "Azure,Security"
+                tags "Azure,Security,Microsoft Azure - Bastions"
             }
             dns = container "Private DNS Resolver" {
                 description "Resolves Azure and on-premises private names."
                 technology "Azure DNS Private Resolver"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - DNS Private Resolver"
             }
             prodApp = container "Production Workload" {
                 description "Representative production application hosted in a spoke."
                 technology "Azure App Service / VMs / AKS"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - App Services"
             }
             prodDb = container "Production Data Store" {
                 description "Representative private production database."
                 technology "Azure SQL Database"
-                tags "Azure,Database,Data"
+                tags "Azure,Database,Data,Microsoft Azure - SQL Database"
             }
             nonProdApp = container "Nonproduction Workload" {
                 description "Development and test workload in an isolated spoke."
                 technology "Azure Compute"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Virtual Machine"
             }
             shared = container "Shared Platform Services" {
                 description "Central agents, tooling, and shared services."
                 technology "Azure Compute"
-                tags "Azure"
+                tags "Azure,Microsoft Azure - Virtual Machine"
             }
             watcher = container "Network Observability" {
                 description "Captures flow logs, topology, and diagnostics."
                 technology "Network Watcher / Log Analytics"
-                tags "Azure,Observability"
+                tags "Azure,Observability,Microsoft Azure - Network Watcher"
             }
         }
 
@@ -72,7 +73,7 @@ workspace "Azure Hub-Spoke Network" "Enterprise hybrid connectivity and shared-s
         onprem -> gateway "Connects to Azure through" "ExpressRoute/VPN"
         gateway -> firewall "Routes hybrid traffic through"
         firewall -> prodApp "Allows approved production traffic to"
-prodApp -> branchUser "Returns application responses to" "HTTPS"
+        prodApp -> branchUser "Returns application responses to" "HTTPS"
         prodApp -> prodDb "Uses private data services in" "TDS/TLS"
         firewall -> nonProdApp "Allows approved nonproduction traffic to"
         firewall -> shared "Allows access to shared services"
@@ -98,36 +99,43 @@ prodApp -> branchUser "Returns application responses to" "HTTPS"
             deploymentNode "Azure Connectivity Subscription" {
                 description "Central connectivity subscription."
                 technology "Azure Subscription"
+                tags "Microsoft Azure - Subscriptions"
                 deploymentNode "Hub Virtual Network" {
                     description "Central connectivity and shared services."
                     technology "Azure Virtual Network"
+                    tags "Microsoft Azure - Virtual Networks"
                     deploymentNode "GatewaySubnet" {
                         description "Hybrid connectivity subnet."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         gatewayInstance = containerInstance gateway {
                         }
                     }
                     deploymentNode "AzureFirewallSubnet" {
                         description "Firewall subnet."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         firewallInstance = containerInstance firewall {
                         }
                     }
                     deploymentNode "AzureBastionSubnet" {
                         description "Bastion subnet."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         bastionInstance = containerInstance bastion {
                         }
                     }
                     deploymentNode "DNS Inbound/Outbound Subnets" {
                         description "Private DNS resolver endpoints."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         dnsInstance = containerInstance dns {
                         }
                     }
                     deploymentNode "Shared Services Subnet" {
                         description "Central platform services."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         sharedInstance = containerInstance shared {
                         }
                     }
@@ -136,18 +144,22 @@ prodApp -> branchUser "Returns application responses to" "HTTPS"
             deploymentNode "Azure Production Subscription" {
                 description "Production workload subscription."
                 technology "Azure Subscription"
+                tags "Microsoft Azure - Subscriptions"
                 deploymentNode "Production Spoke VNet" {
                     description "Isolated production workload network."
                     technology "Azure Virtual Network"
+                    tags "Microsoft Azure - Virtual Networks"
                     deploymentNode "Application Subnet" {
                         description "Production compute."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         prodAppInstance = containerInstance prodApp {
                         }
                     }
                     deploymentNode "Private Endpoint Subnet" {
                         description "Private data endpoints."
                         technology "Azure Subnet"
+                        tags "Microsoft Azure - Subnet"
                         prodDbInstance = containerInstance prodDb {
                         }
                     }
@@ -156,9 +168,11 @@ prodApp -> branchUser "Returns application responses to" "HTTPS"
             deploymentNode "Azure Nonproduction Subscription" {
                 description "Development and test subscription."
                 technology "Azure Subscription"
+                tags "Microsoft Azure - Subscriptions"
                 deploymentNode "Nonproduction Spoke VNet" {
                     description "Isolated nonproduction workload network."
                     technology "Azure Virtual Network"
+                    tags "Microsoft Azure - Virtual Networks"
                     nonProdAppInstance = containerInstance nonProdApp {
                     }
                 }
@@ -166,6 +180,7 @@ prodApp -> branchUser "Returns application responses to" "HTTPS"
             deploymentNode "Azure Management Subscription" {
                 description "Central monitoring."
                 technology "Azure Subscription"
+                tags "Microsoft Azure - Subscriptions"
                 watcherInstance = containerInstance watcher {
                 }
             }
@@ -173,6 +188,7 @@ prodApp -> branchUser "Returns application responses to" "HTTPS"
     }
 
     views {
+        themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
         systemLandscape "Landscape" "Hybrid enterprise connectivity landscape" {
             include *
             autoLayout lr 350 300
@@ -205,47 +221,6 @@ prodApp -> branchUser "Returns application responses to" "HTTPS"
         }
 
         styles {
-            element "Element" {
-                color #ffffff
-                fontSize 22
-            }
-            element "Person" {
-                shape person
-                background #08427b
-            }
-            element "Software System" {
-                background #1168bd
-            }
-            element "Container" {
-                background #438dd5
-            }
-            element "Database" {
-                shape cylinder
-                background #2e73b8
-            }
-            element "Queue" {
-                shape pipe
-                background #6b5b95
-            }
-            element "Azure" {
-                background #0078d4
-                stroke #005a9e
-            }
-            element "External" {
-                background #666666
-            }
-            element "Security" {
-                background #8b1a1a
-            }
-            element "Observability" {
-                background #5c2d91
-            }
-            element "Data" {
-                background #00796b
-            }
-            element "Edge" {
-                background #ca5010
-            }
             relationship "Relationship" {
                 color #707070
                 thickness 2

@@ -19,7 +19,7 @@ workspace "Azure Zone-Redundant App Service" "Network-secured and highly availab
     }
     dns = softwareSystem "Azure DNS" {
       description "Resolves the public application hostname."
-      tags "Azure" "Microsoft Azure - DNS Private Resolver"
+      tags "Azure" "Microsoft Azure - DNS Zones"
     }
     monitor = softwareSystem "Azure Monitor" {
       description "Aggregates platform and application telemetry."
@@ -65,12 +65,12 @@ workspace "Azure Zone-Redundant App Service" "Network-secured and highly availab
       app -> insights "Emits traces and metrics to" "HTTPS"
     }
     production = deploymentEnvironment "Production" {
-      azure_global_edge = deploymentNode "Azure Global Edge" "Globally distributed edge network." "Azure" {
-        front_door_profile = deploymentNode "Front Door Profile" "Premium edge and WAF." "Azure Front Door" {
+      azure_global_edge = deploymentNode "Azure Global Edge" "Globally distributed edge network." "Azure" "Microsoft Azure - Front Door and CDN Profiles" {
+        front_door_profile = deploymentNode "Front Door Profile" "Premium edge and WAF." "Azure Front Door" "Microsoft Azure - Front Door and CDN Profiles" {
           frontDoorInstance = containerInstance frontDoor
         }
       }
-      azure_primary_region = deploymentNode "Azure Primary Region" "Production region with availability zones." "Azure Region" {
+      azure_primary_region = deploymentNode "Azure Primary Region" "Production region with availability zones." "Azure Region" "Microsoft Azure - Region Management" {
         workload_virtual_network = deploymentNode "Workload Virtual Network" "Network boundary for private workload connectivity." "Azure Virtual Network" "Microsoft Azure - Virtual Networks" {
           integration_subnet = deploymentNode "Integration Subnet" "Delegated App Service virtual network integration subnet." "Azure Subnet" "Microsoft Azure - Subnet" {
             zone_redundant_app_service_plan = deploymentNode "Zone-Redundant App Service Plan" "Workers distributed across availability zones." "Azure App Service" "Microsoft Azure - App Service Plans" {
@@ -86,11 +86,13 @@ workspace "Azure Zone-Redundant App Service" "Network-secured and highly availab
               }
             }
             key_vault_private_endpoint = deploymentNode "Key Vault Private Endpoint" "Private vault endpoint." "Private Endpoint" "Microsoft Azure - Private Endpoints" {
-              kvInstance = containerInstance kv
+              kvInstance = containerInstance kv {
+                tags "Microsoft Azure - Key Vaults"
+              }
             }
           }
         }
-        private_dns = deploymentNode "Private DNS" "Private name resolution." "Azure Private DNS" {
+        private_dns = deploymentNode "Private DNS" "Private name resolution." "Azure Private DNS" "Microsoft Azure - DNS Private Resolver" {
           privateDnsInstance = containerInstance privateDns
         }
         monitoring = deploymentNode "Monitoring" "Regional application telemetry." "Azure Monitor" "Microsoft Azure - Monitor" {
@@ -108,7 +110,7 @@ workspace "Azure Zone-Redundant App Service" "Network-secured and highly availab
   }
 
   views {
-    themes "https://static.structurizr.com/themes/microsoft-azure-2023.01.24/theme.json"
+    themes "https://archstudio.io/assets/themes/azure/2026.12/theme.json"
     systemLandscape "Landscape" "Enterprise landscape for the zone-redundant web platform" {
       include *
       autoLayout lr
@@ -142,21 +144,6 @@ workspace "Azure Zone-Redundant App Service" "Network-secured and highly availab
       title "Production"
       properties {
         "compactMode" "true"
-      }
-    }
-    systemLandscape "system-landscape-4045-d" {
-      include *
-      autoLayout lr
-      title "System Landscape"
-      properties {
-        "layoutEngine" "graphviz"
-        "layoutEngine.graphviz.clusterExternalMargin" "20"
-        "layoutEngine.graphviz.clusterMargin" "70"
-        "layoutEngine.graphviz.margin" "0.2"
-        "layoutEngine.graphviz.nodesep" "2.4"
-        "layoutEngine.graphviz.pad" "0.5"
-        "layoutEngine.graphviz.ranksep" "1.8"
-        "layoutEngine.graphviz.splines" "ortho"
       }
     }
     styles {
