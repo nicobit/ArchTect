@@ -1,6 +1,6 @@
 ---
 title: File Types
-description: File extensions and project structure used by ArchTect.
+description: "Files ArchTect uses: Structurizr DSL workspaces, FINOS CALM architectures, layout files and project structure."
 ---
 
 ArchTect uses a small set of files to store your architecture model, layout, and artifacts.
@@ -10,7 +10,9 @@ ArchTect uses a small set of files to store your architecture model, layout, and
 | File | Purpose | Required |
 |---|---|---|
 | `workspace.dsl` | The main model file containing your Structurizr DSL | Yes |
-| `workspace.json` | Stores view layouts, manual positions, and editor state | Auto-created |
+| `workspace.layout.json` | Layout settings and the positions you set by hand for `workspace.dsl` | Created when needed |
+| `*.calm.json`, `*.architecture.json`, `architecture.json` | A [CALM architecture](/calm/) | For CALM projects |
+| `name.calm.json.layout.json` | Look and layout of `name.calm.json` | Created when needed |
 
 ## Supported extensions
 
@@ -26,13 +28,13 @@ A typical ArchTect project looks like this:
 ```
 my-architecture/
   workspace.dsl       # Your architecture model (DSL source of truth)
-  workspace.json      # Layout data and editor state (auto-managed)
+  workspace.layout.json  # Layout data (auto-managed)
   docs/               # Generated documentation and exported artifacts
 ```
 
 ## Notes
 
 - **`workspace.dsl`** is the source of truth for your architecture model. This is the file you should version-control and review.
-- **`workspace.json`** stores layout positions and editor state. It is created automatically when you make manual layout adjustments. You can version-control it to preserve layout across team members.
+- **`workspace.layout.json`** stores layout positions and settings. It is created automatically when you make manual layout adjustments. You can version-control it to preserve layout across team members.
 - **`docs/`** is an optional folder for generated documentation or exported images. It is created by the `New Project` wizard.
 - Both `.dsl` and `.nbc4` files can be opened via right-click → **ArchTect: Open with ArchTect** in VS Code, or via the Command Palette.

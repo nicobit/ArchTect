@@ -9,6 +9,16 @@ const base = process.env.DOCS_BASE;
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://archstudio.io',
+	// Pages that moved: keep old links working.
+	redirects: {
+		'/editing': '/canvas/',
+		'/editing/canvas': '/canvas/',
+		'/editing/manual-layout': '/canvas/layout/',
+		'/editing/view-settings': '/canvas/layout/',
+		'/editing/inspector': '/portal-guide/inspector/',
+		'/portal-guide/canvas-and-dsl': '/canvas/',
+		'/portal-guide/keyboard-shortcuts': '/reference/keyboard-shortcuts/',
+	},
 	base,
 	integrations: [
 		starlight({
@@ -58,6 +68,18 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'getting-started' } }],
 				},
 				{
+					label: 'Canvas',
+					items: [
+						{ label: 'Overview', slug: 'canvas' },
+						{ label: 'Move around and select', slug: 'canvas/move-and-select' },
+						{ label: 'Add and connect', slug: 'canvas/add-and-connect' },
+						{ label: 'Explore levels', slug: 'canvas/explore-levels' },
+						{ label: 'Edit', slug: 'canvas/edit' },
+						{ label: 'Layout', slug: 'canvas/layout' },
+						{ label: 'Themes', slug: 'editing/themes' },
+					],
+				},
+				{
 					label: 'Portal Guide',
 					items: [{ autogenerate: { directory: 'portal-guide' } }],
 				},
@@ -76,10 +98,6 @@ export default defineConfig({
 					],
 				},
 				{
-					label: 'Editing',
-					items: [{ autogenerate: { directory: 'editing' } }],
-				},
-				{
 					label: 'Export & Documentation',
 					items: [{ autogenerate: { directory: 'export' } }],
 				},
@@ -88,20 +106,12 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'vscode-extension' } }],
 				},
 				{
-					label: 'Plugins',
-					items: [{ autogenerate: { directory: 'plugins' } }],
-				},
-				{
 					label: 'Troubleshooting',
 					items: [{ autogenerate: { directory: 'troubleshooting' } }],
 				},
 				{
 					label: 'Reference',
 					items: [{ autogenerate: { directory: 'reference' } }],
-				},
-				{
-					label: 'Contributing',
-					items: [{ autogenerate: { directory: 'contributing' } }],
 				},
 				{
 					label: 'Changelog',

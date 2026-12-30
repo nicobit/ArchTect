@@ -46,10 +46,10 @@ Steps are numbered sequentially starting from 1. The numbering appears on the ca
 
 ```dsl
 dynamic mySystem "OrderFlow" {
-  customer -> webapp "1. Places order"        // Step 1
-  webapp -> api "2. Forwards order"           // Step 2
-  api -> db "3. Saves order"                  // Step 3
-  api -> emailService "4. Sends confirmation" // Step 4
+  customer -> webapp "Places order"        // Step 1
+  webapp -> api "Forwards order"           // Step 2
+  api -> db "Saves order"                  // Step 3
+  api -> emailService "Sends confirmation" // Step 4
 }
 ```
 

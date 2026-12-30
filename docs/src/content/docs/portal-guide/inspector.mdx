@@ -9,7 +9,9 @@ import { Aside } from '@astrojs/starlight/components';
 A CALM node or connection has CALM fields, such as node type, protocol, interfaces and controls. See [Editing a CALM architecture](/calm/editing/).
 :::
 
-The Inspector is the right-side panel that shows and lets you edit properties for whatever is currently selected — an element, a relationship, or the view itself when nothing is selected.
+The Inspector is the right-side panel that shows and lets you edit properties for whatever is selected: an element, a relationship, or the view itself when nothing is selected.
+
+It starts closed. Open it with the button at the top right of the toolbar, or right-click an element and choose **Properties**. To change a value, select the **pencil** button, edit, and save.
 
 ![Inspector showing properties for a selected software system element](/images/screenshots/portal-guide/inspector-element-selected.png)
 
@@ -33,16 +35,59 @@ Click empty canvas space to deselect all elements — the Inspector switches to 
 |---|---|
 | **Properties** | Name, Identifier, Type, Description, Scope/root element, Source (Auto-generated or Defined in DSL) |
 | **Content** | Include/exclude rules for what appears in this view |
-| **Layout** | Auto-layout direction and the layout engine (Default, Graphviz, Dagre, ELK) |
+| **Layout** | Auto-layout direction and the layout engine (see [Layout](/canvas/layout/)) |
 | **Appearance** | Applied themes and visual settings for the view |
 
 Views tagged `Auto-generated` in the Source section exist only in the running app; use **Add to DSL** to make them explicit and durable in your `.dsl` file. Views tagged `Defined in DSL` already have a corresponding block in your source and offer **Remove from DSL** instead.
 
+## Fields
+
+### Element properties (person, software system, container, component)
+
+| Field | Description |
+|---|---|
+| **Name** | Display name |
+| **Description** | Purpose or role of the element |
+| **Technology** | Technology stack (e.g., "Java", "PostgreSQL") |
+| **Tags** | Comma-separated tags for styling and filtering |
+| **URL** | External documentation link |
+| **Properties** | Custom key-value metadata |
+
+### Relationship properties
+
+| Field | Description |
+|---|---|
+| **Source** | Originating element |
+| **Destination** | Target element |
+| **Description** | What the relationship represents |
+| **Technology** | Communication protocol (e.g., "HTTPS", "gRPC") |
+| **Tags** | Tags for styling |
+
+### View properties (when no element is selected)
+
+| Field | Description |
+|---|---|
+| **Title** | View display title |
+| **Description** | View description |
+| **Auto layout** | Enable/disable and direction |
+| **Layout engine** | See [Layout](/canvas/layout/) |
+| **Themes** | Applied theme list |
+
+### Filtered view properties
+
+In addition to standard view properties:
+
+| Field | Description |
+|---|---|
+| **Base view** | The view being filtered |
+| **Filter mode** | Include or exclude |
+| **Tag list** | Tags used for filtering |
+
 ## Editing workflow
 
-1. Select an element, relationship, or view on the canvas (or click a view in the [Views panel](/portal-guide/views-panel)).
-2. Edit the fields in the Inspector.
-3. Most edits apply immediately; broader changes (like pasted DSL) need `Ctrl+S` — see [Canvas & DSL Editor](/portal-guide/canvas-and-dsl).
+1. Select an element or relationship, or nothing to edit the view.
+2. Open the Inspector and select the **pencil** button.
+3. Edit the fields and save, or cancel to discard.
 
 Changes made in the Inspector serialize back to the DSL automatically.
 
@@ -54,6 +99,5 @@ Tags control which styles are applied to elements. Use the `styles { }` block in
 
 ## See also
 
-- [Canvas & DSL Editor](/portal-guide/canvas-and-dsl) — How Inspector and canvas edits sync to the DSL
+- [Canvas](/canvas/): how the diagram and the file stay in step
 - [Views Panel](/portal-guide/views-panel) — Understanding auto-generated vs. authored views
-- [Inspector Editing (reference)](/editing/inspector) — Detailed field reference

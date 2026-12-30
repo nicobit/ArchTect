@@ -10,7 +10,7 @@ ArchTect works with two formats. You choose one when you create a project.
 | **What it is** | A text language for a model and its views, based on C4 | A JSON format for nodes, relationships, interfaces, controls and flows |
 | **File** | `.dsl` | `.calm.json`, `architecture.json` or `*.architecture.json` |
 | **Pick it if** | You want to write architecture as readable text and define C4 views | You need controls, compliance checks or CALM patterns |
-| **AI chat, Copilot and MCP** | Yes | No |
+| **Copilot and MCP (VS Code)** | Yes | No |
 | **Start here** | [Your first project](/getting-started/first-project/) | [Your first CALM architecture](/calm/first-architecture/) |
 | **Learn the format** | [Structurizr DSL](/modeling/) | [FINOS CALM](/calm/) |
 

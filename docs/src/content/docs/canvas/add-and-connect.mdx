@@ -1,0 +1,67 @@
+---
+title: Add and connect
+description: Adding elements, what can go where, and drawing relationships.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+## Two different "+" buttons
+
+| Button | Where | What it does |
+|---|---|---|
+| **+** in the toolbar | Left edge of the canvas | Adds a **new element** to the model |
+| **+** on a card | Top right corner of an element | **Opens** the element to show what is already inside. See [Explore levels](/canvas/explore-levels/) |
+
+## Add an element
+
+Open the list of elements in any of these ways, then pick one:
+
+- Select **+** in the canvas toolbar.
+- Double-click the empty canvas, or press `A` with nothing selected.
+- Right-click the empty canvas and choose **Add element…**.
+
+Type to search. The search also finds shapes and icons from the workspace's themes. You can also drag a row from the list, or from the [Palette](/portal-guide/palette/), onto the canvas or onto an element.
+
+With auto layout off, the new element is placed where you asked for it.
+
+## What can go where
+
+The list offers what the view, or an element shown on it, can hold. For example, a container view offers containers and components.
+
+| New element | Goes into |
+|---|---|
+| Person, software system | The model, outside any system |
+| Container | A software system |
+| Component | A container |
+| Code element | A component |
+
+- **To put an element inside another, drag it onto that element.** While you drag, a label next to the pointer says what will be added and where, or why it can't be.
+- A drop that isn't allowed changes nothing. For example, you can't drop a software system onto another one.
+- To reach an element that is closed, rest on it while dragging. It opens, and you can drop inside it. `Esc` closes it again.
+
+:::note[CALM projects]
+CALM has its own node types and rules. See [Editing a CALM architecture](/calm/editing/).
+:::
+
+## Add a child element
+
+Select an element and choose **Add child element** in its floating toolbar. A software system gets a container, a container gets a component, and a component gets a code element. If the element isn't the one the view is about, it opens in place so that you see what you added.
+
+## Connect elements
+
+- **Create:** drag from a handle of one element to another element.
+- **Label:** double-click the relationship or its label.
+- **Bend:** select it, then drag the handle in the middle of a segment. Double-click a bend to remove it.
+
+<Aside type="note">
+An element can't be connected to its own parent or child, and the same relationship can't be added twice to a view. Dynamic views allow repeated steps.
+</Aside>
+
+### Connection points
+
+With auto layout off, the **Connection points** button in the canvas toolbar offers two modes:
+
+| Mode | Behaviour |
+|---|---|
+| **Automatic** | ArchTect chooses where each relationship meets an element |
+| **Fixed** | Relationships connect to fixed points on each side. Select a relationship and drag one of its ends to another point, or to another element |

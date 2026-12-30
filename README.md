@@ -9,6 +9,8 @@
   <img alt="Landscape view of an Azure web application, exported from ArchTect" src="docs/public/assets/hero/basic-web-app-dark.svg">
 </picture>
 
+This repository holds the documentation site, the published themes and icons, and the issue tracker.
+
 ## What you can do
 
 - **Model visually or as code.** Changes on the canvas update the DSL, and changes to the DSL update the canvas.
@@ -52,9 +54,20 @@ views {
 
 A published version never changes, so existing diagrams keep their icons.
 
+Color themes are published too, including palettes for CALM node types. For example,
+`https://archstudio.io/assets/themes/c4-professional-blue/theme.json` for C4 models and
+`https://archstudio.io/assets/themes/calm-professional-blue/theme.json` for CALM. These have no version in
+their address, so their colors can change.
+
 ## Report an issue or request a feature
 
 Use [GitHub Issues](https://github.com/nicobit/ArchTect/issues) to report a bug, request a feature or ask a question. The templates ask for the information needed to act on a report quickly.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to change the documentation or a theme. Everyone taking part follows
+the [Code of Conduct](CODE_OF_CONDUCT.md). Report security problems privately, as described in
+[SECURITY.md](SECURITY.md).
 
 ## License
 

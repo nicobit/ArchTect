@@ -25,7 +25,7 @@ ArchTect never keeps a second copy of your architecture.
 - You can type in the **CALM JSON** pane too. The text is applied once it is valid CALM.
 
 :::note
-AI chat, Copilot and MCP work with Structurizr DSL only.
+Copilot and MCP work with Structurizr DSL only.
 :::
 
 ## Start
