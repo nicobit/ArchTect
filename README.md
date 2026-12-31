@@ -42,13 +42,13 @@ Add a published theme to a Structurizr DSL workspace:
 
 ```dsl
 views {
-  themes https://archstudio.io/assets/themes/azure/2026.12/theme.json
+  themes https://archstudio.io/assets/themes/azure/2027.01/theme.json
 }
 ```
 
 | Theme | Address |
 |---|---|
-| Azure | `https://archstudio.io/assets/themes/azure/2026.12/theme.json` |
+| Azure | `https://archstudio.io/assets/themes/azure/2027.01/theme.json` |
 | AWS | `https://archstudio.io/assets/themes/aws/2026.12/theme.json` |
 | General elements | `https://archstudio.io/assets/themes/icons-base/2026.12/theme.json` |
 
